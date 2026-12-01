@@ -1,4 +1,175 @@
 [ {
+  "title" : "Software Developer - AI & Business Automation",
+  "company" : "Company Name Withheld",
+  "level" : "Junior/SE",
+  "source" : "TopJobs.lk",
+  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001572349&ec=DEFZZZ",
+  "datePosted" : [ 2026, 11, 30, 12, 0 ],
+  "scrapedDate" : [ 2026, 12, 1 ],
+  "description" : "Software Developer - AI & Business Automation"
+}, {
+  "title" : "Data Engineer",
+  "company" : "ORYSYS Limited",
+  "level" : "Junior/SE",
+  "source" : "TopJobs.lk",
+  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001572536&ec=DEFZZZ",
+  "datePosted" : [ 2026, 11, 30, 12, 0 ],
+  "scrapedDate" : [ 2026, 12, 1 ],
+  "description" : "Data Engineer"
+}, {
+  "title" : "Tech Lead - AI",
+  "company" : "ORYSYS Limited",
+  "level" : "Senior",
+  "source" : "TopJobs.lk",
+  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001572539&ec=DEFZZZ",
+  "datePosted" : [ 2026, 11, 30, 12, 0 ],
+  "scrapedDate" : [ 2026, 12, 1 ],
+  "description" : "Tech Lead - AI"
+}, {
+  "title" : "Senior Data Engineer",
+  "company" : "ORYSYS Limited",
+  "level" : "Senior",
+  "source" : "TopJobs.lk",
+  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001572537&ec=DEFZZZ",
+  "datePosted" : [ 2026, 11, 30, 12, 0 ],
+  "scrapedDate" : [ 2026, 12, 1 ],
+  "description" : "Senior Data Engineer"
+}, {
+  "title" : "Java Engineer (VA Fixing)",
+  "company" : "ORYSYS Limited",
+  "level" : "Junior/SE",
+  "source" : "TopJobs.lk",
+  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001573209&ec=DEFZZZ",
+  "datePosted" : [ 2026, 11, 30, 12, 0 ],
+  "scrapedDate" : [ 2026, 12, 1 ],
+  "description" : "Java Engineer (VA Fixing)"
+}, {
+  "title" : "Senior Java Engineer (VA Fixing)",
+  "company" : "ORYSYS Limited",
+  "level" : "Senior",
+  "source" : "TopJobs.lk",
+  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001573194&ec=DEFZZZ",
+  "datePosted" : [ 2026, 11, 30, 12, 0 ],
+  "scrapedDate" : [ 2026, 12, 1 ],
+  "description" : "Senior Java Engineer (VA Fixing)"
+}, {
+  "title" : "Senior QA Engineer",
+  "company" : "Ateam Software (Pvt) Ltd",
+  "level" : "Senior",
+  "source" : "TopJobs.lk",
+  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001574198&ec=DEFZZZ",
+  "datePosted" : [ 2026, 11, 30, 12, 0 ],
+  "scrapedDate" : [ 2026, 12, 1 ],
+  "description" : "Senior QA Engineer"
+}, {
+  "title" : "Information Security Engineer (1)",
+  "company" : "CMS (Pvt) Ltd",
+  "level" : "Junior/SE",
+  "source" : "TopJobs.lk",
+  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000271&jc=0001539697&ec=0000000350",
+  "datePosted" : [ 2026, 11, 30, 12, 0 ],
+  "scrapedDate" : [ 2026, 12, 1 ],
+  "description" : "Information Security Engineer (1)"
+}, {
+  "title" : "Senior Application Security Engineer (1)",
+  "company" : "CMS (Pvt) Ltd",
+  "level" : "Senior",
+  "source" : "TopJobs.lk",
+  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000271&jc=0001562903&ec=0000000350",
+  "datePosted" : [ 2026, 11, 30, 12, 0 ],
+  "scrapedDate" : [ 2026, 12, 1 ],
+  "description" : "Senior Application Security Engineer (1)"
+}, {
+  "title" : "Software Engineer / Associate Software Engineer",
+  "company" : "Afisol (Pvt) Ltd",
+  "level" : "Associate",
+  "source" : "TopJobs.lk",
+  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001576421&ec=DEFZZZ",
+  "datePosted" : [ 2026, 11, 30, 12, 0 ],
+  "scrapedDate" : [ 2026, 12, 1 ],
+  "description" : "Software Engineer / Associate Software Engineer"
+}, {
+  "title" : "Full Stack Software Engineer",
+  "company" : "Aexis Medical Lanka (PVT) Ltd",
+  "level" : "Junior/SE",
+  "source" : "TopJobs.lk",
+  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001577020&ec=DEFZZZ",
+  "datePosted" : [ 2026, 11, 30, 12, 0 ],
+  "scrapedDate" : [ 2026, 12, 1 ],
+  "description" : "Full Stack Software Engineer"
+}, {
+  "title" : "Engineer | Senior Engineer - Data Engineering",
+  "company" : "Acentura Pvt Ltd",
+  "level" : "Senior",
+  "source" : "TopJobs.lk",
+  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000494&jc=0001576948&ec=0000000666",
+  "datePosted" : [ 2026, 11, 30, 12, 0 ],
+  "scrapedDate" : [ 2026, 12, 1 ],
+  "description" : "Engineer | Senior Engineer - Data Engineering"
+}, {
+  "title" : "Full Stack Engineer - Java & React",
+  "company" : "Acentura Pvt Ltd",
+  "level" : "Junior/SE",
+  "source" : "TopJobs.lk",
+  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000494&jc=0001576947&ec=0000000666",
+  "datePosted" : [ 2026, 11, 30, 12, 0 ],
+  "scrapedDate" : [ 2026, 12, 1 ],
+  "description" : "Full Stack Engineer - Java & React"
+}, {
+  "title" : "Senior Machine Learning Engineer",
+  "company" : "Modernie Business Solutions (Pvt) Ltd",
+  "level" : "Senior",
+  "source" : "TopJobs.lk",
+  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001576917&ec=DEFZZZ",
+  "datePosted" : [ 2026, 11, 30, 12, 0 ],
+  "scrapedDate" : [ 2026, 12, 1 ],
+  "description" : "Senior Machine Learning Engineer"
+}, {
+  "title" : "Senior Data Scientist",
+  "company" : "Modernie Business Solutions (Pvt) Ltd",
+  "level" : "Senior",
+  "source" : "TopJobs.lk",
+  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001576916&ec=DEFZZZ",
+  "datePosted" : [ 2026, 11, 30, 12, 0 ],
+  "scrapedDate" : [ 2026, 12, 1 ],
+  "description" : "Senior Data Scientist"
+}, {
+  "title" : "Senior MLOps & DevOps Engineer",
+  "company" : "Modernie Business Solutions (Pvt) Ltd",
+  "level" : "Senior",
+  "source" : "TopJobs.lk",
+  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001576914&ec=DEFZZZ",
+  "datePosted" : [ 2026, 11, 30, 12, 0 ],
+  "scrapedDate" : [ 2026, 12, 1 ],
+  "description" : "Senior MLOps & DevOps Engineer"
+}, {
+  "title" : "Cloud Architect - UAE (1)",
+  "company" : "John Keells IT",
+  "level" : "Junior/SE",
+  "source" : "TopJobs.lk",
+  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000049&jc=0001576854&ec=0000000313",
+  "datePosted" : [ 2026, 11, 30, 12, 0 ],
+  "scrapedDate" : [ 2026, 12, 1 ],
+  "description" : "Cloud Architect - UAE (1)"
+}, {
+  "title" : "Technical Lead (AI & Application Development) - Night Shift",
+  "company" : "Legacy Health (Pvt) Ltd",
+  "level" : "Senior",
+  "source" : "TopJobs.lk",
+  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001577093&ec=DEFZZZ",
+  "datePosted" : [ 2026, 11, 30, 12, 0 ],
+  "scrapedDate" : [ 2026, 12, 1 ],
+  "description" : "Technical Lead (AI & Application Development) - Night Shift"
+}, {
+  "title" : "DevSecOps Engineer",
+  "company" : "Utech Technologies (Pvt) Ltd",
+  "level" : "Junior/SE",
+  "source" : "TopJobs.lk",
+  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001577073&ec=DEFZZZ",
+  "datePosted" : [ 2026, 11, 30, 12, 0 ],
+  "scrapedDate" : [ 2026, 12, 1 ],
+  "description" : "DevSecOps Engineer"
+}, {
   "title" : "QA Engineer",
   "company" : "InEight Sri Lanka",
   "level" : "Junior/SE",
@@ -8,166 +179,13 @@
   "scrapedDate" : [ 2026, 11, 30 ],
   "description" : "QA Engineer"
 }, {
-  "title" : "Software Developer - AI & Business Automation",
-  "company" : "Company Name Withheld",
-  "level" : "Junior/SE",
-  "source" : "TopJobs.lk",
-  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001572349&ec=DEFZZZ",
-  "datePosted" : [ 2026, 11, 30, 0, 0 ],
-  "scrapedDate" : [ 2026, 11, 30 ],
-  "description" : "Software Developer - AI & Business Automation"
-}, {
-  "title" : "Data Engineer",
-  "company" : "ORYSYS Limited",
-  "level" : "Junior/SE",
-  "source" : "TopJobs.lk",
-  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001572536&ec=DEFZZZ",
-  "datePosted" : [ 2026, 11, 30, 0, 0 ],
-  "scrapedDate" : [ 2026, 11, 30 ],
-  "description" : "Data Engineer"
-}, {
-  "title" : "Tech Lead - AI",
-  "company" : "ORYSYS Limited",
-  "level" : "Senior",
-  "source" : "TopJobs.lk",
-  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001572539&ec=DEFZZZ",
-  "datePosted" : [ 2026, 11, 30, 0, 0 ],
-  "scrapedDate" : [ 2026, 11, 30 ],
-  "description" : "Tech Lead - AI"
-}, {
-  "title" : "Senior Data Engineer",
-  "company" : "ORYSYS Limited",
-  "level" : "Senior",
-  "source" : "TopJobs.lk",
-  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001572537&ec=DEFZZZ",
-  "datePosted" : [ 2026, 11, 30, 0, 0 ],
-  "scrapedDate" : [ 2026, 11, 30 ],
-  "description" : "Senior Data Engineer"
-}, {
-  "title" : "Java Engineer (VA Fixing)",
-  "company" : "ORYSYS Limited",
-  "level" : "Junior/SE",
-  "source" : "TopJobs.lk",
-  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001573209&ec=DEFZZZ",
-  "datePosted" : [ 2026, 11, 30, 0, 0 ],
-  "scrapedDate" : [ 2026, 11, 30 ],
-  "description" : "Java Engineer (VA Fixing)"
-}, {
-  "title" : "Senior Java Engineer (VA Fixing)",
-  "company" : "ORYSYS Limited",
-  "level" : "Senior",
-  "source" : "TopJobs.lk",
-  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001573194&ec=DEFZZZ",
-  "datePosted" : [ 2026, 11, 30, 0, 0 ],
-  "scrapedDate" : [ 2026, 11, 30 ],
-  "description" : "Senior Java Engineer (VA Fixing)"
-}, {
-  "title" : "Senior QA Engineer",
-  "company" : "Ateam Software (Pvt) Ltd",
-  "level" : "Senior",
-  "source" : "TopJobs.lk",
-  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001574198&ec=DEFZZZ",
-  "datePosted" : [ 2026, 11, 30, 0, 0 ],
-  "scrapedDate" : [ 2026, 11, 30 ],
-  "description" : "Senior QA Engineer"
-}, {
-  "title" : "Information Security Engineer (1)",
-  "company" : "CMS (Pvt) Ltd",
-  "level" : "Junior/SE",
-  "source" : "TopJobs.lk",
-  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000271&jc=0001539697&ec=0000000350",
-  "datePosted" : [ 2026, 11, 30, 0, 0 ],
-  "scrapedDate" : [ 2026, 11, 30 ],
-  "description" : "Information Security Engineer (1)"
-}, {
-  "title" : "Senior Application Security Engineer (1)",
-  "company" : "CMS (Pvt) Ltd",
-  "level" : "Senior",
-  "source" : "TopJobs.lk",
-  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000271&jc=0001562903&ec=0000000350",
-  "datePosted" : [ 2026, 11, 30, 0, 0 ],
-  "scrapedDate" : [ 2026, 11, 30 ],
-  "description" : "Senior Application Security Engineer (1)"
-}, {
-  "title" : "Software Engineer / Associate Software Engineer",
-  "company" : "Afisol (Pvt) Ltd",
-  "level" : "Associate",
-  "source" : "TopJobs.lk",
-  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001576421&ec=DEFZZZ",
-  "datePosted" : [ 2026, 11, 30, 0, 0 ],
-  "scrapedDate" : [ 2026, 11, 30 ],
-  "description" : "Software Engineer / Associate Software Engineer"
-}, {
-  "title" : "Full Stack Software Engineer",
-  "company" : "Aexis Medical Lanka (PVT) Ltd",
-  "level" : "Junior/SE",
-  "source" : "TopJobs.lk",
-  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001577020&ec=DEFZZZ",
-  "datePosted" : [ 2026, 11, 30, 0, 0 ],
-  "scrapedDate" : [ 2026, 11, 30 ],
-  "description" : "Full Stack Software Engineer"
-}, {
-  "title" : "Engineer | Senior Engineer - Data Engineering",
-  "company" : "Acentura Pvt Ltd",
-  "level" : "Senior",
-  "source" : "TopJobs.lk",
-  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000494&jc=0001576948&ec=0000000666",
-  "datePosted" : [ 2026, 11, 30, 0, 0 ],
-  "scrapedDate" : [ 2026, 11, 30 ],
-  "description" : "Engineer | Senior Engineer - Data Engineering"
-}, {
-  "title" : "Full Stack Engineer - Java & React",
-  "company" : "Acentura Pvt Ltd",
-  "level" : "Junior/SE",
-  "source" : "TopJobs.lk",
-  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000494&jc=0001576947&ec=0000000666",
-  "datePosted" : [ 2026, 11, 30, 0, 0 ],
-  "scrapedDate" : [ 2026, 11, 30 ],
-  "description" : "Full Stack Engineer - Java & React"
-}, {
-  "title" : "Senior Machine Learning Engineer",
-  "company" : "Modernie Business Solutions (Pvt) Ltd",
-  "level" : "Senior",
-  "source" : "TopJobs.lk",
-  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001576917&ec=DEFZZZ",
-  "datePosted" : [ 2026, 11, 30, 0, 0 ],
-  "scrapedDate" : [ 2026, 11, 30 ],
-  "description" : "Senior Machine Learning Engineer"
-}, {
-  "title" : "Senior Data Scientist",
-  "company" : "Modernie Business Solutions (Pvt) Ltd",
-  "level" : "Senior",
-  "source" : "TopJobs.lk",
-  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001576916&ec=DEFZZZ",
-  "datePosted" : [ 2026, 11, 30, 0, 0 ],
-  "scrapedDate" : [ 2026, 11, 30 ],
-  "description" : "Senior Data Scientist"
-}, {
-  "title" : "Senior MLOps & DevOps Engineer",
-  "company" : "Modernie Business Solutions (Pvt) Ltd",
-  "level" : "Senior",
-  "source" : "TopJobs.lk",
-  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001576914&ec=DEFZZZ",
-  "datePosted" : [ 2026, 11, 30, 0, 0 ],
-  "scrapedDate" : [ 2026, 11, 30 ],
-  "description" : "Senior MLOps & DevOps Engineer"
-}, {
-  "title" : "Cloud Architect - UAE (1)",
-  "company" : "John Keells IT",
-  "level" : "Junior/SE",
-  "source" : "TopJobs.lk",
-  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000049&jc=0001576854&ec=0000000313",
-  "datePosted" : [ 2026, 11, 30, 0, 0 ],
-  "scrapedDate" : [ 2026, 11, 30 ],
-  "description" : "Cloud Architect - UAE (1)"
-}, {
   "title" : "Android Tech Lead",
   "company" : "Fortunaglobal (Pvt) Limited",
   "level" : "Senior",
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001573395&ec=DEFZZZ",
   "datePosted" : [ 2026, 11, 26, 12, 0 ],
-  "scrapedDate" : [ 2026, 11, 30 ],
+  "scrapedDate" : [ 2026, 12, 1 ],
   "description" : "Android Tech Lead"
 }, {
   "title" : "Intern - Data Science & Analytics (1)",
@@ -176,7 +194,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000094&jc=0001575941&ec=0000000111",
   "datePosted" : [ 2026, 11, 26, 12, 0 ],
-  "scrapedDate" : [ 2026, 11, 30 ],
+  "scrapedDate" : [ 2026, 12, 1 ],
   "description" : "Intern - Data Science & Analytics (1)"
 }, {
   "title" : "Mobile App Publishing & Release Specialist (iOS & Android) | Full Stack Developer | Mobile App Developer",
@@ -185,7 +203,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001575900&ec=DEFZZZ",
   "datePosted" : [ 2026, 11, 26, 12, 0 ],
-  "scrapedDate" : [ 2026, 11, 30 ],
+  "scrapedDate" : [ 2026, 12, 1 ],
   "description" : "Mobile App Publishing & Release Specialist (iOS & Android) | Full Stack Developer | Mobile App Developer"
 }, {
   "title" : "Trainee - Data Analytics",
@@ -194,7 +212,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001575715&ec=DEFZZZ",
   "datePosted" : [ 2026, 11, 26, 12, 0 ],
-  "scrapedDate" : [ 2026, 11, 30 ],
+  "scrapedDate" : [ 2026, 12, 1 ],
   "description" : "Trainee - Data Analytics"
 }, {
   "title" : "E-Commerce Executive | System Implementation Engineer",
@@ -221,7 +239,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001575382&ec=DEFZZZ",
   "datePosted" : [ 2026, 11, 25, 12, 0 ],
-  "scrapedDate" : [ 2026, 11, 30 ],
+  "scrapedDate" : [ 2026, 12, 1 ],
   "description" : "AI Content Creator"
 }, {
   "title" : "Cybersecurity Analyst (1)",
@@ -230,7 +248,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000062&jc=0001575294&ec=0000000576",
   "datePosted" : [ 2026, 11, 25, 12, 0 ],
-  "scrapedDate" : [ 2026, 11, 30 ],
+  "scrapedDate" : [ 2026, 12, 1 ],
   "description" : "Cybersecurity Analyst (1)"
 }, {
   "title" : "AI & Backend Engineer (Python)",
@@ -239,7 +257,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001575279&ec=DEFZZZ",
   "datePosted" : [ 2026, 11, 25, 12, 0 ],
-  "scrapedDate" : [ 2026, 11, 30 ],
+  "scrapedDate" : [ 2026, 12, 1 ],
   "description" : "AI & Backend Engineer (Python)"
 }, {
   "title" : "Senior QA Automation Engineer",
@@ -248,7 +266,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001575275&ec=DEFZZZ",
   "datePosted" : [ 2026, 11, 25, 12, 0 ],
-  "scrapedDate" : [ 2026, 11, 30 ],
+  "scrapedDate" : [ 2026, 12, 1 ],
   "description" : "Senior QA Automation Engineer"
 }, {
   "title" : "QA Engineer",
@@ -257,7 +275,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001575077&ec=DEFZZZ",
   "datePosted" : [ 2026, 11, 25, 12, 0 ],
-  "scrapedDate" : [ 2026, 11, 30 ],
+  "scrapedDate" : [ 2026, 12, 1 ],
   "description" : "QA Engineer"
 }, {
   "title" : "Software Engineer",
@@ -266,7 +284,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001574727&ec=DEFZZZ",
   "datePosted" : [ 2026, 11, 23, 12, 0 ],
-  "scrapedDate" : [ 2026, 11, 30 ],
+  "scrapedDate" : [ 2026, 12, 1 ],
   "description" : "Software Engineer"
 }, {
   "title" : "Risk & Governance Engineer",
@@ -275,7 +293,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001574535&ec=DEFZZZ",
   "datePosted" : [ 2026, 11, 23, 12, 0 ],
-  "scrapedDate" : [ 2026, 11, 30 ],
+  "scrapedDate" : [ 2026, 12, 1 ],
   "description" : "Risk & Governance Engineer"
 }, {
   "title" : "Junior Data Analyst (1)",
@@ -284,7 +302,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000064&jc=0001574893&ec=0000000603",
   "datePosted" : [ 2026, 11, 23, 12, 0 ],
-  "scrapedDate" : [ 2026, 11, 30 ],
+  "scrapedDate" : [ 2026, 12, 1 ],
   "description" : "Junior Data Analyst (1)"
 }, {
   "title" : "Data Engineer (1)",
@@ -302,7 +320,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000492&jc=0001574377&ec=0000000661",
   "datePosted" : [ 2026, 11, 21, 12, 0 ],
-  "scrapedDate" : [ 2026, 11, 30 ],
+  "scrapedDate" : [ 2026, 12, 1 ],
   "description" : "Senior Database Administrator (1)"
 }, {
   "title" : "Quality Assurance Engineer",
@@ -590,7 +608,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001574157&ec=DEFZZZ",
   "datePosted" : [ 2026, 11, 20, 12, 0 ],
-  "scrapedDate" : [ 2026, 11, 30 ],
+  "scrapedDate" : [ 2026, 12, 1 ],
   "description" : "Chief Information Security Officer - (CISO)"
 }, {
   "title" : "Intern - Product Development (1)",
@@ -599,7 +617,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000094&jc=0001574136&ec=0000000111",
   "datePosted" : [ 2026, 11, 20, 12, 0 ],
-  "scrapedDate" : [ 2026, 11, 30 ],
+  "scrapedDate" : [ 2026, 12, 1 ],
   "description" : "Intern - Product Development (1)"
 }, {
   "title" : "Technical Lead & Solution Architect - Papua New Guinea",
@@ -608,7 +626,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001574047&ec=DEFZZZ",
   "datePosted" : [ 2026, 11, 20, 12, 0 ],
-  "scrapedDate" : [ 2026, 11, 30 ],
+  "scrapedDate" : [ 2026, 12, 1 ],
   "description" : "Technical Lead & Solution Architect - Papua New Guinea"
 }, {
   "title" : "Technical Lead - Software Engineering and Devops",
@@ -617,7 +635,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000377&jc=0001573846&ec=0000000495",
   "datePosted" : [ 2026, 11, 20, 12, 0 ],
-  "scrapedDate" : [ 2026, 11, 30 ],
+  "scrapedDate" : [ 2026, 12, 1 ],
   "description" : "Technical Lead - Software Engineering and Devops"
 }, {
   "title" : "Senior Data Analyst",
@@ -626,7 +644,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001573773&ec=DEFZZZ",
   "datePosted" : [ 2026, 11, 20, 12, 0 ],
-  "scrapedDate" : [ 2026, 11, 30 ],
+  "scrapedDate" : [ 2026, 12, 1 ],
   "description" : "Senior Data Analyst"
 }, {
   "title" : "Associate Software Engineer - Full Stack",
@@ -635,7 +653,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001573771&ec=DEFZZZ",
   "datePosted" : [ 2026, 11, 20, 12, 0 ],
-  "scrapedDate" : [ 2026, 11, 30 ],
+  "scrapedDate" : [ 2026, 12, 1 ],
   "description" : "Associate Software Engineer - Full Stack"
 }, {
   "title" : "Full Stack Developer Intern",
@@ -644,7 +662,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001573591&ec=DEFZZZ",
   "datePosted" : [ 2026, 11, 19, 12, 0 ],
-  "scrapedDate" : [ 2026, 11, 30 ],
+  "scrapedDate" : [ 2026, 12, 1 ],
   "description" : "Full Stack Developer Intern"
 }, {
   "title" : "Software Engineer",
@@ -653,7 +671,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001573547&ec=DEFZZZ",
   "datePosted" : [ 2026, 11, 19, 12, 0 ],
-  "scrapedDate" : [ 2026, 11, 30 ],
+  "scrapedDate" : [ 2026, 12, 1 ],
   "description" : "Software Engineer"
 }, {
   "title" : "Associate Project Coordinator - Agile (Software Development)",
@@ -662,7 +680,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001573302&ec=DEFZZZ",
   "datePosted" : [ 2026, 11, 19, 12, 0 ],
-  "scrapedDate" : [ 2026, 11, 30 ],
+  "scrapedDate" : [ 2026, 12, 1 ],
   "description" : "Associate Project Coordinator - Agile (Software Development)"
 }, {
   "title" : "Associate Software Engineer - AI | BI",
@@ -671,7 +689,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001573301&ec=DEFZZZ",
   "datePosted" : [ 2026, 11, 19, 12, 0 ],
-  "scrapedDate" : [ 2026, 11, 30 ],
+  "scrapedDate" : [ 2026, 12, 1 ],
   "description" : "Associate Software Engineer - AI | BI"
 }, {
   "title" : "Full Stack Developer",
@@ -680,7 +698,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001573137&ec=DEFZZZ",
   "datePosted" : [ 2026, 11, 19, 12, 0 ],
-  "scrapedDate" : [ 2026, 11, 30 ],
+  "scrapedDate" : [ 2026, 12, 1 ],
   "description" : "Full Stack Developer"
 }, {
   "title" : "Application Developer - Night Shift",
@@ -689,7 +707,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001573056&ec=DEFZZZ",
   "datePosted" : [ 2026, 11, 18, 12, 0 ],
-  "scrapedDate" : [ 2026, 11, 30 ],
+  "scrapedDate" : [ 2026, 12, 1 ],
   "description" : "Application Developer - Night Shift"
 }, {
   "title" : "Senior Executive - Information Security",
@@ -698,7 +716,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001572881&ec=DEFZZZ",
   "datePosted" : [ 2026, 11, 18, 12, 0 ],
-  "scrapedDate" : [ 2026, 11, 30 ],
+  "scrapedDate" : [ 2026, 12, 1 ],
   "description" : "Senior Executive - Information Security"
 }, {
   "title" : "Associate Technical Lead | Technical Lead - Java & React",
@@ -707,7 +725,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000494&jc=0001572541&ec=0000000666",
   "datePosted" : [ 2026, 11, 18, 12, 0 ],
-  "scrapedDate" : [ 2026, 11, 30 ],
+  "scrapedDate" : [ 2026, 12, 1 ],
   "description" : "Associate Technical Lead | Technical Lead - Java & React"
 }, {
   "title" : "Senior Quality Assurance Engineer (1)",
@@ -725,7 +743,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001572447&ec=DEFZZZ",
   "datePosted" : [ 2026, 11, 17, 12, 0 ],
-  "scrapedDate" : [ 2026, 11, 30 ],
+  "scrapedDate" : [ 2026, 12, 1 ],
   "description" : "Experienced AI Technology Freelancer"
 }, {
   "title" : "AI & Automation Specialist",
@@ -734,7 +752,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001572253&ec=DEFZZZ",
   "datePosted" : [ 2026, 11, 17, 12, 0 ],
-  "scrapedDate" : [ 2026, 11, 30 ],
+  "scrapedDate" : [ 2026, 12, 1 ],
   "description" : "AI & Automation Specialist"
 }, {
   "title" : "Senior MERN Stack Developer",
@@ -916,31 +934,4 @@
   "datePosted" : [ 2026, 11, 17, 2, 41, 4, 104522170 ],
   "scrapedDate" : [ 2026, 11, 16 ],
   "description" : "Document and Quality Controller (Contract Basis) Educational Qualifications Bachelor's degree in Information Technology or related field. Professional Qualification Professional Certification in following IT disciplines will be preferred Certification in ISO 9001 ITIL Foundation, COBIT certifications, ISO 20000 Implementer ﻿Previous Work Experience Should have a minimum of two (02) years of experience in process document management / Quality Control Technical writing experience, Quality assurance and control experience and Knowledge in best practices and standards Age Limit 35 years or below as at the closing date of the Application Contract Period The total contract period will be 03 years (Subject to review of performance annually) Salary Scale Negotiable; An attractive remuneration package will be offered based on the candidate's profile. Other Attributes Self-motivated and Results oriented Highly innovative with excellent problem solving skills Expected to work beyond normal working hours and week-ends/holidays PLEASE CLICK THE APPLY BUTTON TO SEND YOUR CV VIA XPRESSJOBS"
-}, {
-  "title" : "AI & Automation Associate",
-  "company" : "Beyond EQT Real Estate Development Ltd",
-  "level" : "Associate",
-  "source" : "TopJobs.lk",
-  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001571868&ec=DEFZZZ",
-  "datePosted" : [ 2026, 11, 16, 12, 0 ],
-  "scrapedDate" : [ 2026, 11, 30 ],
-  "description" : "AI & Automation Associate"
-}, {
-  "title" : "Intern - Software Development",
-  "company" : "Arrogance Technologies (Pvt) Ltd",
-  "level" : "Intern",
-  "source" : "TopJobs.lk",
-  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001571856&ec=DEFZZZ",
-  "datePosted" : [ 2026, 11, 16, 12, 0 ],
-  "scrapedDate" : [ 2026, 11, 30 ],
-  "description" : "Intern - Software Development"
-}, {
-  "title" : "Quality Assurance Trainee",
-  "company" : "Inqbaytor Pte Ltd",
-  "level" : "Associate",
-  "source" : "TopJobs.lk",
-  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001571766&ec=DEFZZZ",
-  "datePosted" : [ 2026, 11, 16, 12, 0 ],
-  "scrapedDate" : [ 2026, 11, 30 ],
-  "description" : "Quality Assurance Trainee"
 } ]

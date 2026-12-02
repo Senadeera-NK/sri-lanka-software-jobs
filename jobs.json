@@ -1,4 +1,58 @@
 [ {
+  "title" : "QA Intern (Software Testing)",
+  "company" : "Stepio AI Inc",
+  "level" : "Intern",
+  "source" : "Rooster.jobs",
+  "link" : "https://rooster.jobs/jobs/520221",
+  "datePosted" : [ 2026, 12, 2, 8, 1, 21 ],
+  "scrapedDate" : [ 2026, 12, 2 ],
+  "description" : "Stepio.ai is an award-winning AI platform (Gold, Best AI Solution in Media, National AI Awards 2026) that turns product walkthroughs into narrated training videos, step-by-step guides and documentation in 100+ languages. We are a small, fast-moving team and are looking for a QA Intern to help us ship a reliable product to customers worldwide. What you will do: - Test the Stepio web app, Chrome extension and desktop app before each release - Write and run test cases for new features and regression testing - Check generated videos, voiceovers and guides across multiple languages - Report bugs clearly with steps, screenshots and recordings in Jira - Verify fixes and work closely with the developers and founder What we are looking for: - Undergraduate or recent graduate in IT, Computer Science or Software Engineering - Basic understanding of software testing concepts and the SDLC - Strong attention to detail and clear written English - Curious, self-driven and comfortable working remotely - Bonus: knowledge of other languages, API testing (Postman) or automation (Playwright, Selenium) What you get: - Hands-on experience testing a real AI product used by global customers - Mentorship from a tech lead with 20 years of software experience - Fully remote work from anywhere in Sri Lanka - Service letter on completion, with a chance of a permanent role"
+}, {
+  "title" : "Java Engineer (VA Fixing)",
+  "company" : "ORYSYS Limited",
+  "level" : "Junior/SE",
+  "source" : "TopJobs.lk",
+  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001573209&ec=DEFZZZ",
+  "datePosted" : [ 2026, 12, 2, 0, 0 ],
+  "scrapedDate" : [ 2026, 12, 2 ],
+  "description" : "Java Engineer (VA Fixing)"
+}, {
+  "title" : "Senior Java Engineer (VA Fixing)",
+  "company" : "ORYSYS Limited",
+  "level" : "Senior",
+  "source" : "TopJobs.lk",
+  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001573194&ec=DEFZZZ",
+  "datePosted" : [ 2026, 12, 2, 0, 0 ],
+  "scrapedDate" : [ 2026, 12, 2 ],
+  "description" : "Senior Java Engineer (VA Fixing)"
+}, {
+  "title" : "Senior QA Engineer",
+  "company" : "Ateam Software (Pvt) Ltd",
+  "level" : "Senior",
+  "source" : "TopJobs.lk",
+  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001574198&ec=DEFZZZ",
+  "datePosted" : [ 2026, 12, 2, 0, 0 ],
+  "scrapedDate" : [ 2026, 12, 2 ],
+  "description" : "Senior QA Engineer"
+}, {
+  "title" : "Software Engineer / Associate Software Engineer",
+  "company" : "Afisol (Pvt) Ltd",
+  "level" : "Associate",
+  "source" : "TopJobs.lk",
+  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001576421&ec=DEFZZZ",
+  "datePosted" : [ 2026, 12, 2, 0, 0 ],
+  "scrapedDate" : [ 2026, 12, 2 ],
+  "description" : "Software Engineer / Associate Software Engineer"
+}, {
+  "title" : "Full Stack Software Engineer",
+  "company" : "Aexis Medical Lanka (PVT) Ltd",
+  "level" : "Junior/SE",
+  "source" : "TopJobs.lk",
+  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001577020&ec=DEFZZZ",
+  "datePosted" : [ 2026, 12, 2, 0, 0 ],
+  "scrapedDate" : [ 2026, 12, 2 ],
+  "description" : "Full Stack Software Engineer"
+}, {
   "title" : "Data Engineer",
   "company" : "ORYSYS Limited",
   "level" : "Junior/SE",
@@ -26,33 +80,6 @@
   "scrapedDate" : [ 2026, 12, 2 ],
   "description" : "Senior Data Engineer"
 }, {
-  "title" : "Java Engineer (VA Fixing)",
-  "company" : "ORYSYS Limited",
-  "level" : "Junior/SE",
-  "source" : "TopJobs.lk",
-  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001573209&ec=DEFZZZ",
-  "datePosted" : [ 2026, 12, 1, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 2 ],
-  "description" : "Java Engineer (VA Fixing)"
-}, {
-  "title" : "Senior Java Engineer (VA Fixing)",
-  "company" : "ORYSYS Limited",
-  "level" : "Senior",
-  "source" : "TopJobs.lk",
-  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001573194&ec=DEFZZZ",
-  "datePosted" : [ 2026, 12, 1, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 2 ],
-  "description" : "Senior Java Engineer (VA Fixing)"
-}, {
-  "title" : "Senior QA Engineer",
-  "company" : "Ateam Software (Pvt) Ltd",
-  "level" : "Senior",
-  "source" : "TopJobs.lk",
-  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001574198&ec=DEFZZZ",
-  "datePosted" : [ 2026, 12, 1, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 2 ],
-  "description" : "Senior QA Engineer"
-}, {
   "title" : "Information Security Engineer (1)",
   "company" : "CMS (Pvt) Ltd",
   "level" : "Junior/SE",
@@ -70,24 +97,6 @@
   "datePosted" : [ 2026, 12, 1, 12, 0 ],
   "scrapedDate" : [ 2026, 12, 2 ],
   "description" : "Senior Application Security Engineer (1)"
-}, {
-  "title" : "Software Engineer / Associate Software Engineer",
-  "company" : "Afisol (Pvt) Ltd",
-  "level" : "Associate",
-  "source" : "TopJobs.lk",
-  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001576421&ec=DEFZZZ",
-  "datePosted" : [ 2026, 12, 1, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 2 ],
-  "description" : "Software Engineer / Associate Software Engineer"
-}, {
-  "title" : "Full Stack Software Engineer",
-  "company" : "Aexis Medical Lanka (PVT) Ltd",
-  "level" : "Junior/SE",
-  "source" : "TopJobs.lk",
-  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001577020&ec=DEFZZZ",
-  "datePosted" : [ 2026, 12, 1, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 2 ],
-  "description" : "Full Stack Software Engineer"
 }, {
   "title" : "Data Engineer (1)",
   "company" : "Micronet Global Services (Pvt) Ltd",
@@ -115,6 +124,24 @@
   "datePosted" : [ 2026, 12, 1, 12, 0 ],
   "scrapedDate" : [ 2026, 12, 2 ],
   "description" : "Senior Quality Assurance Engineer"
+}, {
+  "title" : "Senior Engineer - Business Intelligence (1)",
+  "company" : "Expolanka Freight (Pvt) Ltd",
+  "level" : "Senior",
+  "source" : "TopJobs.lk",
+  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000280&jc=0001577593&ec=0000000510",
+  "datePosted" : [ 2026, 12, 1, 12, 0 ],
+  "scrapedDate" : [ 2026, 12, 2 ],
+  "description" : "Senior Engineer - Business Intelligence (1)"
+}, {
+  "title" : "Automation Engineer",
+  "company" : "Dijital Team",
+  "level" : "Junior/SE",
+  "source" : "TopJobs.lk",
+  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001577481&ec=DEFZZZ",
+  "datePosted" : [ 2026, 12, 1, 12, 0 ],
+  "scrapedDate" : [ 2026, 12, 2 ],
+  "description" : "Automation Engineer"
 }, {
   "title" : "Software Developer - AI & Business Automation",
   "company" : "Company Name Withheld",

@@ -1,4 +1,121 @@
 [ {
+  "title" : "Data Engineer",
+  "company" : "ORYSYS Limited",
+  "level" : "Junior/SE",
+  "source" : "TopJobs.lk",
+  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001572536&ec=DEFZZZ",
+  "datePosted" : [ 2026, 12, 1, 12, 0 ],
+  "scrapedDate" : [ 2026, 12, 2 ],
+  "description" : "Data Engineer"
+}, {
+  "title" : "Tech Lead - AI",
+  "company" : "ORYSYS Limited",
+  "level" : "Senior",
+  "source" : "TopJobs.lk",
+  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001572539&ec=DEFZZZ",
+  "datePosted" : [ 2026, 12, 1, 12, 0 ],
+  "scrapedDate" : [ 2026, 12, 2 ],
+  "description" : "Tech Lead - AI"
+}, {
+  "title" : "Senior Data Engineer",
+  "company" : "ORYSYS Limited",
+  "level" : "Senior",
+  "source" : "TopJobs.lk",
+  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001572537&ec=DEFZZZ",
+  "datePosted" : [ 2026, 12, 1, 12, 0 ],
+  "scrapedDate" : [ 2026, 12, 2 ],
+  "description" : "Senior Data Engineer"
+}, {
+  "title" : "Java Engineer (VA Fixing)",
+  "company" : "ORYSYS Limited",
+  "level" : "Junior/SE",
+  "source" : "TopJobs.lk",
+  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001573209&ec=DEFZZZ",
+  "datePosted" : [ 2026, 12, 1, 12, 0 ],
+  "scrapedDate" : [ 2026, 12, 2 ],
+  "description" : "Java Engineer (VA Fixing)"
+}, {
+  "title" : "Senior Java Engineer (VA Fixing)",
+  "company" : "ORYSYS Limited",
+  "level" : "Senior",
+  "source" : "TopJobs.lk",
+  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001573194&ec=DEFZZZ",
+  "datePosted" : [ 2026, 12, 1, 12, 0 ],
+  "scrapedDate" : [ 2026, 12, 2 ],
+  "description" : "Senior Java Engineer (VA Fixing)"
+}, {
+  "title" : "Senior QA Engineer",
+  "company" : "Ateam Software (Pvt) Ltd",
+  "level" : "Senior",
+  "source" : "TopJobs.lk",
+  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001574198&ec=DEFZZZ",
+  "datePosted" : [ 2026, 12, 1, 12, 0 ],
+  "scrapedDate" : [ 2026, 12, 2 ],
+  "description" : "Senior QA Engineer"
+}, {
+  "title" : "Information Security Engineer (1)",
+  "company" : "CMS (Pvt) Ltd",
+  "level" : "Junior/SE",
+  "source" : "TopJobs.lk",
+  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000271&jc=0001539697&ec=0000000350",
+  "datePosted" : [ 2026, 12, 1, 12, 0 ],
+  "scrapedDate" : [ 2026, 12, 2 ],
+  "description" : "Information Security Engineer (1)"
+}, {
+  "title" : "Senior Application Security Engineer (1)",
+  "company" : "CMS (Pvt) Ltd",
+  "level" : "Senior",
+  "source" : "TopJobs.lk",
+  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000271&jc=0001562903&ec=0000000350",
+  "datePosted" : [ 2026, 12, 1, 12, 0 ],
+  "scrapedDate" : [ 2026, 12, 2 ],
+  "description" : "Senior Application Security Engineer (1)"
+}, {
+  "title" : "Software Engineer / Associate Software Engineer",
+  "company" : "Afisol (Pvt) Ltd",
+  "level" : "Associate",
+  "source" : "TopJobs.lk",
+  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001576421&ec=DEFZZZ",
+  "datePosted" : [ 2026, 12, 1, 12, 0 ],
+  "scrapedDate" : [ 2026, 12, 2 ],
+  "description" : "Software Engineer / Associate Software Engineer"
+}, {
+  "title" : "Full Stack Software Engineer",
+  "company" : "Aexis Medical Lanka (PVT) Ltd",
+  "level" : "Junior/SE",
+  "source" : "TopJobs.lk",
+  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001577020&ec=DEFZZZ",
+  "datePosted" : [ 2026, 12, 1, 12, 0 ],
+  "scrapedDate" : [ 2026, 12, 2 ],
+  "description" : "Full Stack Software Engineer"
+}, {
+  "title" : "Data Engineer (1)",
+  "company" : "Micronet Global Services (Pvt) Ltd",
+  "level" : "Junior/SE",
+  "source" : "TopJobs.lk",
+  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000419&jc=0001577358&ec=0000000552",
+  "datePosted" : [ 2026, 12, 1, 12, 0 ],
+  "scrapedDate" : [ 2026, 12, 2 ],
+  "description" : "Data Engineer (1)"
+}, {
+  "title" : "PROCESS AUTOMATION ANALYST (1)",
+  "company" : "Nawaloka Hospitals PLC",
+  "level" : "Junior/SE",
+  "source" : "TopJobs.lk",
+  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000146&jc=0001577346&ec=0000000178",
+  "datePosted" : [ 2026, 12, 1, 12, 0 ],
+  "scrapedDate" : [ 2026, 12, 2 ],
+  "description" : "PROCESS AUTOMATION ANALYST (1)"
+}, {
+  "title" : "Senior Quality Assurance Engineer",
+  "company" : "Acentura Pvt Ltd",
+  "level" : "Senior",
+  "source" : "TopJobs.lk",
+  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000494&jc=0001577284&ec=0000000666",
+  "datePosted" : [ 2026, 12, 1, 12, 0 ],
+  "scrapedDate" : [ 2026, 12, 2 ],
+  "description" : "Senior Quality Assurance Engineer"
+}, {
   "title" : "Software Developer - AI & Business Automation",
   "company" : "Company Name Withheld",
   "level" : "Junior/SE",
@@ -8,103 +125,13 @@
   "scrapedDate" : [ 2026, 12, 1 ],
   "description" : "Software Developer - AI & Business Automation"
 }, {
-  "title" : "Data Engineer",
-  "company" : "ORYSYS Limited",
-  "level" : "Junior/SE",
-  "source" : "TopJobs.lk",
-  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001572536&ec=DEFZZZ",
-  "datePosted" : [ 2026, 11, 30, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 1 ],
-  "description" : "Data Engineer"
-}, {
-  "title" : "Tech Lead - AI",
-  "company" : "ORYSYS Limited",
-  "level" : "Senior",
-  "source" : "TopJobs.lk",
-  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001572539&ec=DEFZZZ",
-  "datePosted" : [ 2026, 11, 30, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 1 ],
-  "description" : "Tech Lead - AI"
-}, {
-  "title" : "Senior Data Engineer",
-  "company" : "ORYSYS Limited",
-  "level" : "Senior",
-  "source" : "TopJobs.lk",
-  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001572537&ec=DEFZZZ",
-  "datePosted" : [ 2026, 11, 30, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 1 ],
-  "description" : "Senior Data Engineer"
-}, {
-  "title" : "Java Engineer (VA Fixing)",
-  "company" : "ORYSYS Limited",
-  "level" : "Junior/SE",
-  "source" : "TopJobs.lk",
-  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001573209&ec=DEFZZZ",
-  "datePosted" : [ 2026, 11, 30, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 1 ],
-  "description" : "Java Engineer (VA Fixing)"
-}, {
-  "title" : "Senior Java Engineer (VA Fixing)",
-  "company" : "ORYSYS Limited",
-  "level" : "Senior",
-  "source" : "TopJobs.lk",
-  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001573194&ec=DEFZZZ",
-  "datePosted" : [ 2026, 11, 30, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 1 ],
-  "description" : "Senior Java Engineer (VA Fixing)"
-}, {
-  "title" : "Senior QA Engineer",
-  "company" : "Ateam Software (Pvt) Ltd",
-  "level" : "Senior",
-  "source" : "TopJobs.lk",
-  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001574198&ec=DEFZZZ",
-  "datePosted" : [ 2026, 11, 30, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 1 ],
-  "description" : "Senior QA Engineer"
-}, {
-  "title" : "Information Security Engineer (1)",
-  "company" : "CMS (Pvt) Ltd",
-  "level" : "Junior/SE",
-  "source" : "TopJobs.lk",
-  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000271&jc=0001539697&ec=0000000350",
-  "datePosted" : [ 2026, 11, 30, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 1 ],
-  "description" : "Information Security Engineer (1)"
-}, {
-  "title" : "Senior Application Security Engineer (1)",
-  "company" : "CMS (Pvt) Ltd",
-  "level" : "Senior",
-  "source" : "TopJobs.lk",
-  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000271&jc=0001562903&ec=0000000350",
-  "datePosted" : [ 2026, 11, 30, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 1 ],
-  "description" : "Senior Application Security Engineer (1)"
-}, {
-  "title" : "Software Engineer / Associate Software Engineer",
-  "company" : "Afisol (Pvt) Ltd",
-  "level" : "Associate",
-  "source" : "TopJobs.lk",
-  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001576421&ec=DEFZZZ",
-  "datePosted" : [ 2026, 11, 30, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 1 ],
-  "description" : "Software Engineer / Associate Software Engineer"
-}, {
-  "title" : "Full Stack Software Engineer",
-  "company" : "Aexis Medical Lanka (PVT) Ltd",
-  "level" : "Junior/SE",
-  "source" : "TopJobs.lk",
-  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001577020&ec=DEFZZZ",
-  "datePosted" : [ 2026, 11, 30, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 1 ],
-  "description" : "Full Stack Software Engineer"
-}, {
   "title" : "Engineer | Senior Engineer - Data Engineering",
   "company" : "Acentura Pvt Ltd",
   "level" : "Senior",
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000494&jc=0001576948&ec=0000000666",
   "datePosted" : [ 2026, 11, 30, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 1 ],
+  "scrapedDate" : [ 2026, 12, 2 ],
   "description" : "Engineer | Senior Engineer - Data Engineering"
 }, {
   "title" : "Full Stack Engineer - Java & React",
@@ -113,7 +140,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000494&jc=0001576947&ec=0000000666",
   "datePosted" : [ 2026, 11, 30, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 1 ],
+  "scrapedDate" : [ 2026, 12, 2 ],
   "description" : "Full Stack Engineer - Java & React"
 }, {
   "title" : "Senior Machine Learning Engineer",
@@ -122,7 +149,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001576917&ec=DEFZZZ",
   "datePosted" : [ 2026, 11, 30, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 1 ],
+  "scrapedDate" : [ 2026, 12, 2 ],
   "description" : "Senior Machine Learning Engineer"
 }, {
   "title" : "Senior Data Scientist",
@@ -131,7 +158,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001576916&ec=DEFZZZ",
   "datePosted" : [ 2026, 11, 30, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 1 ],
+  "scrapedDate" : [ 2026, 12, 2 ],
   "description" : "Senior Data Scientist"
 }, {
   "title" : "Senior MLOps & DevOps Engineer",
@@ -140,7 +167,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001576914&ec=DEFZZZ",
   "datePosted" : [ 2026, 11, 30, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 1 ],
+  "scrapedDate" : [ 2026, 12, 2 ],
   "description" : "Senior MLOps & DevOps Engineer"
 }, {
   "title" : "Cloud Architect - UAE (1)",
@@ -149,7 +176,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000049&jc=0001576854&ec=0000000313",
   "datePosted" : [ 2026, 11, 30, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 1 ],
+  "scrapedDate" : [ 2026, 12, 2 ],
   "description" : "Cloud Architect - UAE (1)"
 }, {
   "title" : "Technical Lead (AI & Application Development) - Night Shift",
@@ -158,7 +185,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001577093&ec=DEFZZZ",
   "datePosted" : [ 2026, 11, 30, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 1 ],
+  "scrapedDate" : [ 2026, 12, 2 ],
   "description" : "Technical Lead (AI & Application Development) - Night Shift"
 }, {
   "title" : "DevSecOps Engineer",
@@ -167,7 +194,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001577073&ec=DEFZZZ",
   "datePosted" : [ 2026, 11, 30, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 1 ],
+  "scrapedDate" : [ 2026, 12, 2 ],
   "description" : "DevSecOps Engineer"
 }, {
   "title" : "QA Engineer",
@@ -185,7 +212,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001573395&ec=DEFZZZ",
   "datePosted" : [ 2026, 11, 26, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 1 ],
+  "scrapedDate" : [ 2026, 12, 2 ],
   "description" : "Android Tech Lead"
 }, {
   "title" : "Intern - Data Science & Analytics (1)",
@@ -194,7 +221,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000094&jc=0001575941&ec=0000000111",
   "datePosted" : [ 2026, 11, 26, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 1 ],
+  "scrapedDate" : [ 2026, 12, 2 ],
   "description" : "Intern - Data Science & Analytics (1)"
 }, {
   "title" : "Mobile App Publishing & Release Specialist (iOS & Android) | Full Stack Developer | Mobile App Developer",
@@ -203,7 +230,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001575900&ec=DEFZZZ",
   "datePosted" : [ 2026, 11, 26, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 1 ],
+  "scrapedDate" : [ 2026, 12, 2 ],
   "description" : "Mobile App Publishing & Release Specialist (iOS & Android) | Full Stack Developer | Mobile App Developer"
 }, {
   "title" : "Trainee - Data Analytics",
@@ -212,7 +239,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001575715&ec=DEFZZZ",
   "datePosted" : [ 2026, 11, 26, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 1 ],
+  "scrapedDate" : [ 2026, 12, 2 ],
   "description" : "Trainee - Data Analytics"
 }, {
   "title" : "E-Commerce Executive | System Implementation Engineer",
@@ -239,7 +266,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001575382&ec=DEFZZZ",
   "datePosted" : [ 2026, 11, 25, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 1 ],
+  "scrapedDate" : [ 2026, 12, 2 ],
   "description" : "AI Content Creator"
 }, {
   "title" : "Cybersecurity Analyst (1)",
@@ -248,7 +275,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000062&jc=0001575294&ec=0000000576",
   "datePosted" : [ 2026, 11, 25, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 1 ],
+  "scrapedDate" : [ 2026, 12, 2 ],
   "description" : "Cybersecurity Analyst (1)"
 }, {
   "title" : "AI & Backend Engineer (Python)",
@@ -257,7 +284,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001575279&ec=DEFZZZ",
   "datePosted" : [ 2026, 11, 25, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 1 ],
+  "scrapedDate" : [ 2026, 12, 2 ],
   "description" : "AI & Backend Engineer (Python)"
 }, {
   "title" : "Senior QA Automation Engineer",
@@ -266,7 +293,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001575275&ec=DEFZZZ",
   "datePosted" : [ 2026, 11, 25, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 1 ],
+  "scrapedDate" : [ 2026, 12, 2 ],
   "description" : "Senior QA Automation Engineer"
 }, {
   "title" : "QA Engineer",
@@ -275,7 +302,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001575077&ec=DEFZZZ",
   "datePosted" : [ 2026, 11, 25, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 1 ],
+  "scrapedDate" : [ 2026, 12, 2 ],
   "description" : "QA Engineer"
 }, {
   "title" : "Software Engineer",
@@ -284,7 +311,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001574727&ec=DEFZZZ",
   "datePosted" : [ 2026, 11, 23, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 1 ],
+  "scrapedDate" : [ 2026, 12, 2 ],
   "description" : "Software Engineer"
 }, {
   "title" : "Risk & Governance Engineer",
@@ -293,7 +320,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001574535&ec=DEFZZZ",
   "datePosted" : [ 2026, 11, 23, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 1 ],
+  "scrapedDate" : [ 2026, 12, 2 ],
   "description" : "Risk & Governance Engineer"
 }, {
   "title" : "Junior Data Analyst (1)",
@@ -302,7 +329,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000064&jc=0001574893&ec=0000000603",
   "datePosted" : [ 2026, 11, 23, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 1 ],
+  "scrapedDate" : [ 2026, 12, 2 ],
   "description" : "Junior Data Analyst (1)"
 }, {
   "title" : "Data Engineer (1)",
@@ -320,7 +347,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000492&jc=0001574377&ec=0000000661",
   "datePosted" : [ 2026, 11, 21, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 1 ],
+  "scrapedDate" : [ 2026, 12, 2 ],
   "description" : "Senior Database Administrator (1)"
 }, {
   "title" : "Quality Assurance Engineer",
@@ -608,7 +635,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001574157&ec=DEFZZZ",
   "datePosted" : [ 2026, 11, 20, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 1 ],
+  "scrapedDate" : [ 2026, 12, 2 ],
   "description" : "Chief Information Security Officer - (CISO)"
 }, {
   "title" : "Intern - Product Development (1)",
@@ -617,7 +644,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000094&jc=0001574136&ec=0000000111",
   "datePosted" : [ 2026, 11, 20, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 1 ],
+  "scrapedDate" : [ 2026, 12, 2 ],
   "description" : "Intern - Product Development (1)"
 }, {
   "title" : "Technical Lead & Solution Architect - Papua New Guinea",
@@ -626,7 +653,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001574047&ec=DEFZZZ",
   "datePosted" : [ 2026, 11, 20, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 1 ],
+  "scrapedDate" : [ 2026, 12, 2 ],
   "description" : "Technical Lead & Solution Architect - Papua New Guinea"
 }, {
   "title" : "Technical Lead - Software Engineering and Devops",
@@ -635,7 +662,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000377&jc=0001573846&ec=0000000495",
   "datePosted" : [ 2026, 11, 20, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 1 ],
+  "scrapedDate" : [ 2026, 12, 2 ],
   "description" : "Technical Lead - Software Engineering and Devops"
 }, {
   "title" : "Senior Data Analyst",
@@ -644,7 +671,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001573773&ec=DEFZZZ",
   "datePosted" : [ 2026, 11, 20, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 1 ],
+  "scrapedDate" : [ 2026, 12, 2 ],
   "description" : "Senior Data Analyst"
 }, {
   "title" : "Associate Software Engineer - Full Stack",
@@ -653,7 +680,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001573771&ec=DEFZZZ",
   "datePosted" : [ 2026, 11, 20, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 1 ],
+  "scrapedDate" : [ 2026, 12, 2 ],
   "description" : "Associate Software Engineer - Full Stack"
 }, {
   "title" : "Full Stack Developer Intern",
@@ -662,7 +689,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001573591&ec=DEFZZZ",
   "datePosted" : [ 2026, 11, 19, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 1 ],
+  "scrapedDate" : [ 2026, 12, 2 ],
   "description" : "Full Stack Developer Intern"
 }, {
   "title" : "Software Engineer",
@@ -671,7 +698,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001573547&ec=DEFZZZ",
   "datePosted" : [ 2026, 11, 19, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 1 ],
+  "scrapedDate" : [ 2026, 12, 2 ],
   "description" : "Software Engineer"
 }, {
   "title" : "Associate Project Coordinator - Agile (Software Development)",
@@ -680,7 +707,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001573302&ec=DEFZZZ",
   "datePosted" : [ 2026, 11, 19, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 1 ],
+  "scrapedDate" : [ 2026, 12, 2 ],
   "description" : "Associate Project Coordinator - Agile (Software Development)"
 }, {
   "title" : "Associate Software Engineer - AI | BI",
@@ -689,7 +716,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001573301&ec=DEFZZZ",
   "datePosted" : [ 2026, 11, 19, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 1 ],
+  "scrapedDate" : [ 2026, 12, 2 ],
   "description" : "Associate Software Engineer - AI | BI"
 }, {
   "title" : "Full Stack Developer",
@@ -698,7 +725,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001573137&ec=DEFZZZ",
   "datePosted" : [ 2026, 11, 19, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 1 ],
+  "scrapedDate" : [ 2026, 12, 2 ],
   "description" : "Full Stack Developer"
 }, {
   "title" : "Application Developer - Night Shift",
@@ -707,7 +734,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001573056&ec=DEFZZZ",
   "datePosted" : [ 2026, 11, 18, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 1 ],
+  "scrapedDate" : [ 2026, 12, 2 ],
   "description" : "Application Developer - Night Shift"
 }, {
   "title" : "Senior Executive - Information Security",
@@ -716,7 +743,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001572881&ec=DEFZZZ",
   "datePosted" : [ 2026, 11, 18, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 1 ],
+  "scrapedDate" : [ 2026, 12, 2 ],
   "description" : "Senior Executive - Information Security"
 }, {
   "title" : "Associate Technical Lead | Technical Lead - Java & React",
@@ -725,213 +752,6 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000494&jc=0001572541&ec=0000000666",
   "datePosted" : [ 2026, 11, 18, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 1 ],
+  "scrapedDate" : [ 2026, 12, 2 ],
   "description" : "Associate Technical Lead | Technical Lead - Java & React"
-}, {
-  "title" : "Senior Quality Assurance Engineer (1)",
-  "company" : "Expolanka Freight (Pvt) Ltd",
-  "level" : "Senior",
-  "source" : "TopJobs.lk",
-  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000280&jc=0001572035&ec=0000000510",
-  "datePosted" : [ 2026, 11, 17, 12, 0 ],
-  "scrapedDate" : [ 2026, 11, 24 ],
-  "description" : "Senior Quality Assurance Engineer (1)"
-}, {
-  "title" : "Experienced AI Technology Freelancer",
-  "company" : "Company Name Withheld",
-  "level" : "Junior/SE",
-  "source" : "TopJobs.lk",
-  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001572447&ec=DEFZZZ",
-  "datePosted" : [ 2026, 11, 17, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 1 ],
-  "description" : "Experienced AI Technology Freelancer"
-}, {
-  "title" : "AI & Automation Specialist",
-  "company" : "Livest (Pvt) Ltd",
-  "level" : "Junior/SE",
-  "source" : "TopJobs.lk",
-  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001572253&ec=DEFZZZ",
-  "datePosted" : [ 2026, 11, 17, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 1 ],
-  "description" : "AI & Automation Specialist"
-}, {
-  "title" : "Senior MERN Stack Developer",
-  "company" : "GALILEO VENTURES (PVT) LTD",
-  "level" : "Senior",
-  "source" : "XpressJobs",
-  "link" : "https://xpress.jobs/jobs/view/350678",
-  "datePosted" : [ 2026, 11, 17, 2, 41, 22, 972251280 ],
-  "scrapedDate" : [ 2026, 11, 16 ],
-  "description" : "Senior MERN Stack Developer We are looking for a Senior MERN Stack Developer with 4 to 5 years of experience to design, develop, and support scalable web applications. The ideal candidate should have strong MERN experience, practical PostgreSQL knowledge, and the ability to work across frontend, backend, and database layers. Responsibilities Design and build scalable web applications using MongoDB, Express.js, React.js, and Node.js. Create reusable frontend components and high-quality React interfaces. Develop secure REST APIs and backend services. Design, maintain, and optimize MongoDB and PostgreSQL data structures. Write efficient SQL queries and support migrations and data handling. Implement authentication, authorization, and application security practices. Investigate performance issues and support production troubleshooting. Contribute to architecture, estimation, and technical planning. Review code and mentor junior team members. Work with QA and DevOps teams to support smooth releases. Required Skills 4 to 5 years of full-stack development experience. Strong hands-on experience with React.js, Node.js, Express.js, and MongoDB. Strong JavaScript and TypeScript skills. Practical experience with PostgreSQL and relational database design. Good understanding of REST APIs, asynchronous programming, and error handling. Experience with authentication, authorization, and secure coding. Strong debugging and problem-solving skills. Familiarity with Git and release workflows. Preferred Skills Experience with Redux, Redux Toolkit, or Zustand. Familiarity with Docker, cloud platforms, and CI/CD. Exposure to testing frameworks, caching, or real-time features. Experience working in Agile teams. What We Offer Meaningful ownership of product features and technical delivery. Collaborative team environment with room for growth. Opportunity to mentor and influence engineering standards. How to Apply Send your updated resume and a brief summary of relevant project work. Salary: Competitive, based on experience. PLEASE CLICK THE APPLY BUTTON TO SEND YOUR CV VIA XPRESSJOBS"
-}, {
-  "title" : "Trainee - Data Protection Officer",
-  "company" : "LOLC Holdings PLC",
-  "level" : "Associate",
-  "source" : "XpressJobs",
-  "link" : "https://xpress.jobs/jobs/view/351120",
-  "datePosted" : [ 2026, 11, 17, 2, 41, 22, 3370879 ],
-  "scrapedDate" : [ 2026, 11, 16 ],
-  "description" : "Trainee - Data Protection officer Key Responsibilities Maintaining data protection documentation, records, and trackers Coordinating PDPA implementation activities across Group companies Following up with relevant departments on outstanding data protection requirements Assisting with data protection assessments, reporting, and compliance monitoring Conducting research on data protection requirements and best practices Providing administrative and operational support to the Group Data Protection function The Profile Undergraduate or recent graduate in Law, Cybersecurity, Business Compliance, Risk Management or a related field. Strong interest in Data Privacy, Data Protection, Governance, Risk and Compliance. Basic understanding of data protection principles and privacy concepts. Familiarity with regulations such as GDPR, PDPA or other privacy frameworks would be an added advantage. Eagerness to learn and adapt in a dynamic environment. PLEASE CLICK THE APPLY BUTTON TO SEND YOUR CV VIA XPRESSJOBS"
-}, {
-  "title" : "IT Executive – Data & SQL Development",
-  "company" : "Singer Finance (Lanka) PLC",
-  "level" : "Junior/SE",
-  "source" : "XpressJobs",
-  "link" : "https://xpress.jobs/jobs/view/351324",
-  "datePosted" : [ 2026, 11, 17, 2, 41, 20, 561056742 ],
-  "scrapedDate" : [ 2026, 11, 16 ],
-  "description" : "IT Executive – Data & SQL Development Job Profile Develop and optimize SQL queries, stored procedures, and functions to support business needs. Design, enhance, and maintain ETL processes for efficient data extraction, transformation, and loading. Troubleshoot and resolve ETL and data integration issues to ensure seamless operations. Create and maintain reports and dashboards using SQL Server Reporting Services (SSRS). Support data warehousing initiatives, including data modeling, optimization, and performance tuning. Ensure accuracy, reliability, and consistency of organizational data across systems. Collaborate with internal teams to gather requirements and deliver tailored data and reporting solutions. Maintain clear documentation of data flows, technical processes, and reporting standards. Candidate Profile Successfully completed GCE Advanced Level (A/L) or equivalent. A Bachelor’s Degree in IT, Computer Science, or a relevant field. Experience in a similar capacity would be an added advantage. Strong knowledge of Microsoft SQL Server (T-SQL). Skilled in ETL pipelines with troubleshooting expertise (added advantage). Fluency in analyzing and optimizing queries and data processes. A dynamic and result-oriented individual with excellent interpersonal skills. Additional Information The position offers an attractive remuneration package, including fringe benefits stipulated by the Singer Group. PLEASE CLICK THE APPLY BUTTON TO SEND YOUR CV VIA XPRESSJOBS"
-}, {
-  "title" : "Software Engineer / ABAP Developer",
-  "company" : "Lanka Tiles PLC",
-  "level" : "Junior/SE",
-  "source" : "XpressJobs",
-  "link" : "https://xpress.jobs/jobs/view/351894",
-  "datePosted" : [ 2026, 11, 17, 2, 41, 15, 212982774 ],
-  "scrapedDate" : [ 2026, 11, 16 ],
-  "description" : "Software Engineer / ABAP Developer LANKATILES is a premier tile manufacturer in Sri Lanka. Established in 1977, the company has made its mark both locally and globally for its unique designs that amalgamate the best material, technology, industrial expertise, and creativity to create tiles that are of the highest quality and authenticity. With over four decades of industry leadership, we continue to redefine industry standards and expand our footprint. As we drive forward with our strategic growth, we are looking for an experienced and insightful Software Engineer / ABAP Developer to join our dynamic team. Key Responsibilities Design, develop, test, and maintain software applications, primarily using ABAP for SAP S/4HANA, along with Java, Python, and other programming languages as required. Work closely with functional teams to deliver efficient business solutions. Support ongoing SAP S/4HANA projects and ensure smooth system operations. Troubleshoot and resolve issues to maintain system performance. Qualifications & Experience Bachelor's degree in information technology, computer science, Software Engineering, or an equivalent qualification. 2+ years of hands-on experience in SAP ABAP development (Reports, Smart Forms, Enhancements, Interfaces, Workflows). Strong problem-solving skills, attention to detail, analytical, and a collaborative mindset. Exposure to SAP S/4HANA database structure, Knowledge of SAP functional modules will be an added advantage. Knowledge of Java, Python, PHP, MS SQL, and .NET is an advantage. Knowledge of FIORI Apps development is a value addition. An attractive remuneration package awaits the right candidate. PLEASE CLICK THE APPLY BUTTON TO SEND YOUR CV VIA XPRESSJOBS"
-}, {
-  "title" : "Senior Specialist - Symantec Email Security & Endpoint Security",
-  "company" : "HCL Technologies Lanka (Private) Limited",
-  "level" : "Senior",
-  "source" : "XpressJobs",
-  "link" : "https://xpress.jobs/jobs/view/351907",
-  "datePosted" : [ 2026, 11, 17, 2, 41, 14, 739557295 ],
-  "scrapedDate" : [ 2026, 11, 16 ],
-  "description" : "Senior Specialist - Symantec Email Security & Endpoint Security Job Summary We are seeking a skilled Senior Specialist - Symantec Email Security & Endpoint Security to provide advanced technical support, incident management, and operational administration of Symantec security solutions. The role involves troubleshooting complex security incidents, conducting root cause analysis, managing escalations, and ensuring the stability and effectiveness of the organization's endpoint and email security infrastructure. Key Responsibilities Provide L3 support for Symantec Endpoint Protection (SEP), Endpoint Detection & Response (EDR), and Symantec Email Security solutions. Troubleshoot and resolve complex technical and security-related incidents within defined SLAs. Perform root cause analysis (RCA) for critical incidents and implement preventive measures. Monitor endpoint and email security environments to identify, investigate, and remediate security threats. Manage Symantec Endpoint Protection Manager (SEPM), policies, client deployments, and security configurations. Analyze phishing, malware, spam, and ransomware incidents and recommend remediation actions. Collaborate with cross-functional teams to ensure seamless security operations. Create and maintain technical documentation, knowledge base articles, and operational procedures. Mentor junior team members and provide technical guidance and training. Ensure high customer satisfaction through timely issue resolution and effective communication. Required Skills Strong experience with Symantec Endpoint Protection (SEP). Hands-on experience with Symantec Email Security solutions. Good understanding of Endpoint Detection and Response (EDR) technologies. Expertise in troubleshooting endpoint and email security incidents. Knowledge of malware analysis, phishing investigations, and threat remediation. Experience with ticketing tools and SLA-driven support environments. Strong analytical, problem-solving, and root cause analysis skills. Excellent communication and stakeholder management abilities. Preferred Skills Experience with enterprise security operations and incident management. Familiarity with ITIL processes and service management frameworks. Knowledge of security best practices, endpoint hardening, and email security controls. Certifications (Preferred) Symantec Certified Specialist (SCS) ITIL Foundation Certification Experience 5+ years of experience in Endpoint Security, Email Security, or Information Security Operations. Experience providing L3/L4 support in enterprise environments. PLEASE CLICK THE APPLY BUTTON TO SEND YOUR CV VIA XPRESSJOBS"
-}, {
-  "title" : "Senior Developer - SAP ABAP S4 Hana",
-  "company" : "HCL Technologies Lanka (Private) Limited",
-  "level" : "Senior",
-  "source" : "XpressJobs",
-  "link" : "https://xpress.jobs/jobs/view/351908",
-  "datePosted" : [ 2026, 11, 17, 2, 41, 14, 250375224 ],
-  "scrapedDate" : [ 2026, 11, 16 ],
-  "description" : "Senior Developer - SAP ABAP S4 Hana About the job We are HCLTech, one of the fastest growing large tech companies in the world and home to 219,000+ people across 60 countries, supercharging progress through industry-leading capabilities centered around Digital, Engineering and Cloud.As a SAP ABAP S4 Hana Senior Developer at HCLTech, you will play a pivotal role in designing, developing, and optimizing enterprise-grade SAP solutions leveraging the power of HANA. You will collaborate with cross-functional teams to deliver high-quality SAP applications that enhance business processes, drive operational efficiency, and support the company’s commitment to innovation. Your contribution will directly impact project success, client satisfaction, and the advancement of HCLTech’s SAP practice. Key Responsibilities: Develop and enhance SAP ABAP solutions on S/4HANA to meet business requirements. Customize SAP applications using advanced ABAP development techniques. Collaborate with cross-functional teams to deliver effective SAP solutions. Perform testing, debugging, troubleshooting, and production support. Optimize ABAP programs and HANA-based workflows for performance. Develop and support SAP Fiori/UI5 backend integrations and OData services. Recommend and adopt new SAP technologies and best practices. Ensure compliance with SDLC, CMMI, ITIL, and quality standards. Provide technical leadership within onsite/offshore delivery teams. Key Requirements: Bachelor’s degree in Computer Science, IT, Engineering, or a related field. Strong experience in SAP ABAP on S/4HANA, including CDS Views, AMDP, Code Pushdown, and performance tuning. Expertise in SAP Fiori/UI5 backend integration, OData services, and debugging. Proficiency in ABAP 7.4+ features, Eclipse ADT, RAP, and modern Open SQL. Hands-on experience with IDOCs, ALE, Enhancements, BADI, User Exits, BDC, BAPI, Reports, and interfaces. Knowledge of SAP Workflow, Smart Forms, SAP Script, label printing, and SAP PI. Understanding of key business processes (O2C, P2P, A2R, F2S). Familiarity with SDLC, CMMI, ITIL, and project quality processes. Experience leading offshore teams in global delivery environments. Strong communication, analytical, and problem-solving skills. Preferred Skills: SAP Certified Development Specialist – ABAP for SAP HANA. Experience with SAP S/4HANA Cloud and other emerging SAP technologies. Exposure to Agile and DevOps practices. Experience working directly with international clients. Why Join Us? Be part of a global technology leader. Work on cutting-edge digital transformation projects. Collaborate with highly skilled engineering teams across the globe. Accelerate your career through continuous learning and certification opportunities. Enjoy a competitive compensation package and comprehensive employee benefits. Thrive in a diverse, inclusive, and innovation-driven work environment. PLEASE CLICK THE APPLY BUTTON TO SEND YOUR CV VIA XPRESSJOBS"
-}, {
-  "title" : "Automation Test Lead - Selenium / Playwright",
-  "company" : "HCL Technologies Lanka (Private) Limited",
-  "level" : "Senior",
-  "source" : "XpressJobs",
-  "link" : "https://xpress.jobs/jobs/view/351909",
-  "datePosted" : [ 2026, 11, 17, 2, 41, 13, 759868047 ],
-  "scrapedDate" : [ 2026, 11, 16 ],
-  "description" : "Automation Test Lead - Selenium / Playwright We are HCLTech, one of the fastest-growing large tech companies in the world and home to 219,000+ people across 60 countries, supercharging progress through industry-leading capabilities centered around Digital, Engineering and Cloud. Experience: 8+ Years Location: Sri Lanka Employment Type: Full-Time Job Overview We are looking for a highly skilled and hands-on Automation Lead with 8+ years of experience in software quality engineering and test automation. The ideal candidate should be a strong individual contributor with extensive experience in designing, developing, and maintaining scalable automation frameworks. You will play a key role in ensuring software quality through robust automated testing across web applications, APIs, and backend systems. Key Responsibilities Design, develop, and maintain automation frameworks for web and API testing. Create and execute automated test scripts to support functional, regression, integration, and end-to-end testing. Collaborate closely with developers, business analysts, and product teams to ensure quality throughout the software development lifecycle. Analyze test results, identify defects, and work with development teams to drive issue resolution. Integrate automation suites into CI/CD pipelines to support continuous testing. Perform API and backend validation, including database verification. Contribute to test strategy, test planning, and automation best practices. Required Skills & Experience Strong hands-on experience with Selenium using Java. Experience with Playwright automation framework. Proven experience in developing and maintaining scalable test automation frameworks. Programming - Deep understanding of Object-Oriented Programming (OOP) concepts. Hands-on proficiency in at least one modern programming language: Java, Python, TypeScript, C# Automation Tools- Experience with industry-standard automation tools and libraries such as: Selenium, Playwright, Cypress, Appium API Testing - Strong understanding of RESTful APIs and microservices architecture. Hands-on experience with API testing tools such as: Postman, REST Assured Version Control - Proficiency in Git/GitHub for source code management, branching, and collaboration. Database Testing - Strong SQL skills with the ability to: Write complex queries, validate backend data and verify database integrity and business rules Preferred Qualifications Experience working in Agile/Scrum environments. Exposure to CI/CD tools such as Jenkins, Azure DevOps, or GitHub Actions. Strong analytical, troubleshooting, and problem-solving skills. Excellent communication and stakeholder management abilities. What We're Looking For A true hands-on automation expert who actively contributes to coding and framework development. Strong individual contributor capable of driving automation initiatives independently. Passion for quality engineering, automation, and continuous improvement. PLEASE CLICK THE APPLY BUTTON TO SEND YOUR CV VIA XPRESSJOBS"
-}, {
-  "title" : "Senior Java Architect | Colombo",
-  "company" : "YI CAN PTE. LTD.",
-  "level" : "Senior",
-  "source" : "XpressJobs",
-  "link" : "https://xpress.jobs/jobs/view/352037",
-  "datePosted" : [ 2026, 11, 17, 2, 41, 12, 764193243 ],
-  "scrapedDate" : [ 2026, 11, 16 ],
-  "description" : "Senior Java Architect | Colombo Location: Colombo Salary: USD 3,000 – 4,000 per month (based on experience and performance) Type: Full-time Job Responsibilities System Architecture Design and Optimization Design and continuously optimize scalable, maintainable, and high-availability systems based on the Java technology stack, aligned with business growth needs. Technology Selection and Solution Design Lead the selection of core technologies and formulate feasible, high-quality technical solutions, including microservices, middleware, and enterprise-level architecture. Microservices and Distributed Systems Build and maintain microservices architecture using frameworks like Spring Cloud or Apache Dubbo, promoting service decoupling, modularization, and scalability. High Concurrency and Performance Tuning Demonstrate strong expertise in JVM tuning, multithreading, and concurrent programming; conduct in-depth analysis and optimization for large-scale, high-concurrency systems. Code Quality and Technical Review Establish coding standards and enforce best practices; participate in code and architecture reviews to ensure high-quality and maintainable codebases. Technical Problem Solving Take ownership of solving complex technical issues such as distributed transactions, cache consistency, and message reliability in production environments. Middleware and Infrastructure Support Provide deep technical understanding and implementation guidance for commonly used middleware such as Redis, Kafka, MySQL, MongoDB, Elasticsearch, and RabbitMQ. Team Technical Leadership and Mentorship Guide and mentor junior and mid-level developers; organize technical training and knowledge sharing to improve overall team capabilities. Research and Innovation Keep up with trends in the Java ecosystem (e.g., Spring Boot 3.x, containerization, Kubernetes, Serverless), and evaluate their potential application in real-world business scenarios. Job Requirements Education & Experience Bachelor’s degree or above in Computer Science, Software Engineering, or a related field. 7+ years of Java development experience, with at least 2 years in an architectural or technical leadership role. Technical Skills Proficient in Java and core frameworks such as Spring Boot, Spring Cloud, Hibernate, and MyBatis. Solid understanding of microservices architecture, distributed systems, and service governance. Experience with databases (e.g., MySQL, PostgreSQL), caching systems (e.g., Redis), and messaging middleware (e.g., Kafka, RabbitMQ). Familiar with DevOps tools and processes (e.g., Docker, Kubernetes, Jenkins, Git). Strong knowledge of system performance tuning, JVM optimization, and troubleshooting. Architecture & Design Deep understanding of system design principles, design patterns, and scalability best practices. Experience in designing high-concurrency, high-availability, and fault-tolerant systems. Ability to conduct architecture reviews and technical risk assessments. Soft Skills Strong analytical and problem-solving skills. Excellent communication and documentation skills. Leadership and mentorship ability, with experience guiding development teams. Self-driven, proactive, and capable of working independently or as part of a team. Preferred Qualifications (optional) Experience with cloud platforms such as AWS, Azure, or Alibaba Cloud. Familiarity with CI/CD pipelines and observability tools (e.g., Prometheus, Grafana, ELK). Open-source contributions or active involvement in the Java community is a plus. PLEASE CLICK THE APPLY BUTTON TO SEND YOUR CV VIA XPRESSJOBS"
-}, {
-  "title" : "Intern – Quality Assurance (QA) | Wattala",
-  "company" : "Toyota Lanka",
-  "level" : "Intern",
-  "source" : "XpressJobs",
-  "link" : "https://xpress.jobs/jobs/view/352300",
-  "datePosted" : [ 2026, 11, 17, 2, 41, 11, 330219670 ],
-  "scrapedDate" : [ 2026, 11, 16 ],
-  "description" : "Intern – Quality Assurance (QA) | Wattala We're Looking for Someone Who: Has a strong interest in Software Quality Assurance (QA) and Software Testing. Has a basic understanding of software development and the Software Development Life Cycle (SDLC). Has a strong interest in learning manual testing, functional testing and regression testing. Has strong analytical and problem-solving skills. Pays close attention to detail and has a quality-focused mindset. Is confident in identifying, documenting and communicating software defects. Is self-motivated, proactive and eager to learn new technologies and testing practices. Possesses strong communication and teamwork skills. Has a strong interest in web applications, mobile applications and digital platforms. Knowledge of API testing, SQL, test automation or tools such as Postman, Selenium or Playwright will be an added advantage. Fluency in English & Sinhala. Basic knowledge of Tamil will be an added advantage. What You'll Do: Perform manual and functional testing of web-based and digital applications. Prepare and execute test cases, test scenarios and test plans. Identify, document and track software defects and inconsistencies. Perform regression, integration and user acceptance testing. Work closely with developers, business teams and other stakeholders to investigate and resolve issues. Validate new features and enhancements before production release. Assist in testing APIs, databases and system integrations. Conduct usability and cross-browser testing to ensure a consistent user experience. Maintain testing documentation and prepare QA reports and test results for the management and development teams. Support continuous improvement of software quality and testing processes. Please click the 'Apply' button to submit your CV via XPRESSJOBS."
-}, {
-  "title" : "SericeNow Developer",
-  "company" : "HCL Technologies Lanka (Private) Limited",
-  "level" : "Junior/SE",
-  "source" : "XpressJobs",
-  "link" : "https://xpress.jobs/jobs/view/352334",
-  "datePosted" : [ 2026, 11, 17, 2, 41, 10, 844167316 ],
-  "scrapedDate" : [ 2026, 11, 16 ],
-  "description" : "SericeNow Developer Job Requirements Minimum 5 years’ experience supporting the implementation, administration, configuration, and/or development of the ServiceNow tool. Minimum total experience in ITSM space of 12-15 years is desired. Must have worked on Web Services Integration (SOAP, REST) Administration of a ServiceNow instance including the delegation of groups, modification of CMS, workflows, business rules, UI actions, UI policies, ACLs, dictionary, catalog items and updates of all other existing solutions requiring revisionsx ServiceNow Experience should include scripting in ServiceNow, tool configuration, design work, technical configuration and deployment. Specifically, candidates shall possess the skill to develop on the ServiceNow platform including the creation and/or customization of the core applications such as Incident, Problem, Change, Service Catalog and ESM applications as well. Must have worked on multiple integrations / eBonding with other ITSM / Non ITSM tools using iPaas solutions. System/Process Automation (Orchestration) experience Experience with working or developing in any one of the following programming languages: JavaScript, Angular JS, Java, Python, HTML, XML Excellent communication skills Understanding of ITIL framework. Duties may include: Perform software configuration and customization including, but not limited to: screen tailoring, workflow administration, report setup, data imports, integration, custom scripting and third-party software integrations Obtain and analyze business requirements and document technical solutions Develop, design and rollout new application modules, workflows and catalog requests Research new functionality and recommend solutions that deliver customer value Provide escalated support on technical issues to team members who are working service now implementations Candidates should demonstrate experience in the following areas: Design and delivery of complex technical solutions based on the ServiceNow platform Leadership skills in technical initiatives Generating detailed documentation Communications that clearly articulate solutions and the ability to perform demonstrations. Preferred Skills: Experience implementing systems using the Agile/Scrum methodology Experienced in the System Development Life Cycle (SDLC) processes including customer requirement analysis and system design ITIL certification is a plus ServiceNow certifications such as CSA, CIS and CAD are must. Understanding of RDBMS, Infrastructure components, Cloud Management (Azure, AWS) etc is desired PLEASE CLICK THE APPLY BUTTON TO SEND YOUR CV VIA XPRESSJOBS"
-}, {
-  "title" : "Devops & IT Infrastucture Engineer | Nawam Mawatha, Colombo 02",
-  "company" : "Victory Company (Igaming BPO)",
-  "level" : "Junior/SE",
-  "source" : "XpressJobs",
-  "link" : "https://xpress.jobs/jobs/view/352496",
-  "datePosted" : [ 2026, 11, 17, 2, 41, 9, 876908029 ],
-  "scrapedDate" : [ 2026, 11, 16 ],
-  "description" : "Devops & IT Infrastucture Engineer | Nawam Mawatha, Colombo 02 Company Overview Victory iGaming is a leading provider of business consulting and innovative iGaming solutions. We help clients succeed in a rapidly evolving digital landscape through tailored strategies, seamless operational support, and cutting-edge technologies. Our commitment to growth, innovation, and long-term partnerships keeps us at the forefront of the consulting and iGaming industries. Role Overview We are seeking a skilled DevOps & IT Infrastructure Engineer who is passionate about building fast, secure, and scalable web platforms. The ideal candidate will have hands-on experience across infrastructure management, DevOps pipelines, web technologies, and automation. Key Responsibilities Manage servers, hosting environments, and overall IT infrastructure Design, implement, and maintain CI/CD pipelines and automated deployments Optimize websites for speed, SEO performance, and Core Web Vitals Manage domains, DNS configurations, SSL certificates, and MySQL databases Implement AI-driven tools and workflow automation solutions Ensure system security, performance, and reliability across all platforms Requirements & Qualifications Minimum 4+ years of experience in DevOps, IT Infrastructure, or System Administration Hands-on experience with React / Next.js, Linux, Windows, Apache, MySQL, and Cloudflare Strong knowledge of cloud platforms and infrastructure management Experience in advanced SEO and website performance optimization Excellent problem-solving skills and ability to make technical decisions Ability to work independently and as part of a team What We Offer Competitive salary package EPF & ETF benefits Paid leave entitlement Disturbance allowance Special celebrations and a positive team culture PLEASE CLICK THE APPLY BUTTON TO SEND YOUR CV VIA XPRESSJOBS"
-}, {
-  "title" : "Data Governance Officer",
-  "company" : "Brown and Company PLC",
-  "level" : "Junior/SE",
-  "source" : "XpressJobs",
-  "link" : "https://xpress.jobs/jobs/view/352577",
-  "datePosted" : [ 2026, 11, 17, 2, 41, 9, 401675014 ],
-  "scrapedDate" : [ 2026, 11, 16 ],
-  "description" : "Browns is one of the largest diversified conglomerates in Sri Lanka, which manages a fast growing and valuable portfolio of brands across several key industry sectors, such as automotive; plantations; leisure; power generation; agriculture; pharmaceuticals; investments; marine and manufacturing. Being in existence for over 150 years, the Company is built upon a strong foundation of strength, driven by a vision and a will to succeed. We are looking for a self-motivated, result-driven individual with a proven track record to join our Browns Group. Data Governance Officer Key Responsibilities Develop and implement data governance policies, standards, and procedures Ensure compliance with the Personal Data Protection Act (PDPA) No. 9 of 2022 Manage data quality, privacy, retention, and lifecycle governance initiatives Conduct compliance reviews, DPIAS, and data governance assessments Administer access controls, user permissions, and security governance frameworks Support data breach management, audit activities, and regulatory compliance Conduct staff awareness and training programs on data privacy and governance Requirements Bachelor's Degree in IT, Computer Science, Information Security, Business Information Systems, Law, or a related field 3-5 years' experience in Data Governance, Information Security, Compliance, Risk Management, or Data Privacy Strong knowledge of PDPA Sri Lanka, data governance frameworks, privacy principles, and access management controls Familiarity with Microsoft 365 Security & Compliance, Microsoft Entra ID, Dynamics 365, DLP tools, cloud security concepts, and enterprise applications Excellent analytical, communication, stakeholder management, and documentation skills High level of integrity, confidentiality, and ability to manage multiple priorities independently PLEASE CLICK THE APPLY BUTTON TO SEND YOUR CV VIA XPRESSJOBS"
-}, {
-  "title" : "Engineer - OSS/BSS",
-  "company" : "Mobitel (Pvt) Ltd",
-  "level" : "Junior/SE",
-  "source" : "XpressJobs",
-  "link" : "https://xpress.jobs/jobs/view/352631",
-  "datePosted" : [ 2026, 11, 17, 2, 41, 8, 439169235 ],
-  "scrapedDate" : [ 2026, 11, 16 ],
-  "description" : "Engineer - OSS/BSS JOB ROLE Support the availability, performance and continuous improvement of Mobitel's Charging, Mediation and related telecom platforms that enable reliable customer and business operations. Operate and maintain Online Charging System and Mediation platforms, including configuration, product implementation, updates, patches, and availability management. Monitor alarms, troubleshoot system issues, coordinate with vendors, and ensure timely restoration of services. Analyze, design, and implement OSS/BSS enhancements to support current and future business requirements. Validate system changes to ensure platform stability and prevent adverse operational impact. Support RFP preparation, technical evaluations, solution implementation, and stakeholder technical support activities. REQUIREMENTS Candidate should possess a bachelor's degree in Information Technology / Computer Science/Telecommunication from a recognized university or institute. Minimum 1 year experience in operation and maintenance in the telecommunication industry, preferably in the OSS/BSS domain. Fresh graduates are also encouraged to apply. Experience in OSS/BSS-related product/service configurations, testing, integrations, deployment and innovations will be an added advantage. Should possess sound knowledge and hands-on experience in UNIX based scripting and Oracle databases. Having sound exposure to network elements such as MSC, IMS, GGSN/SGSN, PCRF, SMSC and HSS will be a distinct advantage. Ability to think logically and solve problems with good negotiation and communication skills. PLEASE CLICK THE APPLY BUTTON TO SEND YOUR CV VIA XPRESSJOBS"
-}, {
-  "title" : "Senior Administrator – CheckPoint PPC (Software) & Cloud Security",
-  "company" : "HCL Technologies Lanka (Private) Limited",
-  "level" : "Senior",
-  "source" : "XpressJobs",
-  "link" : "https://xpress.jobs/jobs/view/352859",
-  "datePosted" : [ 2026, 11, 17, 2, 41, 7, 967094694 ],
-  "scrapedDate" : [ 2026, 11, 16 ],
-  "description" : "Senior Administrator – CheckPoint PPC (Software) & Cloud Security Overview of the Role As a Senior Administrator – CheckPoint PPC (Software), Cloud Security, you will play a pivotal role in ensuring the integrity, security, and seamless operation of our clients’ cloud and network environments. You will be responsible for advanced technical support, incident resolution, and continuous enhancement of perimeter security solutions, directly impacting the company’s capability to deliver secure, reliable, and compliant IT services. This role offers the opportunity to collaborate with cross-functional teams, contribute to knowledge management, and mentor junior staff, reinforcing HCLTech’s commitment to customer satisfaction and operational excellence. Detailed Responsibilities Provide advanced technical support for CheckPoint and Cisco ASA firewall solutions, including diagnosing complex incidents, conducting thorough root cause analyses, and implementing effective resolutions to security issues. Troubleshoot and resolve high-impact support tickets within agreed Service Level Agreements (SLAs), ensuring timely and clear communication with internal teams and clients. Collaborate with cross-functional teams to design, implement, and enhance perimeter security solutions, ensuring compliance with industry regulations and company policies. Lead initiatives to update and manage the team’s knowledge base, develop training materials, and coach new analysts to elevate overall team performance. Proactively identify, analyze, and mitigate security threats, continuously improving incident response strategies and driving positive customer satisfaction (CSAT) outcomes. Maintain up-to-date documentation for all troubleshooting and security management activities, contributing to operational transparency and process improvement. Skill Requirements Proficiency in CheckPoint Firewall and Cisco ASA Firewall technologies. 7+ years of experience in CheckPoint PPC (Software) and Cloud Security. Hands-on experience with Palo Alto Firewall, Cisco IronPort, and Cisco Sourcefire IPS. Strong understanding of cloud security concepts and perimeter security solutions. In-depth knowledge of threat management systems and security incident response. Advanced troubleshooting and analytical skills for incident resolution and root cause analysis. Bachelor’s degree in Computer Science, Information Technology, or a related field (or equivalent practical experience). Demonstrated experience in firewall administration and technical support within enterprise environments. Excellent communication and collaboration skills, with the ability to work effectively in global, cross-functional teams. Familiarity with knowledge management practices and technical training methodologies. Professional certifications such as Certified Information Systems Security Professional (CISSP) or Cisco Certified Network Associate (CCNA) Security are highly desirable. Experience with regulatory compliance frameworks relevant to information security. Proven ability to mentor and train junior team members. PLEASE CLICK THE APPLY BUTTON TO SEND YOUR CV VIA XPRESSJOBS"
-}, {
-  "title" : "Senior Administrator - Azure DevOps & Terraform",
-  "company" : "HCL Technologies Lanka (Private) Limited",
-  "level" : "Senior",
-  "source" : "XpressJobs",
-  "link" : "https://xpress.jobs/jobs/view/352861",
-  "datePosted" : [ 2026, 11, 17, 2, 41, 6, 925208385 ],
-  "scrapedDate" : [ 2026, 11, 16 ],
-  "description" : "Senior Administrator - Azure DevOps & Terraform We are HCLTech, one of the fastest-growing large tech companies in the world and home to 219,000+ people across 60 countries, supercharging progress through industry-leading capabilities centered around Digital, Engineering and Cloud. Experience - 7+ years Job Location - Colombo Key Responsibilities: Provide advanced technical support for Azure infrastructure and Terraform-based deployments. Troubleshoot and resolve complex incidents, ensuring SLA compliance. Perform root cause analysis and implement preventive solutions. Manage and support Azure Kubernetes Service (AKS) environments. Collaborate with cross-functional teams to maintain secure and reliable cloud operations. Contribute to knowledge management, process improvements, and mentoring junior team members. Participate in incident management, operational reviews, and continuous improvement initiatives. Key Requirements: Strong experience with Azure DevOps and Terraform (IaC). Hands-on knowledge of Azure IaaS, PaaS, and Azure Kubernetes Service (AKS). Experience in incident management, troubleshooting, and root cause analysis. Strong problem-solving and communication skills. Degree in Computer Science, Information Technology, or a related field preferred. Microsoft Certified: Azure Administrator Associate. HashiCorp Certified: Terraform Associate. Experience with additional cloud platforms or automation technologies is an advantage. Why Join Us? Be part of a global technology leader. Work on strategic digital transformation initiatives. Collaborate with highly skilled engineering teams across the globe. Accelerate your career through continuous learning and certification opportunities. Enjoy a competitive compensation package and comprehensive employee benefits. Thrive in a diverse, inclusive, and innovation-driven work environment. PLEASE CLICK THE APPLY BUTTON TO SEND YOUR CV VIA XPRESSJOBS"
-}, {
-  "title" : "Senior Administrator - Azure DevOps & Terraform | Hybrid",
-  "company" : "HCL Technologies Lanka (Private) Limited",
-  "level" : "Senior",
-  "source" : "XpressJobs",
-  "link" : "https://xpress.jobs/jobs/view/352862",
-  "datePosted" : [ 2026, 11, 17, 2, 41, 6, 442073202 ],
-  "scrapedDate" : [ 2026, 11, 16 ],
-  "description" : "Senior Administrator - Azure DevOps & Terraform | Hybrid HCLTech is a global leader in technology and IT services, renowned for its innovative solutions and commitment to excellence. With a presence in over 50 countries and a diverse workforce, HCLTech drives digital transformation for clients across industries, leveraging deep expertise in cloud computing, artificial intelligence, cybersecurity, and infrastructure management. Job Overview HCLTech is seeking a skilled Azure Cloud professional with strong experience in Terraform, Azure IaaS/PaaS, Azure Kubernetes Service (AKS), and Azure DevOps. The role focuses on advanced cloud support, incident resolution, infrastructure automation, security enhancement, and operational excellence within Azure environments. Job Responsibilities Provide advanced technical support utilizing Terraform and Azure IaaS/PaaS to resolve complex incidents in a timely manner, ensuring compliance with service level agreements. Conduct thorough root cause analysis for escalated incidents, implementing effective solutions to address technical and security issues within Azure Kubernetes Service (AKS) environments. Maintain and update the knowledge base, contributing to continuous improvement initiatives and providing training and coaching to junior analysts. Collaborate with cross-functional teams to resolve complex support tickets, reinforce the organization’s security posture, and ensure seamless operations. Enhance customer experience by ensuring effective first-call resolution, minimizing rejected resolutions and re-opened cases, and proactively mitigating potential security threats. Participate in operational reviews, incident management, and process optimization initiatives to uphold and improve quality standards. Job Requirements Proficiency in Infrastructure as Code (IaC) using Terraform. Minimum of 7 years of experience in Azure DevOps and Terraform. Strong knowledge of Azure IaaS and PaaS services. Experience with Azure Kubernetes Service (AKS) for container orchestration. Familiarity with incident management processes and root cause analysis methodologies. Excellent problem-solving skills and ability to work collaboratively in a team environment. Educational background in Computer Science, Information Technology, or a related field is preferred. Must-have skills: Azure DevOps, Azure Kubernetes Service (AKS), IaaS - Azure, PaaS - Azure, Terraform. Experience with additional cloud platforms or automation tools is a plus. Strong written and verbal communication skills. Certifications: Microsoft Certified: Azure Administrator Associate Hashicorp Certified: Terraform Associate are highly valued. PLEASE CLICK THE APPLY BUTTON TO SEND YOUR CV VIA XPRESSJOBS"
-}, {
-  "title" : "Senior Analyst – IAM Access Management Engineer",
-  "company" : "HCL Technologies Lanka (Private) Limited",
-  "level" : "Senior",
-  "source" : "XpressJobs",
-  "link" : "https://xpress.jobs/jobs/view/352864",
-  "datePosted" : [ 2026, 11, 17, 2, 41, 5, 579349372 ],
-  "scrapedDate" : [ 2026, 11, 16 ],
-  "description" : "Senior Analyst – IAM Access Management Engineer About the job HCLTech is a leading global technology company, recognized for its innovative solutions, digital transformation expertise, and commitment to delivering value-driven services to clients worldwide. With a presence in over 50 countries and a diverse workforce, HCLTech is renowned for its customer-centric approach, industry leadership, and dedication to fostering a culture of excellence, collaboration, and continuous learning. The company has consistently been named among the world’s top technology employers and is celebrated for its initiatives in sustainability, diversity, and technological advancement. Overview of the Role As a Senior Analyst – IAM Access Management Engineer, you will play a pivotal role in securing and managing enterprise-wide digital identities and access rights within HCLTech’s global operations. Your work will be integral to maintaining compliance with security policies and regulatory standards, supporting the company’s robust cybersecurity framework, and enabling seamless, secure access for users. You will collaborate with technical, business, and security teams to ensure that access management services are efficient, compliant, and aligned with organizational objectives. Detailed Responsibilities Process and fulfill user access requests for applications, systems, and infrastructure platforms within defined service-level agreements (SLAs). Perform user provisioning, de-provisioning, entitlement management, and access modifications in adherence to established protocols. Validate access approvals and enforce compliance with Role-Based Access Control (RBAC) policies. Manage security groups, distribution groups, and permissions, ensuring accurate access assignments and removals. Support all stages of the identity lifecycle, including onboarding, transfers, and offboarding activities. Monitor, analyze, and resolve IAM-related incidents, service requests, and access issues. Conduct periodic access reviews, certification campaigns, and facilitate audit support activities as required. Maintain meticulous audit trails, records, and access governance documentation to support compliance and regulatory audits. Uphold Segregation of Duties (SoD) and the principle of least privilege across all access management activities. Collaborate proactively with application support, cybersecurity, compliance, and business units to address access-related needs and resolve issues. Ensure strict compliance with organizational security policies, audit requirements, and external regulatory standards. Skill Requirements Mandatory Technical Skills Strong understanding of Identity & Access Management (IAM), User Access Management (UAM), RBAC, and Identity Lifecycle Management. Hands-on experience with: Active Directory and Azure AD / Microsoft Entra ID Security Group Management and Shared Drive Access Management Access provisioning, de-provisioning, and entitlement management Proficiency in using ServiceNow or similar ticketing tools. Knowledge of access governance processes, audit, and compliance requirements. Familiarity with Single Sign-On (SSO), Multi-Factor Authentication (MFA), privileged access concepts, and user access reviews (UAR). Educational Qualifications Bachelor’s degree in Computer Science, Information Technology, Engineering, or a related field. Certifications (Preferred) Microsoft Azure / Entra ID Certifications Saviynt Foundation Certification SailPoint Fundamentals ITIL Foundation IAM-related Security Certifications Other Requirements (Optional) Exposure to IAM solutions such as Saviynt, SailPoint, RSA IGL, CyberArk, Okta. Basic understanding of Identity Governance & Administration (IGA), SoD, and IAM automation workflows. Knowledge of PowerShell scripting is an advantage. Strong analytical and troubleshooting skills. Excellent written and verbal communication abilities. Experience in client-facing roles and stakeholder management. Ability to thrive in a global, multicultural support environment. High attention to detail and a security-first mindset. PLEASE CLICK THE APPLY BUTTON TO SEND YOUR CV VIA XPRESSJOBS"
-}, {
-  "title" : "Senior Administrator – Azure, Cloud Security & Palo Alto Firewall",
-  "company" : "HCL Technologies Lanka (Private) Limited",
-  "level" : "Senior",
-  "source" : "XpressJobs",
-  "link" : "https://xpress.jobs/jobs/view/352867",
-  "datePosted" : [ 2026, 11, 17, 2, 41, 5, 84244103 ],
-  "scrapedDate" : [ 2026, 11, 16 ],
-  "description" : "Overview of the Role As a Senior Administrator – Azure & Cloud Security, Palo Alto Firewall, you will play a pivotal role in safeguarding enterprise cloud environments and ensuring operational excellence. This role is instrumental in maintaining the security posture of our organization and delivering advanced technical support by leveraging expertise in Azure Security, Palo Alto solutions, and cloud security best practices. Your contributions will directly impact the reliability, security, and customer satisfaction levels of HCLTech’s global operations. Detailed Responsibilities Provide advanced technical support for Azure Security and Palo Alto Firewall solutions, troubleshooting and resolving complex security incidents while ensuring compliance with quality standards and regulatory requirements. Conduct thorough root cause analysis for escalated technical and security issues; implement effective resolutions to mitigate risks and enhance system reliability. Maintain and update the internal knowledge base, contribute to developing best practices, and deliver training or coaching to new team members and analysts to foster continuous improvement. Resolve complex support tickets within agreed Service Level Agreements (SLAs), collaborating closely with cross-functional teams to ensure seamless operations and a robust security posture. Drive exceptional customer experiences by achieving high first-call resolution rates, minimizing rejected resolutions and case reopenings, and proactively addressing emerging security threats. Stay up to date with the latest trends and advancements in cloud and network security to continuously elevate the organization’s defense strategies. Skill Requirements Proficient expertise in Azure Security and Palo Alto Firewall technologies. 7+ years of experience in Azure Security and Palo Alto Firewall technologies. Solid understanding of cloud security principles, architectures, and best practices. Hands-on experience with Azure Active Directory and its associated security features. Strong analytical thinking, problem-solving abilities, and attention to detail. Excellent communication and collaboration skills; proven ability to work effectively in fast-paced, multi-disciplinary environments. Bachelor’s degree in Computer Science, Information Security, or a related field (or equivalent experience). Azure Security Engineer Associate Certification (preferred). Palo Alto Networks Certified Network Security Engineer (PCNSE) certification (preferred). Previous experience with large-scale cloud environments or managed security services is an advantage. PLEASE CLICK THE APPLY BUTTON TO SEND YOUR CV VIA XPRESSJOBS"
-}, {
-  "title" : "Software Architect | Colombo",
-  "company" : "Mavip Infotech",
-  "level" : "Junior/SE",
-  "source" : "XpressJobs",
-  "link" : "https://xpress.jobs/jobs/view/352939",
-  "datePosted" : [ 2026, 11, 17, 2, 41, 4, 588305612 ],
-  "scrapedDate" : [ 2026, 11, 16 ],
-  "description" : "Software Architect | Colombo Location - COLOMBO Experience - 8 + years About the Organization Our Client is a premier in the field of Information Technology providing best technology solutions for the global travel and aviation industry since 2005.They offer a wide range of tailor-made aviation technology solutions which cater to every aspect of the organization. first and largest low-cost carrier in the Middle East & Africa. They are headquartered in Sharjah –UAE, while the Research and Development center is located in Colombo, Sri Lanka since November 2010. Key Result Responsibilities: Provide technology expertise and contributes to the management of technology life cycle. Investigates and analyses application architecture, technology stack, design, development, deployment and automated testing. In collaboration with product team, project managers, and IT solutions managers, translates business needs into technical requirements and recommends cost-effective solutions/alternatives in line with the architectural principles laid down for ISA products. Manages testing and implementation of technical solutions; reviews technical documentation- user guides, training manuals, and system specifications ensuring adequacy from a knowledge management and compliance with customer expectations perspectives. Reviews specifications and information of the architectural design to create the product backlog , identify additional requirements, and highlight gaps (if any); recommends additional requirements to the Product Team as needed. Identifies and decides on the technical tools and languages needed for the design execution in line with the adopted technical and quality standards. Establishes/enforces efficient continuous delivery and production operations processes; creates deployment architecture based on open source technology stack for automation. Ensures the User Interfaces used for the product are in line with requirements and rightly implemented Conducts market researches to keep up with, identify, and implement best practices, new trends, and emerging technologies that bring best value to ISA clients; partners with cross-functional teams to explore ways and means to adopt/monitor such technologies. Assists in the evaluation of external vendors and products and provides input to business managers on business cases. Co-manages the implementation of agreed remedies and preventative measures. Ensures compliance of the implementation with the architecture. Assists ISA teams to ensure agreed service levels are met; provides needed status reports to specialists, users and managers. Assists in the identification and assessment of potential risks to technology infrastructure and their impact on the business; anticipates, identifies and resolves issues relating to client facing architecture and assists in developing mitigation and backup plans. Installs and maintains security patches in production and non-production environments and provides technical governance and sign off on engineering team deliverables. Leads and guides other technology experts internally; ensures there is proper, sufficient and continuous knowledge sharing within ISA. Cultivates and maintains effective working relationships with a variety of stakeholders, including project managers, product, operations, governance and enterprise development teams. Initiates and Influences thinking and decision-making with respect to technology to the best of ISA. Performs any additional duties as directed by the line manager. Work Experience / Other Competencies Minimum 8 years in IT Infrastructure design and management out of which at least 2 years in a “Software Architect” position responsible for managing infrastructure operations and application support. DevOps principles and stages of CICD process from source code management, to build, deployment and test automation, finishing with production deployment Proven skills in Java, J2ee, Oracle database, Spring, Hibernate, Struts 2, jQuery, JavaScript, JBOSS & tomcat as application servers, unit testing, etc Hands-on designing solutions for IaaS, PaaS and SaaS based set-ups, managing vendors and service providers. Experienced in core system configuration and systems testing. Holistic IT Knowledge of heterogeneous technology environments - experienced with different types of end-to-end technology stacks. Skilled in networking concepts: Routing, Web Application Firewalls, Load Balancing & VPC in a cloud environment. Hands-on production operations and site reliability engineering principles; Capable of conducting cost-benefit analysis for IT investments. Hands on technical leadership, technical solution design, and architecture. Proven skills in analyzing data, identifying pitfalls and recommending cost-effective solutions. Cost-oriented, possesses effective persuasive, negotiation, problem solving and decision-making skills. Employs technical interpersonal skills to achieve company’s objectives. Demonstrates the ability to contribute and deliver against business strategy and set KPIs. PLEASE CLICK THE APPLY BUTTON TO SEND YOUR CV VIA XPRESSJOBS"
-}, {
-  "title" : "Document and Quality Controller (Contract Basis)",
-  "company" : "BOC Management and Support Services (Pvt) Ltd.,",
-  "level" : "Junior/SE",
-  "source" : "XpressJobs",
-  "link" : "https://xpress.jobs/jobs/view/352628",
-  "datePosted" : [ 2026, 11, 17, 2, 41, 4, 104522170 ],
-  "scrapedDate" : [ 2026, 11, 16 ],
-  "description" : "Document and Quality Controller (Contract Basis) Educational Qualifications Bachelor's degree in Information Technology or related field. Professional Qualification Professional Certification in following IT disciplines will be preferred Certification in ISO 9001 ITIL Foundation, COBIT certifications, ISO 20000 Implementer ﻿Previous Work Experience Should have a minimum of two (02) years of experience in process document management / Quality Control Technical writing experience, Quality assurance and control experience and Knowledge in best practices and standards Age Limit 35 years or below as at the closing date of the Application Contract Period The total contract period will be 03 years (Subject to review of performance annually) Salary Scale Negotiable; An attractive remuneration package will be offered based on the candidate's profile. Other Attributes Self-motivated and Results oriented Highly innovative with excellent problem solving skills Expected to work beyond normal working hours and week-ends/holidays PLEASE CLICK THE APPLY BUTTON TO SEND YOUR CV VIA XPRESSJOBS"
 } ]

@@ -53,6 +53,51 @@
   "scrapedDate" : [ 2026, 12, 3 ],
   "description" : "React.JS Tech Lead | Senior Engineer | Senior QA Engineer | QA Lead"
 }, {
+  "title" : "Information Security Engineer (1)",
+  "company" : "CMS (Pvt) Ltd",
+  "level" : "Junior/SE",
+  "source" : "TopJobs.lk",
+  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000271&jc=0001539697&ec=0000000350",
+  "datePosted" : [ 2026, 12, 3, 0, 0 ],
+  "scrapedDate" : [ 2026, 12, 3 ],
+  "description" : "Information Security Engineer (1)"
+}, {
+  "title" : "Senior Application Security Engineer (1)",
+  "company" : "CMS (Pvt) Ltd",
+  "level" : "Senior",
+  "source" : "TopJobs.lk",
+  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000271&jc=0001562903&ec=0000000350",
+  "datePosted" : [ 2026, 12, 3, 0, 0 ],
+  "scrapedDate" : [ 2026, 12, 3 ],
+  "description" : "Senior Application Security Engineer (1)"
+}, {
+  "title" : "Software Engineer",
+  "company" : "Shimon Softhouse (Pvt) Ltd",
+  "level" : "Junior/SE",
+  "source" : "TopJobs.lk",
+  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001578545&ec=DEFZZZ",
+  "datePosted" : [ 2026, 12, 3, 0, 0 ],
+  "scrapedDate" : [ 2026, 12, 3 ],
+  "description" : "Software Engineer"
+}, {
+  "title" : "Flutter Developer",
+  "company" : "Fortunaglobal (Pvt) Limited",
+  "level" : "Junior/SE",
+  "source" : "TopJobs.lk",
+  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001578478&ec=DEFZZZ",
+  "datePosted" : [ 2026, 12, 3, 0, 0 ],
+  "scrapedDate" : [ 2026, 12, 3 ],
+  "description" : "Flutter Developer"
+}, {
+  "title" : "Forward Deployed Engineer (FDE)",
+  "company" : "Veracity Managed Services (Pvt) Ltd",
+  "level" : "Junior/SE",
+  "source" : "TopJobs.lk",
+  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001578448&ec=DEFZZZ",
+  "datePosted" : [ 2026, 12, 3, 0, 0 ],
+  "scrapedDate" : [ 2026, 12, 3 ],
+  "description" : "Forward Deployed Engineer (FDE)"
+}, {
   "title" : "Web Developer",
   "company" : "Snow Soft (Pvt) Ltd",
   "level" : "Junior/SE",
@@ -97,24 +142,6 @@
   "datePosted" : [ 2026, 12, 1, 12, 0 ],
   "scrapedDate" : [ 2026, 12, 2 ],
   "description" : "Senior Data Engineer"
-}, {
-  "title" : "Information Security Engineer (1)",
-  "company" : "CMS (Pvt) Ltd",
-  "level" : "Junior/SE",
-  "source" : "TopJobs.lk",
-  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000271&jc=0001539697&ec=0000000350",
-  "datePosted" : [ 2026, 12, 1, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 3 ],
-  "description" : "Information Security Engineer (1)"
-}, {
-  "title" : "Senior Application Security Engineer (1)",
-  "company" : "CMS (Pvt) Ltd",
-  "level" : "Senior",
-  "source" : "TopJobs.lk",
-  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000271&jc=0001562903&ec=0000000350",
-  "datePosted" : [ 2026, 12, 1, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 3 ],
-  "description" : "Senior Application Security Engineer (1)"
 }, {
   "title" : "Data Engineer (1)",
   "company" : "Micronet Global Services (Pvt) Ltd",

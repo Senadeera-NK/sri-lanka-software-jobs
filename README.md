@@ -16,54 +16,55 @@ Automated Software Engineering Job Tracker for Sri Lanka. Scrapes and categorize
 *Click the link above to see real-time trends, seniority distribution, and top hiring companies.*
 
 ## 📊 Current Job Openings
-> 🟢 **Last Updated:** December 6,8:08 PM (Just now)  | **Total Jobs Found:** 52
+> 🟢 **Last Updated:** December 7,12:58 AM (Just now)  | **Total Jobs Found:** 53
 
 ### 🎓 Internships & Trainees  (3)
 
 | Title | Company | Level  | Posted | Source |
 | :--- | :--- | :--- | :--- | :--- |
-| [Intern - Product Development (1)](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000094&jc=0001578571&ec=0000000111) | MAS Holdings | Intern | 3&nbsp;days&nbsp;ago | TopJobs.lk |
-| [QA Intern (Software Testing)](https://rooster.jobs/jobs/520221) | Stepio AI Inc | Intern | 4&nbsp;days&nbsp;ago | Rooster.jobs |
-| [Intern - Data Science & Analytics (1)](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000094&jc=0001575941&ec=0000000111) | MAS Holdings | Intern | 10&nbsp;days&nbsp;ago | TopJobs.lk |
+| [Intern - Product Development (1)](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000094&jc=0001578571&ec=0000000111) | MAS Holdings | Intern | 4&nbsp;days&nbsp;ago | TopJobs.lk |
+| [QA Intern (Software Testing)](https://rooster.jobs/jobs/520221) | Stepio AI Inc | Intern | 5&nbsp;days&nbsp;ago | Rooster.jobs |
+| [Intern - Data Science & Analytics (1)](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000094&jc=0001575941&ec=0000000111) | MAS Holdings | Intern | 11&nbsp;days&nbsp;ago | TopJobs.lk |
 
 ---
 
-### 💻 Associate & Junior/SE Roles  (32)
+### 💻 Associate & Junior/SE Roles  (33)
 
 | Title | Company | Level  | Posted | Source |
 | :--- | :--- | :--- | :--- | :--- |
-| [Software Engineer / Associate Software Engineer](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001576421&ec=DEFZZZ) | Afisol (Pvt) Ltd | Associate | 20&nbsp;hours&nbsp;ago | TopJobs.lk |
-| [Full Stack Software Engineer](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001577020&ec=DEFZZZ) | Aexis Medical Lanka (PVT) Ltd | Junior/SE | 20&nbsp;hours&nbsp;ago | TopJobs.lk |
-| [Data Protection Officer](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001579108&ec=DEFZZZ) | Dialog Finance PLC | Junior/SE | 2&nbsp;days&nbsp;ago | TopJobs.lk |
-| [Associate Full-Stack Software Developer](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001579070&ec=DEFZZZ) | eHathcare Solutions Pvt Ltd | Associate | 2&nbsp;days&nbsp;ago | TopJobs.lk |
-| [Principal Architect (Microsoft 365) (1)](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000049&jc=0001578973&ec=0000000313) | John Keells IT | Junior/SE | 2&nbsp;days&nbsp;ago | TopJobs.lk |
-| [Information Security Engineer (1)](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000271&jc=0001539697&ec=0000000350) | CMS (Pvt) Ltd | Junior/SE | 3&nbsp;days&nbsp;ago | TopJobs.lk |
-| [Software Engineer](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001578545&ec=DEFZZZ) | Shimon Softhouse (Pvt) Ltd | Junior/SE | 3&nbsp;days&nbsp;ago | TopJobs.lk |
-| [Flutter Developer](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001578478&ec=DEFZZZ) | Fortunaglobal (Pvt) Limited | Junior/SE | 3&nbsp;days&nbsp;ago | TopJobs.lk |
-| [Forward Deployed Engineer (FDE)](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001578448&ec=DEFZZZ) | Veracity Managed Services (Pvt) Ltd | Junior/SE | 3&nbsp;days&nbsp;ago | TopJobs.lk |
-| [Java Engineer (VA Fixing)](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001573209&ec=DEFZZZ) | ORYSYS Limited | Junior/SE | 3&nbsp;days&nbsp;ago | TopJobs.lk |
-| [Web Developer](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001578131&ec=DEFZZZ) | Snow Soft (Pvt) Ltd | Junior/SE | 4&nbsp;days&nbsp;ago | TopJobs.lk |
-| [Data Engineer](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001572536&ec=DEFZZZ) | ORYSYS Limited | Junior/SE | 5&nbsp;days&nbsp;ago | TopJobs.lk |
-| [Data Engineer (1)](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000419&jc=0001577358&ec=0000000552) | Micronet Global Services (Pvt) Ltd | Junior/SE | 5&nbsp;days&nbsp;ago | TopJobs.lk |
-| [PROCESS AUTOMATION ANALYST (1)](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000146&jc=0001577346&ec=0000000178) | Nawaloka Hospitals PLC | Junior/SE | 5&nbsp;days&nbsp;ago | TopJobs.lk |
-| [Automation Engineer](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001577481&ec=DEFZZZ) | Dijital Team | Junior/SE | 5&nbsp;days&nbsp;ago | TopJobs.lk |
-| [Software Developer - AI & Business Automation](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001572349&ec=DEFZZZ) | Company Name Withheld | Junior/SE | 6&nbsp;days&nbsp;ago | TopJobs.lk |
-| [Full Stack Engineer - Java & React](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000494&jc=0001576947&ec=0000000666) | Acentura Pvt Ltd | Junior/SE | 6&nbsp;days&nbsp;ago | TopJobs.lk |
-| [Cloud Architect - UAE (1)](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000049&jc=0001576854&ec=0000000313) | John Keells IT | Junior/SE | 6&nbsp;days&nbsp;ago | TopJobs.lk |
-| [DevSecOps Engineer](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001577073&ec=DEFZZZ) | Utech Technologies (Pvt) Ltd | Junior/SE | 6&nbsp;days&nbsp;ago | TopJobs.lk |
-| [QA Engineer](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001571805&ec=DEFZZZ) | InEight Sri Lanka | Junior/SE | 6&nbsp;days&nbsp;ago | TopJobs.lk |
-| [Associate Technical Lead \| Technical Lead - Java & React](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000494&jc=0001576532&ec=0000000666) | Acentura Pvt Ltd | Associate | 9&nbsp;days&nbsp;ago | TopJobs.lk |
-| [Mobile App Publishing & Release Specialist (iOS & Android) \...](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001575900&ec=DEFZZZ) | 360 Dominance | Junior/SE | 10&nbsp;days&nbsp;ago | TopJobs.lk |
-| [Trainee - Data Analytics](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001575715&ec=DEFZZZ) | Credit Information Bureau of Sri Lanka | Associate | 10&nbsp;days&nbsp;ago | TopJobs.lk |
-| [E-Commerce Executive \| System Implementation Engineer](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001570753&ec=DEFZZZ) | Dipro IT | Junior/SE | 10&nbsp;days&nbsp;ago | TopJobs.lk |
-| [AI Content Creator](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001575382&ec=DEFZZZ) | Kiddies and Toys International (Pvt) Ltd | Junior/SE | 11&nbsp;days&nbsp;ago | TopJobs.lk |
-| [Cybersecurity Analyst (1)](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000062&jc=0001575294&ec=0000000576) | Softlogic Life Insurance PLC | Junior/SE | 11&nbsp;days&nbsp;ago | TopJobs.lk |
-| [AI & Backend Engineer (Python)](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001575279&ec=DEFZZZ) | MintHRM | Junior/SE | 11&nbsp;days&nbsp;ago | TopJobs.lk |
-| [QA Engineer](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001575077&ec=DEFZZZ) | ZeloraTech (Pvt) Ltd | Junior/SE | 11&nbsp;days&nbsp;ago | TopJobs.lk |
-| [Software Engineer](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001574727&ec=DEFZZZ) | HDFC Bank | Junior/SE | 13&nbsp;days&nbsp;ago | TopJobs.lk |
-| [Risk & Governance Engineer](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001574535&ec=DEFZZZ) | Innobot Health | Junior/SE | 13&nbsp;days&nbsp;ago | TopJobs.lk |
-| [Junior Data Analyst (1)](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000064&jc=0001574893&ec=0000000603) | Hirdaramani - H CONNECT (PVT) LIMITED | Junior/SE | 13&nbsp;days&nbsp;ago | TopJobs.lk |
-| [Data Engineer (1)](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000376&jc=0001574862&ec=0000000493) | Assetline Finance PLC | Junior/SE | 13&nbsp;days&nbsp;ago | TopJobs.lk |
+| [Software Engineer / Associate Software Engineer](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001576421&ec=DEFZZZ) | Afisol (Pvt) Ltd | Associate | 12&nbsp;hours&nbsp;ago | TopJobs.lk |
+| [Full Stack Software Engineer](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001577020&ec=DEFZZZ) | Aexis Medical Lanka (PVT) Ltd | Junior/SE | 12&nbsp;hours&nbsp;ago | TopJobs.lk |
+| [System Engineer - Uga Resorts (1)](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000439&jc=0001579271&ec=0000000581) | Uga Resorts | Junior/SE | 12&nbsp;hours&nbsp;ago | TopJobs.lk |
+| [Data Protection Officer](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001579108&ec=DEFZZZ) | Dialog Finance PLC | Junior/SE | 3&nbsp;days&nbsp;ago | TopJobs.lk |
+| [Associate Full-Stack Software Developer](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001579070&ec=DEFZZZ) | eHathcare Solutions Pvt Ltd | Associate | 3&nbsp;days&nbsp;ago | TopJobs.lk |
+| [Principal Architect (Microsoft 365) (1)](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000049&jc=0001578973&ec=0000000313) | John Keells IT | Junior/SE | 3&nbsp;days&nbsp;ago | TopJobs.lk |
+| [Information Security Engineer (1)](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000271&jc=0001539697&ec=0000000350) | CMS (Pvt) Ltd | Junior/SE | 4&nbsp;days&nbsp;ago | TopJobs.lk |
+| [Software Engineer](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001578545&ec=DEFZZZ) | Shimon Softhouse (Pvt) Ltd | Junior/SE | 4&nbsp;days&nbsp;ago | TopJobs.lk |
+| [Flutter Developer](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001578478&ec=DEFZZZ) | Fortunaglobal (Pvt) Limited | Junior/SE | 4&nbsp;days&nbsp;ago | TopJobs.lk |
+| [Forward Deployed Engineer (FDE)](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001578448&ec=DEFZZZ) | Veracity Managed Services (Pvt) Ltd | Junior/SE | 4&nbsp;days&nbsp;ago | TopJobs.lk |
+| [Java Engineer (VA Fixing)](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001573209&ec=DEFZZZ) | ORYSYS Limited | Junior/SE | 4&nbsp;days&nbsp;ago | TopJobs.lk |
+| [Web Developer](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001578131&ec=DEFZZZ) | Snow Soft (Pvt) Ltd | Junior/SE | 5&nbsp;days&nbsp;ago | TopJobs.lk |
+| [Data Engineer](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001572536&ec=DEFZZZ) | ORYSYS Limited | Junior/SE | 6&nbsp;days&nbsp;ago | TopJobs.lk |
+| [Data Engineer (1)](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000419&jc=0001577358&ec=0000000552) | Micronet Global Services (Pvt) Ltd | Junior/SE | 6&nbsp;days&nbsp;ago | TopJobs.lk |
+| [PROCESS AUTOMATION ANALYST (1)](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000146&jc=0001577346&ec=0000000178) | Nawaloka Hospitals PLC | Junior/SE | 6&nbsp;days&nbsp;ago | TopJobs.lk |
+| [Automation Engineer](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001577481&ec=DEFZZZ) | Dijital Team | Junior/SE | 6&nbsp;days&nbsp;ago | TopJobs.lk |
+| [Software Developer - AI & Business Automation](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001572349&ec=DEFZZZ) | Company Name Withheld | Junior/SE | 7&nbsp;days&nbsp;ago | TopJobs.lk |
+| [Full Stack Engineer - Java & React](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000494&jc=0001576947&ec=0000000666) | Acentura Pvt Ltd | Junior/SE | 7&nbsp;days&nbsp;ago | TopJobs.lk |
+| [Cloud Architect - UAE (1)](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000049&jc=0001576854&ec=0000000313) | John Keells IT | Junior/SE | 7&nbsp;days&nbsp;ago | TopJobs.lk |
+| [DevSecOps Engineer](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001577073&ec=DEFZZZ) | Utech Technologies (Pvt) Ltd | Junior/SE | 7&nbsp;days&nbsp;ago | TopJobs.lk |
+| [QA Engineer](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001571805&ec=DEFZZZ) | InEight Sri Lanka | Junior/SE | 7&nbsp;days&nbsp;ago | TopJobs.lk |
+| [Associate Technical Lead \| Technical Lead - Java & React](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000494&jc=0001576532&ec=0000000666) | Acentura Pvt Ltd | Associate | 10&nbsp;days&nbsp;ago | TopJobs.lk |
+| [Mobile App Publishing & Release Specialist (iOS & Android) \...](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001575900&ec=DEFZZZ) | 360 Dominance | Junior/SE | 11&nbsp;days&nbsp;ago | TopJobs.lk |
+| [Trainee - Data Analytics](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001575715&ec=DEFZZZ) | Credit Information Bureau of Sri Lanka | Associate | 11&nbsp;days&nbsp;ago | TopJobs.lk |
+| [E-Commerce Executive \| System Implementation Engineer](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001570753&ec=DEFZZZ) | Dipro IT | Junior/SE | 11&nbsp;days&nbsp;ago | TopJobs.lk |
+| [AI Content Creator](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001575382&ec=DEFZZZ) | Kiddies and Toys International (Pvt) Ltd | Junior/SE | 12&nbsp;days&nbsp;ago | TopJobs.lk |
+| [Cybersecurity Analyst (1)](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000062&jc=0001575294&ec=0000000576) | Softlogic Life Insurance PLC | Junior/SE | 12&nbsp;days&nbsp;ago | TopJobs.lk |
+| [AI & Backend Engineer (Python)](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001575279&ec=DEFZZZ) | MintHRM | Junior/SE | 12&nbsp;days&nbsp;ago | TopJobs.lk |
+| [QA Engineer](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001575077&ec=DEFZZZ) | ZeloraTech (Pvt) Ltd | Junior/SE | 12&nbsp;days&nbsp;ago | TopJobs.lk |
+| [Software Engineer](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001574727&ec=DEFZZZ) | HDFC Bank | Junior/SE | 14&nbsp;days&nbsp;ago | TopJobs.lk |
+| [Risk & Governance Engineer](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001574535&ec=DEFZZZ) | Innobot Health | Junior/SE | 14&nbsp;days&nbsp;ago | TopJobs.lk |
+| [Junior Data Analyst (1)](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000064&jc=0001574893&ec=0000000603) | Hirdaramani - H CONNECT (PVT) LIMITED | Junior/SE | 14&nbsp;days&nbsp;ago | TopJobs.lk |
+| [Data Engineer (1)](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000376&jc=0001574862&ec=0000000493) | Assetline Finance PLC | Junior/SE | 14&nbsp;days&nbsp;ago | TopJobs.lk |
 
 ---
 
@@ -71,23 +72,23 @@ Automated Software Engineering Job Tracker for Sri Lanka. Scrapes and categorize
 
 | Title | Company | Level  | Posted | Source |
 | :--- | :--- | :--- | :--- | :--- |
-| [React.JS Tech Lead \| Senior Engineer \| Senior QA Engineer \| QA Lead](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001578315&ec=DEFZZZ) | Capsicumlabs | Senior | 20&nbsp;hours&nbsp;ago | TopJobs.lk |
-| [Tech Lead - AI](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001579102&ec=DEFZZZ) | ORYSYS Limited | Senior | 20&nbsp;hours&nbsp;ago | TopJobs.lk |
-| [Tech Lead - AI Solutions](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001579104&ec=DEFZZZ) | ORYSYS Limited | Senior | Yesterday | TopJobs.lk |
-| [Senior Data Engineer](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001579106&ec=DEFZZZ) | ORYSYS Limited | Senior | 2&nbsp;days&nbsp;ago | TopJobs.lk |
-| [Senior Application Security Engineer (1)](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000271&jc=0001562903&ec=0000000350) | CMS (Pvt) Ltd | Senior | 3&nbsp;days&nbsp;ago | TopJobs.lk |
-| [Senior Java Engineer (VA Fixing)](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001573194&ec=DEFZZZ) | ORYSYS Limited | Senior | 3&nbsp;days&nbsp;ago | TopJobs.lk |
-| [Senior QA Engineer](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001574198&ec=DEFZZZ) | Ateam Software (Pvt) Ltd | Senior | 3&nbsp;days&nbsp;ago | TopJobs.lk |
-| [Senior Quality Assurance Engineer](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000494&jc=0001577284&ec=0000000666) | Acentura Pvt Ltd | Senior | 5&nbsp;days&nbsp;ago | TopJobs.lk |
-| [Senior Engineer - Business Intelligence (1)](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000280&jc=0001577593&ec=0000000510) | Expolanka Freight (Pvt) Ltd | Senior | 5&nbsp;days&nbsp;ago | TopJobs.lk |
-| [Engineer \| Senior Engineer - Data Engineering](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000494&jc=0001576948&ec=0000000666) | Acentura Pvt Ltd | Senior | 6&nbsp;days&nbsp;ago | TopJobs.lk |
-| [Senior Machine Learning Engineer](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001576917&ec=DEFZZZ) | Modernie Business Solutions (Pvt) Ltd | Senior | 6&nbsp;days&nbsp;ago | TopJobs.lk |
-| [Senior Data Scientist](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001576916&ec=DEFZZZ) | Modernie Business Solutions (Pvt) Ltd | Senior | 6&nbsp;days&nbsp;ago | TopJobs.lk |
-| [Senior MLOps & DevOps Engineer](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001576914&ec=DEFZZZ) | Modernie Business Solutions (Pvt) Ltd | Senior | 6&nbsp;days&nbsp;ago | TopJobs.lk |
-| [Technical Lead (AI & Application Development) - Night Shift](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001577093&ec=DEFZZZ) | Legacy Health (Pvt) Ltd | Senior | 6&nbsp;days&nbsp;ago | TopJobs.lk |
-| [Android Tech Lead](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001573395&ec=DEFZZZ) | Fortunaglobal (Pvt) Limited | Senior | 10&nbsp;days&nbsp;ago | TopJobs.lk |
-| [Senior QA Engineer](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001574198&ec=DEFZZZ) | Company Name Withheld | Senior | 10&nbsp;days&nbsp;ago | TopJobs.lk |
-| [Senior QA Automation Engineer](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001575275&ec=DEFZZZ) | MintHRM | Senior | 11&nbsp;days&nbsp;ago | TopJobs.lk |
+| [React.JS Tech Lead \| Senior Engineer \| Senior QA Engineer \| QA Lead](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001578315&ec=DEFZZZ) | Capsicumlabs | Senior | 12&nbsp;hours&nbsp;ago | TopJobs.lk |
+| [Tech Lead - AI](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001579102&ec=DEFZZZ) | ORYSYS Limited | Senior | 12&nbsp;hours&nbsp;ago | TopJobs.lk |
+| [Tech Lead - AI Solutions](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001579104&ec=DEFZZZ) | ORYSYS Limited | Senior | 12&nbsp;hours&nbsp;ago | TopJobs.lk |
+| [Senior Data Engineer](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001579106&ec=DEFZZZ) | ORYSYS Limited | Senior | 12&nbsp;hours&nbsp;ago | TopJobs.lk |
+| [Senior Application Security Engineer (1)](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000271&jc=0001562903&ec=0000000350) | CMS (Pvt) Ltd | Senior | 4&nbsp;days&nbsp;ago | TopJobs.lk |
+| [Senior Java Engineer (VA Fixing)](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001573194&ec=DEFZZZ) | ORYSYS Limited | Senior | 4&nbsp;days&nbsp;ago | TopJobs.lk |
+| [Senior QA Engineer](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001574198&ec=DEFZZZ) | Ateam Software (Pvt) Ltd | Senior | 4&nbsp;days&nbsp;ago | TopJobs.lk |
+| [Senior Quality Assurance Engineer](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000494&jc=0001577284&ec=0000000666) | Acentura Pvt Ltd | Senior | 6&nbsp;days&nbsp;ago | TopJobs.lk |
+| [Senior Engineer - Business Intelligence (1)](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000280&jc=0001577593&ec=0000000510) | Expolanka Freight (Pvt) Ltd | Senior | 6&nbsp;days&nbsp;ago | TopJobs.lk |
+| [Engineer \| Senior Engineer - Data Engineering](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000494&jc=0001576948&ec=0000000666) | Acentura Pvt Ltd | Senior | 7&nbsp;days&nbsp;ago | TopJobs.lk |
+| [Senior Machine Learning Engineer](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001576917&ec=DEFZZZ) | Modernie Business Solutions (Pvt) Ltd | Senior | 7&nbsp;days&nbsp;ago | TopJobs.lk |
+| [Senior Data Scientist](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001576916&ec=DEFZZZ) | Modernie Business Solutions (Pvt) Ltd | Senior | 7&nbsp;days&nbsp;ago | TopJobs.lk |
+| [Senior MLOps & DevOps Engineer](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001576914&ec=DEFZZZ) | Modernie Business Solutions (Pvt) Ltd | Senior | 7&nbsp;days&nbsp;ago | TopJobs.lk |
+| [Technical Lead (AI & Application Development) - Night Shift](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001577093&ec=DEFZZZ) | Legacy Health (Pvt) Ltd | Senior | 7&nbsp;days&nbsp;ago | TopJobs.lk |
+| [Android Tech Lead](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001573395&ec=DEFZZZ) | Fortunaglobal (Pvt) Limited | Senior | 11&nbsp;days&nbsp;ago | TopJobs.lk |
+| [Senior QA Engineer](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001574198&ec=DEFZZZ) | Company Name Withheld | Senior | 11&nbsp;days&nbsp;ago | TopJobs.lk |
+| [Senior QA Automation Engineer](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001575275&ec=DEFZZZ) | MintHRM | Senior | 12&nbsp;days&nbsp;ago | TopJobs.lk |
 
 ---
 

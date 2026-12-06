@@ -4,7 +4,7 @@
   "level" : "Associate",
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001576421&ec=DEFZZZ",
-  "datePosted" : [ 2026, 12, 6, 0, 0 ],
+  "datePosted" : [ 2026, 12, 6, 12, 0 ],
   "scrapedDate" : [ 2026, 12, 6 ],
   "description" : "Software Engineer / Associate Software Engineer"
 }, {
@@ -13,7 +13,7 @@
   "level" : "Junior/SE",
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001577020&ec=DEFZZZ",
-  "datePosted" : [ 2026, 12, 6, 0, 0 ],
+  "datePosted" : [ 2026, 12, 6, 12, 0 ],
   "scrapedDate" : [ 2026, 12, 6 ],
   "description" : "Full Stack Software Engineer"
 }, {
@@ -22,7 +22,7 @@
   "level" : "Senior",
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001578315&ec=DEFZZZ",
-  "datePosted" : [ 2026, 12, 6, 0, 0 ],
+  "datePosted" : [ 2026, 12, 6, 12, 0 ],
   "scrapedDate" : [ 2026, 12, 6 ],
   "description" : "React.JS Tech Lead | Senior Engineer | Senior QA Engineer | QA Lead"
 }, {
@@ -31,7 +31,7 @@
   "level" : "Senior",
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001579102&ec=DEFZZZ",
-  "datePosted" : [ 2026, 12, 6, 0, 0 ],
+  "datePosted" : [ 2026, 12, 6, 12, 0 ],
   "scrapedDate" : [ 2026, 12, 6 ],
   "description" : "Tech Lead - AI"
 }, {
@@ -40,8 +40,8 @@
   "level" : "Senior",
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001579104&ec=DEFZZZ",
-  "datePosted" : [ 2026, 12, 5, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 5 ],
+  "datePosted" : [ 2026, 12, 6, 12, 0 ],
+  "scrapedDate" : [ 2026, 12, 6 ],
   "description" : "Tech Lead - AI Solutions"
 }, {
   "title" : "Senior Data Engineer",
@@ -49,9 +49,18 @@
   "level" : "Senior",
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001579106&ec=DEFZZZ",
-  "datePosted" : [ 2026, 12, 4, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 4 ],
+  "datePosted" : [ 2026, 12, 6, 12, 0 ],
+  "scrapedDate" : [ 2026, 12, 6 ],
   "description" : "Senior Data Engineer"
+}, {
+  "title" : "System Engineer - Uga Resorts (1)",
+  "company" : "Uga Resorts",
+  "level" : "Junior/SE",
+  "source" : "TopJobs.lk",
+  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000439&jc=0001579271&ec=0000000581",
+  "datePosted" : [ 2026, 12, 6, 12, 0 ],
+  "scrapedDate" : [ 2026, 12, 6 ],
+  "description" : "System Engineer - Uga Resorts (1)"
 }, {
   "title" : "Data Protection Officer",
   "company" : "Dialog Finance PLC",

@@ -1,11 +1,29 @@
 [ {
+  "title" : "Exceptional Agentic AI Engineer (LLM, Lang Graph, MCP & AI Harness Engineering)",
+  "company" : "Nextjob",
+  "level" : "Junior/SE",
+  "source" : "Rooster.jobs",
+  "link" : "https://rooster.jobs/jobs/520246",
+  "datePosted" : [ 2026, 12, 7, 16, 18, 55 ],
+  "scrapedDate" : [ 2026, 12, 7 ],
+  "description" : "#### **The Company** We are building the next generation of scientific intelligence, transforming how leading pharmaceutical companies discover, develop, and manufacture medicines. Our proprietary Limited Sample Model (LSM) technology enables highly accurate machine learning with limited experimental data and expert knowledge. You will work alongside experienced AI practitioners who have architected advanced machine learning systems at Apple, Meta, and other leading Silicon Valley technology companies. #### **The Role** We are looking for exceptionally talented, intellectually curious, and passionate engineers with outstanding cognitive capabilities, advanced Python programming skills, and deep expertise in agentic LLM architectures. We are building intelligent systems capable of higher-order thinking, scientific deduction, hypothesis-driven investigation, strategic planning, autonomous problem-solving, and closedloop remediation. This is not a chatbot, conventional RAG, or prompt engineering position. We need exceptional thinkers who are also exceptional programmers. #### **Education and Experience** - BSc or MSc in Computer Science, Computer Engineering, Electrical Engineering, Artificial Intelligence, Mathematics, or a closely related discipline. Graduates from the University of Moratuwa, University of Colombo, Indian Institutes of Technology (IITs), leading Asian universities, or equivalent institutions are encouraged to apply. - Minimum 3+ years of relevant software engineering, AI research, or advanced AI system development experience. - Demonstrated experience independently architecting and implementing complex agentic systems. - Active GitHub profile demonstrating substantial and sustained software engineering contributions. #### **Required Technical and Intellectual Capabilities** - Exceptional cognitive ability: Abstract reasoning, first-principles thinking, logical deduction, complex problem decomposition, and intellectual independence. - Computational reasoning: Deductive, inductive, abductive, causal, and counterfactual reasoning, formal logic, neuro-symbolic architectures, and decision-making under uncertainty. - Agentic LLM architectures: Deliberative reasoning, hierarchical planning, dynamic question selection, hypothesis evaluation, context engineering, memory architectures, and self-verification. - LangGraph: StateGraph, Pregel execution semantics, state reducers, dynamic routing, hierarchical subgraphs, checkpointing, interrupts, and durable execution. - MCP: Custom client-server architectures, typed tool contracts, structured observations, tool orchestration, evidence provenance, and failure handling. - AI Harness Engineering: Experience architecting and implementing custom LLM agent harnesses, including reasoning and execution loops, dynamic context assembly, state and memory management, tool orchestration, structured output validation, guardrails, termination criteria, error recovery, execution tracing, and systematic agent evaluation. - Advanced Python: Asynchronous programming, concurrency, advanced typing, graph algorithms, computational complexity, state-transition systems, and independent debugging. - Software architecture: Distributed execution, transactional persistence, deterministic replay, fault tolerance, extensible frameworks, and rigorous software verification. - Knowing the terminology or framework APIs is insufficient. You must understand the underlying computational principles and independently translate complex reasoning into reliable software. #### **Interview Process** Our technical interviews will assess exceptional logical reasoning, cognitive flexibility, firstprinciples architectural thinking, advanced Python programming, and independent problemsolving. You will be expected to solve unfamiliar reasoning problems, design computational architectures, and implement and debug software without generative AI assistance. #### **How to Apply** Please submit: - Resume or CV - GitHub profile with sustained technical contributions - Examples of advanced agentic systems you have personally architected and implemented - We value exceptional intellectual ability, engineering depth, independence, and genuine passion for technology."
+}, {
+  "title" : "Machine Learning Software Engineer (Backend, ML/DL & Production Deployments)",
+  "company" : "Nextjob",
+  "level" : "Junior/SE",
+  "source" : "Rooster.jobs",
+  "link" : "https://rooster.jobs/jobs/520245",
+  "datePosted" : [ 2026, 12, 7, 16, 11, 40 ],
+  "scrapedDate" : [ 2026, 12, 7 ],
+  "description" : "#### **The Company** We are building the next generation of scientific intelligence, transforming how leading pharmaceutical companies discover, develop, and manufacture medicines. Our proprietary Limited Sample Model (LSM) technology enables highly accurate machine learning with limited experimental data and expert knowledge. You will work alongside experienced AI practitioners who have architected advanced machine learning systems at Apple, Meta, and other leading Silicon Valley technology companies. #### **The Role** We are looking for exceptionally talented and passionate programmers with deep expertise in backend engineering, production software development, and ML/DL implementation. You will develop and extend our proprietary ML/DL technology, architect robust backend systems, implement advanced learning algorithms, optimize computational performance, and deploy intelligent systems into complex enterprise customer environments. This is not an academic machine learning or data science position. We need exceptional programmers who can independently design, implement, debug, deploy, and maintain production-grade AI systems. #### **Education and Experience** - BSc or MSc in Computer Science, Computer Engineering, Electrical Engineering, Artificial Intelligence, Mathematics, or a related discipline. - Graduates from the University of Moratuwa, University of Colombo, leading US and Asian universities, or equivalent institutions are encouraged to apply. - Minimum three years of professional programming and software engineering experience, including substantial backend and production software development. - Demonstrated experience building, deploying, and maintaining production systems used by real customers. - Active GitHub profile demonstrating meaningful and sustained engineering contributions. #### **Required Technical Capabilities** - Advanced Python programming: Object-oriented architecture, advanced typing, asynchronous programming, concurrency, multiprocessing, memory management, vectorization, and performance optimization. - Backend engineering: FastAPI, REST APIs, microservices, distributed systems, asynchronous task processing, message queues, caching, authentication, authorization, and service-to-service communication. - Database architecture: Mongodb, PostgreSQL, SQL, database schema design, indexing, transactional consistency, query optimization, and efficient processing of large scientific datasets. - Algorithms and computational engineering: Complex data structures, computational complexity, numerical optimization, and independent implementation of mathematical algorithms. - Machine learning and deep learning: Custom architectures, loss functions, automatic differentiation, optimization, representation learning, generative modeling, and limiteddata learning. - ML implementation: PyTorch, JAX, NumPy, SciPy, inference services, model versioning, and scalable training pipelines. C++ and CUDA experience is advantageous. - Production software architecture: Modular and extensible systems, dependency management, fault tolerance, idempotency, concurrency control, backward compatibility, and secure multi-tenant architectures. - Enterprise deployments: Docker, Kubernetes, Helm, Linux, Azure, cloud and onpremises deployments, CI/CD, enterprise system integration, and production troubleshooting. - Production reliability: Automated testing, regression testing, numerical validation, deterministic execution, observability, structured logging, performance profiling, rootcause analysis, and advanced debugging. #### **What You Will Work On** - Developing and extending proprietary LSM and ML/DL algorithms. - Translating mathematical formulations into efficient, production-grade software. - Architecting scalable backend services and computational engines. - Implementing and optimizing ML/DL training and inference pipelines. - Developing robust APIs and integrations with enterprise customer systems. - Deploying and maintaining EI technology within pharmaceutical customer environments. - Independently investigating complex production failures, performance bottlenecks, and model-related issues. - Improving model accuracy, computational efficiency, system reliability, and deployment scalability. - Taking end-to-end ownership from initial software architecture through customer production deployment. #### **Interview Process** Technical interviews will assess advanced programming, backend architecture, algorithm design, logical reasoning, mathematical implementation, production debugging, and independent problem-solving. You will be expected to design, implement, and debug nontrivial software systems without ChatGPT, Claude, Cursor AI, or other generative AI assistants. #### **How to Apply** Please submit your resume, GitHub profile, and examples of complex backend, production software, or ML systems you have personally designed, implemented, and deployed."
+}, {
   "title" : "Software Engineer / Associate Software Engineer",
   "company" : "Afisol (Pvt) Ltd",
   "level" : "Associate",
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001576421&ec=DEFZZZ",
-  "datePosted" : [ 2026, 12, 6, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 6 ],
+  "datePosted" : [ 2026, 12, 7, 0, 0 ],
+  "scrapedDate" : [ 2026, 12, 7 ],
   "description" : "Software Engineer / Associate Software Engineer"
 }, {
   "title" : "Full Stack Software Engineer",
@@ -13,8 +31,8 @@
   "level" : "Junior/SE",
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001577020&ec=DEFZZZ",
-  "datePosted" : [ 2026, 12, 6, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 6 ],
+  "datePosted" : [ 2026, 12, 7, 0, 0 ],
+  "scrapedDate" : [ 2026, 12, 7 ],
   "description" : "Full Stack Software Engineer"
 }, {
   "title" : "React.JS Tech Lead | Senior Engineer | Senior QA Engineer | QA Lead",
@@ -22,8 +40,8 @@
   "level" : "Senior",
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001578315&ec=DEFZZZ",
-  "datePosted" : [ 2026, 12, 6, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 6 ],
+  "datePosted" : [ 2026, 12, 7, 0, 0 ],
+  "scrapedDate" : [ 2026, 12, 7 ],
   "description" : "React.JS Tech Lead | Senior Engineer | Senior QA Engineer | QA Lead"
 }, {
   "title" : "Tech Lead - AI",
@@ -31,8 +49,8 @@
   "level" : "Senior",
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001579102&ec=DEFZZZ",
-  "datePosted" : [ 2026, 12, 6, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 6 ],
+  "datePosted" : [ 2026, 12, 7, 0, 0 ],
+  "scrapedDate" : [ 2026, 12, 7 ],
   "description" : "Tech Lead - AI"
 }, {
   "title" : "Tech Lead - AI Solutions",
@@ -40,8 +58,8 @@
   "level" : "Senior",
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001579104&ec=DEFZZZ",
-  "datePosted" : [ 2026, 12, 6, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 6 ],
+  "datePosted" : [ 2026, 12, 7, 0, 0 ],
+  "scrapedDate" : [ 2026, 12, 7 ],
   "description" : "Tech Lead - AI Solutions"
 }, {
   "title" : "Senior Data Engineer",
@@ -49,8 +67,53 @@
   "level" : "Senior",
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001579106&ec=DEFZZZ",
-  "datePosted" : [ 2026, 12, 6, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 6 ],
+  "datePosted" : [ 2026, 12, 7, 0, 0 ],
+  "scrapedDate" : [ 2026, 12, 7 ],
+  "description" : "Senior Data Engineer"
+}, {
+  "title" : "Information Security Engineer (1)",
+  "company" : "CMS (Pvt) Ltd",
+  "level" : "Junior/SE",
+  "source" : "TopJobs.lk",
+  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000271&jc=0001539697&ec=0000000350",
+  "datePosted" : [ 2026, 12, 7, 0, 0 ],
+  "scrapedDate" : [ 2026, 12, 7 ],
+  "description" : "Information Security Engineer (1)"
+}, {
+  "title" : "Senior Application Security Engineer (1)",
+  "company" : "CMS (Pvt) Ltd",
+  "level" : "Senior",
+  "source" : "TopJobs.lk",
+  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000271&jc=0001562903&ec=0000000350",
+  "datePosted" : [ 2026, 12, 7, 0, 0 ],
+  "scrapedDate" : [ 2026, 12, 7 ],
+  "description" : "Senior Application Security Engineer (1)"
+}, {
+  "title" : "QA Automation Engineer",
+  "company" : "Intrepid Travel",
+  "level" : "Junior/SE",
+  "source" : "TopJobs.lk",
+  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001579572&ec=DEFZZZ",
+  "datePosted" : [ 2026, 12, 7, 0, 0 ],
+  "scrapedDate" : [ 2026, 12, 7 ],
+  "description" : "QA Automation Engineer"
+}, {
+  "title" : "QA Automation Engineer (Contract)",
+  "company" : "Intrepid Travel",
+  "level" : "Junior/SE",
+  "source" : "TopJobs.lk",
+  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001579415&ec=DEFZZZ",
+  "datePosted" : [ 2026, 12, 7, 0, 0 ],
+  "scrapedDate" : [ 2026, 12, 7 ],
+  "description" : "QA Automation Engineer (Contract)"
+}, {
+  "title" : "Senior Data Engineer",
+  "company" : "HRC Labs",
+  "level" : "Senior",
+  "source" : "TopJobs.lk",
+  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001579382&ec=DEFZZZ",
+  "datePosted" : [ 2026, 12, 7, 0, 0 ],
+  "scrapedDate" : [ 2026, 12, 7 ],
   "description" : "Senior Data Engineer"
 }, {
   "title" : "System Engineer - Uga Resorts (1)",
@@ -59,7 +122,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000439&jc=0001579271&ec=0000000581",
   "datePosted" : [ 2026, 12, 6, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 6 ],
+  "scrapedDate" : [ 2026, 12, 7 ],
   "description" : "System Engineer - Uga Resorts (1)"
 }, {
   "title" : "Data Protection Officer",
@@ -68,7 +131,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001579108&ec=DEFZZZ",
   "datePosted" : [ 2026, 12, 4, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 6 ],
+  "scrapedDate" : [ 2026, 12, 7 ],
   "description" : "Data Protection Officer"
 }, {
   "title" : "Associate Full-Stack Software Developer",
@@ -77,7 +140,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001579070&ec=DEFZZZ",
   "datePosted" : [ 2026, 12, 4, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 6 ],
+  "scrapedDate" : [ 2026, 12, 7 ],
   "description" : "Associate Full-Stack Software Developer"
 }, {
   "title" : "Principal Architect (Microsoft 365) (1)",
@@ -86,26 +149,8 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000049&jc=0001578973&ec=0000000313",
   "datePosted" : [ 2026, 12, 4, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 6 ],
+  "scrapedDate" : [ 2026, 12, 7 ],
   "description" : "Principal Architect (Microsoft 365) (1)"
-}, {
-  "title" : "Information Security Engineer (1)",
-  "company" : "CMS (Pvt) Ltd",
-  "level" : "Junior/SE",
-  "source" : "TopJobs.lk",
-  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000271&jc=0001539697&ec=0000000350",
-  "datePosted" : [ 2026, 12, 3, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 6 ],
-  "description" : "Information Security Engineer (1)"
-}, {
-  "title" : "Senior Application Security Engineer (1)",
-  "company" : "CMS (Pvt) Ltd",
-  "level" : "Senior",
-  "source" : "TopJobs.lk",
-  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000271&jc=0001562903&ec=0000000350",
-  "datePosted" : [ 2026, 12, 3, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 6 ],
-  "description" : "Senior Application Security Engineer (1)"
 }, {
   "title" : "Software Engineer",
   "company" : "Shimon Softhouse (Pvt) Ltd",
@@ -113,7 +158,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001578545&ec=DEFZZZ",
   "datePosted" : [ 2026, 12, 3, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 6 ],
+  "scrapedDate" : [ 2026, 12, 7 ],
   "description" : "Software Engineer"
 }, {
   "title" : "Flutter Developer",
@@ -122,7 +167,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001578478&ec=DEFZZZ",
   "datePosted" : [ 2026, 12, 3, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 6 ],
+  "scrapedDate" : [ 2026, 12, 7 ],
   "description" : "Flutter Developer"
 }, {
   "title" : "Forward Deployed Engineer (FDE)",
@@ -131,7 +176,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001578448&ec=DEFZZZ",
   "datePosted" : [ 2026, 12, 3, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 6 ],
+  "scrapedDate" : [ 2026, 12, 7 ],
   "description" : "Forward Deployed Engineer (FDE)"
 }, {
   "title" : "Intern - Product Development (1)",
@@ -140,7 +185,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000094&jc=0001578571&ec=0000000111",
   "datePosted" : [ 2026, 12, 3, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 6 ],
+  "scrapedDate" : [ 2026, 12, 7 ],
   "description" : "Intern - Product Development (1)"
 }, {
   "title" : "Java Engineer (VA Fixing)",
@@ -176,7 +221,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001578131&ec=DEFZZZ",
   "datePosted" : [ 2026, 12, 2, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 6 ],
+  "scrapedDate" : [ 2026, 12, 7 ],
   "description" : "Web Developer"
 }, {
   "title" : "QA Intern (Software Testing)",
@@ -185,7 +230,7 @@
   "source" : "Rooster.jobs",
   "link" : "https://rooster.jobs/jobs/520221",
   "datePosted" : [ 2026, 12, 2, 8, 1, 21 ],
-  "scrapedDate" : [ 2026, 12, 6 ],
+  "scrapedDate" : [ 2026, 12, 7 ],
   "description" : "Stepio.ai is an award-winning AI platform (Gold, Best AI Solution in Media, National AI Awards 2026) that turns product walkthroughs into narrated training videos, step-by-step guides and documentation in 100+ languages. We are a small, fast-moving team and are looking for a QA Intern to help us ship a reliable product to customers worldwide. What you will do: - Test the Stepio web app, Chrome extension and desktop app before each release - Write and run test cases for new features and regression testing - Check generated videos, voiceovers and guides across multiple languages - Report bugs clearly with steps, screenshots and recordings in Jira - Verify fixes and work closely with the developers and founder What we are looking for: - Undergraduate or recent graduate in IT, Computer Science or Software Engineering - Basic understanding of software testing concepts and the SDLC - Strong attention to detail and clear written English - Curious, self-driven and comfortable working remotely - Bonus: knowledge of other languages, API testing (Postman) or automation (Playwright, Selenium) What you get: - Hands-on experience testing a real AI product used by global customers - Mentorship from a tech lead with 20 years of software experience - Fully remote work from anywhere in Sri Lanka - Service letter on completion, with a chance of a permanent role"
 }, {
   "title" : "Data Engineer",
@@ -203,7 +248,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000419&jc=0001577358&ec=0000000552",
   "datePosted" : [ 2026, 12, 1, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 6 ],
+  "scrapedDate" : [ 2026, 12, 7 ],
   "description" : "Data Engineer (1)"
 }, {
   "title" : "PROCESS AUTOMATION ANALYST (1)",
@@ -212,7 +257,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000146&jc=0001577346&ec=0000000178",
   "datePosted" : [ 2026, 12, 1, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 6 ],
+  "scrapedDate" : [ 2026, 12, 7 ],
   "description" : "PROCESS AUTOMATION ANALYST (1)"
 }, {
   "title" : "Senior Quality Assurance Engineer",
@@ -221,7 +266,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000494&jc=0001577284&ec=0000000666",
   "datePosted" : [ 2026, 12, 1, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 6 ],
+  "scrapedDate" : [ 2026, 12, 7 ],
   "description" : "Senior Quality Assurance Engineer"
 }, {
   "title" : "Senior Engineer - Business Intelligence (1)",
@@ -230,7 +275,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000280&jc=0001577593&ec=0000000510",
   "datePosted" : [ 2026, 12, 1, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 6 ],
+  "scrapedDate" : [ 2026, 12, 7 ],
   "description" : "Senior Engineer - Business Intelligence (1)"
 }, {
   "title" : "Automation Engineer",
@@ -239,7 +284,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001577481&ec=DEFZZZ",
   "datePosted" : [ 2026, 12, 1, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 6 ],
+  "scrapedDate" : [ 2026, 12, 7 ],
   "description" : "Automation Engineer"
 }, {
   "title" : "Software Developer - AI & Business Automation",
@@ -257,7 +302,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000494&jc=0001576948&ec=0000000666",
   "datePosted" : [ 2026, 11, 30, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 6 ],
+  "scrapedDate" : [ 2026, 12, 7 ],
   "description" : "Engineer | Senior Engineer - Data Engineering"
 }, {
   "title" : "Full Stack Engineer - Java & React",
@@ -266,7 +311,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000494&jc=0001576947&ec=0000000666",
   "datePosted" : [ 2026, 11, 30, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 6 ],
+  "scrapedDate" : [ 2026, 12, 7 ],
   "description" : "Full Stack Engineer - Java & React"
 }, {
   "title" : "Senior Machine Learning Engineer",
@@ -275,7 +320,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001576917&ec=DEFZZZ",
   "datePosted" : [ 2026, 11, 30, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 6 ],
+  "scrapedDate" : [ 2026, 12, 7 ],
   "description" : "Senior Machine Learning Engineer"
 }, {
   "title" : "Senior Data Scientist",
@@ -284,7 +329,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001576916&ec=DEFZZZ",
   "datePosted" : [ 2026, 11, 30, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 6 ],
+  "scrapedDate" : [ 2026, 12, 7 ],
   "description" : "Senior Data Scientist"
 }, {
   "title" : "Senior MLOps & DevOps Engineer",
@@ -293,7 +338,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001576914&ec=DEFZZZ",
   "datePosted" : [ 2026, 11, 30, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 6 ],
+  "scrapedDate" : [ 2026, 12, 7 ],
   "description" : "Senior MLOps & DevOps Engineer"
 }, {
   "title" : "Cloud Architect - UAE (1)",
@@ -302,7 +347,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000049&jc=0001576854&ec=0000000313",
   "datePosted" : [ 2026, 11, 30, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 6 ],
+  "scrapedDate" : [ 2026, 12, 7 ],
   "description" : "Cloud Architect - UAE (1)"
 }, {
   "title" : "Technical Lead (AI & Application Development) - Night Shift",
@@ -311,7 +356,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001577093&ec=DEFZZZ",
   "datePosted" : [ 2026, 11, 30, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 6 ],
+  "scrapedDate" : [ 2026, 12, 7 ],
   "description" : "Technical Lead (AI & Application Development) - Night Shift"
 }, {
   "title" : "DevSecOps Engineer",
@@ -320,8 +365,17 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001577073&ec=DEFZZZ",
   "datePosted" : [ 2026, 11, 30, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 6 ],
+  "scrapedDate" : [ 2026, 12, 7 ],
   "description" : "DevSecOps Engineer"
+}, {
+  "title" : "Software Engineer ",
+  "company" : "ABC Private Limited",
+  "level" : "Junior/SE",
+  "source" : "Rooster.jobs",
+  "link" : "https://rooster.jobs/jobs/520192",
+  "datePosted" : [ 2026, 11, 30, 4, 57, 51 ],
+  "scrapedDate" : [ 2026, 12, 7 ],
+  "description" : "The MJF Group is a vertically integrated business with a strong foundation in the tea industry, spanning tea growing, manufacturing, branding, and marketing. As home to the world-renowned Dilmah brand, the Group has established itself as a leading international player with a diversified portfolio that extends beyond tea into hospitality, leisure, and other dynamic business sectors. Guided by a commitment to quality, authenticity, and purpose, the Group continues to expand its global presence across multiple industries. We now invite applications from dynamic and high-calibre professionals to join Sri Lanka’s leading international brand for the following position. ## Tea is our heritage. The future is yours to shape. Dilmah began with one man's belief that business should serve people and nature. That belief took a family-owned Ceylon tea brand from the garden to the world. Now, we're looking for a small group of exceptional graduates to help write the next chapter. Dilmah Next is our initiative to bring fresh thinking into a purpose-led business. You'll work across tea, cinnamon, beverage innovation, global markets and sustainability. Over 18 months, you'll rotate through key departments and be mentored by senior leaders. You'll also lead a live innovation project directly with the leadership team. ## YOU WILL: - Rotate through Brand & Marketing, International Sales, Tea Production & Quality, F&B, Innovation, Plantations, and Sustainability & Conservation. - Bring new ideas for products, consumer engagement, digital innovation and ways of working, and put them to the test. - Lead a Dilmah Next project from initial insight to a recommendation ready for a board-level decision. ## WHAT WE LOOK FOR - A graduate with a First or Upper Second Class degree (or equivalent) from a leading university, completed within the last two years. - Someone curious, analytical, creative and solution-oriented, who questions how things are done and suggests better ways of doing them. - A confident communicator in English, with proficiency in Sinhala or Tamil considered an advantage. - Comfortable working with data, digital tools and AI. - Driven by purpose, with a genuine commitment to quality, ethics and the natural world."
 }, {
   "title" : "QA Engineer",
   "company" : "InEight Sri Lanka",
@@ -338,7 +392,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000494&jc=0001576532&ec=0000000666",
   "datePosted" : [ 2026, 11, 27, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 6 ],
+  "scrapedDate" : [ 2026, 12, 7 ],
   "description" : "Associate Technical Lead | Technical Lead - Java & React"
 }, {
   "title" : "Android Tech Lead",
@@ -356,7 +410,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000094&jc=0001575941&ec=0000000111",
   "datePosted" : [ 2026, 11, 26, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 6 ],
+  "scrapedDate" : [ 2026, 12, 7 ],
   "description" : "Intern - Data Science & Analytics (1)"
 }, {
   "title" : "Mobile App Publishing & Release Specialist (iOS & Android) | Full Stack Developer | Mobile App Developer",
@@ -365,7 +419,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001575900&ec=DEFZZZ",
   "datePosted" : [ 2026, 11, 26, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 6 ],
+  "scrapedDate" : [ 2026, 12, 7 ],
   "description" : "Mobile App Publishing & Release Specialist (iOS & Android) | Full Stack Developer | Mobile App Developer"
 }, {
   "title" : "Trainee - Data Analytics",
@@ -374,7 +428,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001575715&ec=DEFZZZ",
   "datePosted" : [ 2026, 11, 26, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 6 ],
+  "scrapedDate" : [ 2026, 12, 7 ],
   "description" : "Trainee - Data Analytics"
 }, {
   "title" : "E-Commerce Executive | System Implementation Engineer",
@@ -401,7 +455,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001575382&ec=DEFZZZ",
   "datePosted" : [ 2026, 11, 25, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 6 ],
+  "scrapedDate" : [ 2026, 12, 7 ],
   "description" : "AI Content Creator"
 }, {
   "title" : "Cybersecurity Analyst (1)",
@@ -419,7 +473,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001575279&ec=DEFZZZ",
   "datePosted" : [ 2026, 11, 25, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 6 ],
+  "scrapedDate" : [ 2026, 12, 7 ],
   "description" : "AI & Backend Engineer (Python)"
 }, {
   "title" : "Senior QA Automation Engineer",
@@ -428,7 +482,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001575275&ec=DEFZZZ",
   "datePosted" : [ 2026, 11, 25, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 6 ],
+  "scrapedDate" : [ 2026, 12, 7 ],
   "description" : "Senior QA Automation Engineer"
 }, {
   "title" : "QA Engineer",
@@ -437,7 +491,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001575077&ec=DEFZZZ",
   "datePosted" : [ 2026, 11, 25, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 6 ],
+  "scrapedDate" : [ 2026, 12, 7 ],
   "description" : "QA Engineer"
 }, {
   "title" : "Software Engineer",
@@ -446,7 +500,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001574727&ec=DEFZZZ",
   "datePosted" : [ 2026, 11, 23, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 6 ],
+  "scrapedDate" : [ 2026, 12, 7 ],
   "description" : "Software Engineer"
 }, {
   "title" : "Risk & Governance Engineer",
@@ -455,7 +509,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001574535&ec=DEFZZZ",
   "datePosted" : [ 2026, 11, 23, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 6 ],
+  "scrapedDate" : [ 2026, 12, 7 ],
   "description" : "Risk & Governance Engineer"
 }, {
   "title" : "Junior Data Analyst (1)",
@@ -464,7 +518,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000064&jc=0001574893&ec=0000000603",
   "datePosted" : [ 2026, 11, 23, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 6 ],
+  "scrapedDate" : [ 2026, 12, 7 ],
   "description" : "Junior Data Analyst (1)"
 }, {
   "title" : "Data Engineer (1)",

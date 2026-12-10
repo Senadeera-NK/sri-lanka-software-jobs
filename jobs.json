@@ -4,7 +4,7 @@
   "level" : "Associate",
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001576421&ec=DEFZZZ",
-  "datePosted" : [ 2026, 12, 10, 0, 0 ],
+  "datePosted" : [ 2026, 12, 10, 12, 0 ],
   "scrapedDate" : [ 2026, 12, 10 ],
   "description" : "Software Engineer / Associate Software Engineer"
 }, {
@@ -13,7 +13,7 @@
   "level" : "Junior/SE",
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001577020&ec=DEFZZZ",
-  "datePosted" : [ 2026, 12, 10, 0, 0 ],
+  "datePosted" : [ 2026, 12, 10, 12, 0 ],
   "scrapedDate" : [ 2026, 12, 10 ],
   "description" : "Full Stack Software Engineer"
 }, {
@@ -22,7 +22,7 @@
   "level" : "Senior",
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001578315&ec=DEFZZZ",
-  "datePosted" : [ 2026, 12, 10, 0, 0 ],
+  "datePosted" : [ 2026, 12, 10, 12, 0 ],
   "scrapedDate" : [ 2026, 12, 10 ],
   "description" : "React.JS Tech Lead | Senior Engineer | Senior QA Engineer | QA Lead"
 }, {
@@ -31,8 +31,8 @@
   "level" : "Senior",
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001579102&ec=DEFZZZ",
-  "datePosted" : [ 2026, 12, 9, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 9 ],
+  "datePosted" : [ 2026, 12, 10, 12, 0 ],
+  "scrapedDate" : [ 2026, 12, 10 ],
   "description" : "Tech Lead - AI"
 }, {
   "title" : "Tech Lead - AI Solutions",
@@ -40,8 +40,8 @@
   "level" : "Senior",
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001579104&ec=DEFZZZ",
-  "datePosted" : [ 2026, 12, 9, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 9 ],
+  "datePosted" : [ 2026, 12, 10, 12, 0 ],
+  "scrapedDate" : [ 2026, 12, 10 ],
   "description" : "Tech Lead - AI Solutions"
 }, {
   "title" : "Senior Data Engineer",
@@ -49,8 +49,8 @@
   "level" : "Senior",
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001579106&ec=DEFZZZ",
-  "datePosted" : [ 2026, 12, 9, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 9 ],
+  "datePosted" : [ 2026, 12, 10, 12, 0 ],
+  "scrapedDate" : [ 2026, 12, 10 ],
   "description" : "Senior Data Engineer"
 }, {
   "title" : "QA Automation Engineer",
@@ -58,8 +58,8 @@
   "level" : "Junior/SE",
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001579572&ec=DEFZZZ",
-  "datePosted" : [ 2026, 12, 9, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 9 ],
+  "datePosted" : [ 2026, 12, 10, 12, 0 ],
+  "scrapedDate" : [ 2026, 12, 10 ],
   "description" : "QA Automation Engineer"
 }, {
   "title" : "QA Automation Engineer (Contract)",
@@ -67,8 +67,8 @@
   "level" : "Junior/SE",
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001579415&ec=DEFZZZ",
-  "datePosted" : [ 2026, 12, 9, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 9 ],
+  "datePosted" : [ 2026, 12, 10, 12, 0 ],
+  "scrapedDate" : [ 2026, 12, 10 ],
   "description" : "QA Automation Engineer (Contract)"
 }, {
   "title" : "Information Security Engineer (1)",
@@ -76,7 +76,7 @@
   "level" : "Junior/SE",
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000271&jc=0001539697&ec=0000000350",
-  "datePosted" : [ 2026, 12, 9, 12, 0 ],
+  "datePosted" : [ 2026, 12, 10, 12, 0 ],
   "scrapedDate" : [ 2026, 12, 10 ],
   "description" : "Information Security Engineer (1)"
 }, {
@@ -85,9 +85,36 @@
   "level" : "Senior",
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000271&jc=0001562903&ec=0000000350",
-  "datePosted" : [ 2026, 12, 9, 12, 0 ],
+  "datePosted" : [ 2026, 12, 10, 12, 0 ],
   "scrapedDate" : [ 2026, 12, 10 ],
   "description" : "Senior Application Security Engineer (1)"
+}, {
+  "title" : "Associate Web Developer",
+  "company" : "eBEYONDS (Pvt) Ltd",
+  "level" : "Associate",
+  "source" : "TopJobs.lk",
+  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001580939&ec=DEFZZZ",
+  "datePosted" : [ 2026, 12, 10, 12, 0 ],
+  "scrapedDate" : [ 2026, 12, 10 ],
+  "description" : "Associate Web Developer"
+}, {
+  "title" : "Software Customisation Engineer",
+  "company" : "InEight Sri Lanka",
+  "level" : "Junior/SE",
+  "source" : "TopJobs.lk",
+  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001580899&ec=DEFZZZ",
+  "datePosted" : [ 2026, 12, 10, 12, 0 ],
+  "scrapedDate" : [ 2026, 12, 10 ],
+  "description" : "Software Customisation Engineer"
+}, {
+  "title" : "WordPress Developer",
+  "company" : "SMEBIZNESS Limited",
+  "level" : "Junior/SE",
+  "source" : "TopJobs.lk",
+  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001580793&ec=DEFZZZ",
+  "datePosted" : [ 2026, 12, 10, 12, 0 ],
+  "scrapedDate" : [ 2026, 12, 10 ],
+  "description" : "WordPress Developer"
 }, {
   "title" : "Senior Full Stack Developer",
   "company" : "Trident Media Works",

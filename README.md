@@ -16,7 +16,7 @@ Automated Software Engineering Job Tracker for Sri Lanka. Scrapes and categorize
 *Click the link above to see real-time trends, seniority distribution, and top hiring companies.*
 
 ## 📊 Current Job Openings
-> 🟢 **Last Updated:** December 23,6:06 PM (Just now)  | **Total Jobs Found:** 95
+> 🟢 **Last Updated:** December 23,11:35 PM (Just now)  | **Total Jobs Found:** 95
 
 ### 🎓 Internships & Trainees  (3)
 
@@ -32,12 +32,12 @@ Automated Software Engineering Job Tracker for Sri Lanka. Scrapes and categorize
 
 | Title | Company | Level  | Posted | Source |
 | :--- | :--- | :--- | :--- | :--- |
-| [Software Customisation Engineer](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001580899&ec=DEFZZZ) | InEight Sri Lanka | Junior/SE | 18&nbsp;hours&nbsp;ago | TopJobs.lk |
-| [Associate Web Developer](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001580939&ec=DEFZZZ) | eBEYONDS (Pvt) Ltd | Associate | 18&nbsp;hours&nbsp;ago | TopJobs.lk |
+| [Software Customisation Engineer](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001580899&ec=DEFZZZ) | InEight Sri Lanka | Junior/SE | 23&nbsp;hours&nbsp;ago | TopJobs.lk |
+| [Associate Web Developer](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001580939&ec=DEFZZZ) | eBEYONDS (Pvt) Ltd | Associate | 23&nbsp;hours&nbsp;ago | TopJobs.lk |
+| [MLOPS Engineer](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001583829&ec=DEFZZZ) | ORYSYS Limited | Junior/SE | 23&nbsp;hours&nbsp;ago | TopJobs.lk |
 | [Associate Technical Lead \| Technical Lead - Java & React](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000494&jc=0001584739&ec=0000000666) | Acentura Pvt Ltd | Associate | Yesterday | TopJobs.lk |
 | [Full - Stack Engineer - Java & React](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000494&jc=0001584736&ec=0000000666) | Acentura Pvt Ltd | Junior/SE | Yesterday | TopJobs.lk |
 | [Junior Executive - Artificial intelligence (AI)](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001585040&ec=DEFZZZ) | Sarvodaya Development Finance PLC | Junior/SE | Yesterday | TopJobs.lk |
-| [MLOPS Engineer](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001583829&ec=DEFZZZ) | ORYSYS Limited | Junior/SE | Yesterday | TopJobs.lk |
 | [Full Stack Data Engineer (1)](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000492&jc=0001584566&ec=0000000661) | DirectFN | Junior/SE | 2&nbsp;days&nbsp;ago | TopJobs.lk |
 | [PHP - Software Engineer](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001584357&ec=DEFZZZ) | Senska (Private) Limited | Junior/SE | 2&nbsp;days&nbsp;ago | TopJobs.lk |
 | [JAVA Full Stack Developer (1)](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000492&jc=0001584569&ec=0000000661) | DirectFN | Junior/SE | 2&nbsp;days&nbsp;ago | TopJobs.lk |
@@ -97,10 +97,10 @@ Automated Software Engineering Job Tracker for Sri Lanka. Scrapes and categorize
 
 | Title | Company | Level  | Posted | Source |
 | :--- | :--- | :--- | :--- | :--- |
-| [Software Engineer \| Senior Software Engineer - Full Stack (...](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001581895&ec=DEFZZZ) | ORYSYS Limited | Senior | 18&nbsp;hours&nbsp;ago | TopJobs.lk |
+| [Software Engineer \| Senior Software Engineer - Full Stack (...](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001581895&ec=DEFZZZ) | ORYSYS Limited | Senior | 23&nbsp;hours&nbsp;ago | TopJobs.lk |
+| [Tech Lead - AI Solutions](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001583830&ec=DEFZZZ) | ORYSYS Limited | Senior | 23&nbsp;hours&nbsp;ago | TopJobs.lk |
+| [Tech Lead - AI](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001583831&ec=DEFZZZ) | ORYSYS Limited | Senior | 23&nbsp;hours&nbsp;ago | TopJobs.lk |
 | [Engineer \| Senior Engineer - Data Engineering](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000494&jc=0001584740&ec=0000000666) | Acentura Pvt Ltd | Senior | Yesterday | TopJobs.lk |
-| [Tech Lead - AI Solutions](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001583830&ec=DEFZZZ) | ORYSYS Limited | Senior | Yesterday | TopJobs.lk |
-| [Tech Lead - AI](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001583831&ec=DEFZZZ) | ORYSYS Limited | Senior | Yesterday | TopJobs.lk |
 | [Senior Information Security Specialist (1)](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000343&jc=0001579724&ec=0000000458) | KPMG Executive Search Private Limited | Senior | 2&nbsp;days&nbsp;ago | TopJobs.lk |
 | [Senior Java Architect \| Colombo](https://xpress.jobs/jobs/view/361668) | YI CAN PTE. LTD. | Senior | 3&nbsp;days&nbsp;ago | XpressJobs |
 | [Lead Data Scientist - Credible \| Payable Capital](https://xpress.jobs/jobs/view/362709) | ArchipelagoHR | Senior | 3&nbsp;days&nbsp;ago | XpressJobs |

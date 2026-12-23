@@ -26,6 +26,33 @@
   "scrapedDate" : [ 2026, 12, 23 ],
   "description" : "Software Engineer | Senior Software Engineer - Full Stack (Frontend Focused)"
 }, {
+  "title" : "MLOPS Engineer",
+  "company" : "ORYSYS Limited",
+  "level" : "Junior/SE",
+  "source" : "TopJobs.lk",
+  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001583829&ec=DEFZZZ",
+  "datePosted" : [ 2026, 12, 23, 0, 0 ],
+  "scrapedDate" : [ 2026, 12, 23 ],
+  "description" : "MLOPS Engineer"
+}, {
+  "title" : "Tech Lead - AI Solutions",
+  "company" : "ORYSYS Limited",
+  "level" : "Senior",
+  "source" : "TopJobs.lk",
+  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001583830&ec=DEFZZZ",
+  "datePosted" : [ 2026, 12, 23, 0, 0 ],
+  "scrapedDate" : [ 2026, 12, 23 ],
+  "description" : "Tech Lead - AI Solutions"
+}, {
+  "title" : "Tech Lead - AI",
+  "company" : "ORYSYS Limited",
+  "level" : "Senior",
+  "source" : "TopJobs.lk",
+  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001583831&ec=DEFZZZ",
+  "datePosted" : [ 2026, 12, 23, 0, 0 ],
+  "scrapedDate" : [ 2026, 12, 23 ],
+  "description" : "Tech Lead - AI"
+}, {
   "title" : "Engineer | Senior Engineer - Data Engineering",
   "company" : "Acentura Pvt Ltd",
   "level" : "Senior",
@@ -61,33 +88,6 @@
   "datePosted" : [ 2026, 12, 22, 12, 0 ],
   "scrapedDate" : [ 2026, 12, 23 ],
   "description" : "Junior Executive - Artificial intelligence (AI)"
-}, {
-  "title" : "MLOPS Engineer",
-  "company" : "ORYSYS Limited",
-  "level" : "Junior/SE",
-  "source" : "TopJobs.lk",
-  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001583829&ec=DEFZZZ",
-  "datePosted" : [ 2026, 12, 22, 0, 0 ],
-  "scrapedDate" : [ 2026, 12, 22 ],
-  "description" : "MLOPS Engineer"
-}, {
-  "title" : "Tech Lead - AI Solutions",
-  "company" : "ORYSYS Limited",
-  "level" : "Senior",
-  "source" : "TopJobs.lk",
-  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001583830&ec=DEFZZZ",
-  "datePosted" : [ 2026, 12, 22, 0, 0 ],
-  "scrapedDate" : [ 2026, 12, 22 ],
-  "description" : "Tech Lead - AI Solutions"
-}, {
-  "title" : "Tech Lead - AI",
-  "company" : "ORYSYS Limited",
-  "level" : "Senior",
-  "source" : "TopJobs.lk",
-  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001583831&ec=DEFZZZ",
-  "datePosted" : [ 2026, 12, 22, 0, 0 ],
-  "scrapedDate" : [ 2026, 12, 22 ],
-  "description" : "Tech Lead - AI"
 }, {
   "title" : "Senior Information Security Specialist (1)",
   "company" : "KPMG Executive Search Private Limited",

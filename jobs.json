@@ -26,6 +26,15 @@
   "scrapedDate" : [ 2026, 12, 25 ],
   "description" : "Tech Lead - AI Solutions"
 }, {
+  "title" : "Tech Lead - AI",
+  "company" : "ORYSYS Limited",
+  "level" : "Senior",
+  "source" : "TopJobs.lk",
+  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001583831&ec=DEFZZZ",
+  "datePosted" : [ 2026, 12, 25, 0, 0 ],
+  "scrapedDate" : [ 2026, 12, 25 ],
+  "description" : "Tech Lead - AI"
+}, {
   "title" : "Software Customisation Engineer",
   "company" : "InEight Sri Lanka",
   "level" : "Junior/SE",
@@ -43,15 +52,6 @@
   "datePosted" : [ 2026, 12, 24, 0, 0 ],
   "scrapedDate" : [ 2026, 12, 24 ],
   "description" : "Associate Web Developer"
-}, {
-  "title" : "Tech Lead - AI",
-  "company" : "ORYSYS Limited",
-  "level" : "Senior",
-  "source" : "TopJobs.lk",
-  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001583831&ec=DEFZZZ",
-  "datePosted" : [ 2026, 12, 23, 0, 0 ],
-  "scrapedDate" : [ 2026, 12, 23 ],
-  "description" : "Tech Lead - AI"
 }, {
   "title" : "Engineer | Senior Engineer - Data Engineering",
   "company" : "Acentura Pvt Ltd",

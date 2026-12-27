@@ -727,13 +727,4 @@
   "datePosted" : [ 2026, 12, 14, 0, 0 ],
   "scrapedDate" : [ 2026, 12, 14 ],
   "description" : "Full Stack Software Engineer"
-}, {
-  "title" : "Embedded Software Engineer",
-  "company" : "Custom Denning Sri Lanka",
-  "level" : "Junior/SE",
-  "source" : "TopJobs.lk",
-  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001581494&ec=DEFZZZ",
-  "datePosted" : [ 2026, 12, 12, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 26 ],
-  "description" : "Embedded Software Engineer"
 } ]

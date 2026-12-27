@@ -16,7 +16,7 @@ Automated Software Engineering Job Tracker for Sri Lanka. Scrapes and categorize
 *Click the link above to see real-time trends, seniority distribution, and top hiring companies.*
 
 ## 📊 Current Job Openings
-> 🟢 **Last Updated:** December 27,5:28 PM (Just now)  | **Total Jobs Found:** 81
+> 🟢 **Last Updated:** December 27,10:58 PM (Just now)  | **Total Jobs Found:** 81
 
 ### 🎓 Internships & Trainees  (2)
 

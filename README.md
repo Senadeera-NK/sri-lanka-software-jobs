@@ -16,7 +16,7 @@ Automated Software Engineering Job Tracker for Sri Lanka. Scrapes and categorize
 *Click the link above to see real-time trends, seniority distribution, and top hiring companies.*
 
 ## 📊 Current Job Openings
-> 🟢 **Last Updated:** December 29,3:09 AM (Just now)  | **Total Jobs Found:** 81
+> 🟢 **Last Updated:** December 29,7:21 PM (Just now)  | **Total Jobs Found:** 76
 
 ### 🎓 Internships & Trainees  (2)
 
@@ -27,7 +27,7 @@ Automated Software Engineering Job Tracker for Sri Lanka. Scrapes and categorize
 
 ---
 
-### 💻 Associate & Junior/SE Roles  (50)
+### 💻 Associate & Junior/SE Roles  (45)
 
 | Title | Company | Level  | Posted | Source |
 | :--- | :--- | :--- | :--- | :--- |
@@ -76,11 +76,6 @@ Automated Software Engineering Job Tracker for Sri Lanka. Scrapes and categorize
 | [GNSS/GPS Field Data Collection Officers](https://xpress.jobs/jobs/view/362221) | Government Sector | Junior/SE | 14&nbsp;days&nbsp;ago | XpressJobs |
 | [Research Engineer (AR 2 Category)](https://xpress.jobs/jobs/view/362233) | Government Sector | Junior/SE | 14&nbsp;days&nbsp;ago | XpressJobs |
 | [Instructor (Temporary) - Department of Computer Science, Fac...](https://xpress.jobs/jobs/view/362845) | Sri Lanka Institute of Information Technology (SLIIT) | Junior/SE | 14&nbsp;days&nbsp;ago | XpressJobs |
-| [Data Analyst](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001581854&ec=DEFZZZ) | SLIC Life Limited | Junior/SE | 15&nbsp;days&nbsp;ago | TopJobs.lk |
-| [Associate Software Engineer - Mobile Apps (1)](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000201&jc=0001581710&ec=0000000635) | DTech (Pvt) Ltd | Associate | 15&nbsp;days&nbsp;ago | TopJobs.lk |
-| [Executive - Integration & Automation](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000377&jc=0001582147&ec=0000000495) | Hayleys Group | Junior/SE | 15&nbsp;days&nbsp;ago | TopJobs.lk |
-| [Director Engineering (1)](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000492&jc=0001581883&ec=0000000661) | DirectFN | Junior/SE | 15&nbsp;days&nbsp;ago | TopJobs.lk |
-| [Full Stack Software Engineer](https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001577020&ec=DEFZZZ) | Aexis Medical Lanka (PVT) Ltd | Junior/SE | 15&nbsp;days&nbsp;ago | TopJobs.lk |
 
 ---
 

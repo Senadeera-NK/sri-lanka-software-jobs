@@ -1,4 +1,76 @@
 [ {
+  "title" : "MLOPS Engineer",
+  "company" : "ORYSYS Limited",
+  "level" : "Junior/SE",
+  "source" : "TopJobs.lk",
+  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001583829&ec=DEFZZZ",
+  "datePosted" : [ 2026, 12, 31, 0, 0 ],
+  "scrapedDate" : [ 2026, 12, 31 ],
+  "description" : "MLOPS Engineer"
+}, {
+  "title" : "Tech Lead - AI Solutions",
+  "company" : "ORYSYS Limited",
+  "level" : "Senior",
+  "source" : "TopJobs.lk",
+  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001583830&ec=DEFZZZ",
+  "datePosted" : [ 2026, 12, 31, 0, 0 ],
+  "scrapedDate" : [ 2026, 12, 31 ],
+  "description" : "Tech Lead - AI Solutions"
+}, {
+  "title" : "Tech Lead - AI",
+  "company" : "ORYSYS Limited",
+  "level" : "Senior",
+  "source" : "TopJobs.lk",
+  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001583831&ec=DEFZZZ",
+  "datePosted" : [ 2026, 12, 31, 0, 0 ],
+  "scrapedDate" : [ 2026, 12, 31 ],
+  "description" : "Tech Lead - AI"
+}, {
+  "title" : "Senior Quality Assurance Engineer - Automation",
+  "company" : "H2Compute (Pvt) Ltd",
+  "level" : "Senior",
+  "source" : "TopJobs.lk",
+  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001586258&ec=DEFZZZ",
+  "datePosted" : [ 2026, 12, 31, 0, 0 ],
+  "scrapedDate" : [ 2026, 12, 31 ],
+  "description" : "Senior Quality Assurance Engineer - Automation"
+}, {
+  "title" : "Senior Mobile App Developer (1)",
+  "company" : "Genesiis Software Pvt Ltd",
+  "level" : "Senior",
+  "source" : "TopJobs.lk",
+  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000001&jc=0001585474&ec=0000000001",
+  "datePosted" : [ 2026, 12, 31, 0, 0 ],
+  "scrapedDate" : [ 2026, 12, 31 ],
+  "description" : "Senior Mobile App Developer (1)"
+}, {
+  "title" : "Solutions Implementation Engineer",
+  "company" : "MISL Holdings (Pvt) Ltd",
+  "level" : "Junior/SE",
+  "source" : "TopJobs.lk",
+  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001586623&ec=DEFZZZ",
+  "datePosted" : [ 2026, 12, 31, 0, 0 ],
+  "scrapedDate" : [ 2026, 12, 31 ],
+  "description" : "Solutions Implementation Engineer"
+}, {
+  "title" : "Quality Assurance Trainee",
+  "company" : "Inqbaytor Pte Ltd",
+  "level" : "Associate",
+  "source" : "TopJobs.lk",
+  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001586469&ec=DEFZZZ",
+  "datePosted" : [ 2026, 12, 31, 0, 0 ],
+  "scrapedDate" : [ 2026, 12, 31 ],
+  "description" : "Quality Assurance Trainee"
+}, {
+  "title" : "Data Processors",
+  "company" : "Traffic Data Centre (Pvt) Ltd",
+  "level" : "Junior/SE",
+  "source" : "TopJobs.lk",
+  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001586235&ec=DEFZZZ",
+  "datePosted" : [ 2026, 12, 30, 12, 0 ],
+  "scrapedDate" : [ 2026, 12, 31 ],
+  "description" : "Data Processors"
+}, {
   "title" : "Software Engineer - Industrial Machinery Division",
   "company" : "Hayleys Aventura (Pvt) Ltd",
   "level" : "Junior/SE",
@@ -350,67 +422,13 @@
   "scrapedDate" : [ 2026, 12, 29 ],
   "description" : "SENIOR DEVOPS ENGINEER JOB ROLE Design, implement and maintain CI/CD pipelines to support automated build, testing and deployment. Develop and manage automation scripts (Shell, Bash, or similar) and apply infrastructure as code practices. Support containerization technologies and orchestration platforms for deploying and managing applications. Manage and integrate middleware platforms within enterprise DevOps environments. Implement and maintain system monitoring, logging and alerting frameworks to ensure observability and stability. Troubleshoot and resolve platform, deployment and integration issues, optimizing performance and reliability. Collaborate with cross functional teams (Development, QA, Infrastructure, Operations) to support seamless delivery. Contribute to technical documentation, operational procedures and platform runbooks. Mentor and guide junior engineers, fostering knowledge transfer and team capability development. Promote continuous improvement, operational reliability and adoption of emerging technologies and best practices. REQUIREMENTS Bachelor's degree in Computer Science, Software Engineering, Information Technology or a related field. Professional certifications preferred: RHCSA, RHCE, CKA, Ansible/Terraform and Cloud platforms. Minimum 3+ years of experience in DevOps engineering, middleware platforms or infrastructure automation. Proven experience with CI/CD pipelines, container platforms and automation frameworks. Hands on experience with containerization and orchestration platforms. Experience in Platform Engineering, GitOps and Kubernetes Security will be an added advantage. Strong skills in scripting and automation (Shell, Bash, or similar) and infrastructure as code practices. Knowledge of middleware platforms, Enterprise Java application server platforms, API gateways and microservices integration. Expertise in system monitoring, logging and alerting frameworks to ensure stability and performance. Strong understanding of Linux/Unix systems, networking fundamentals (TCP/IP, DNS, SSL, load balancing). Excellent analytical, troubleshooting, communication and mentoring skills with a commitment to continuous improvement. PLEASE CLICK THE APPLY BUTTON TO SEND YOUR CV VIA XPRESSJOBS"
 }, {
-  "title" : "MLOPS Engineer",
-  "company" : "ORYSYS Limited",
-  "level" : "Junior/SE",
-  "source" : "TopJobs.lk",
-  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001583829&ec=DEFZZZ",
-  "datePosted" : [ 2026, 12, 30, 0, 0 ],
-  "scrapedDate" : [ 2026, 12, 30 ],
-  "description" : "MLOPS Engineer"
-}, {
-  "title" : "Tech Lead - AI Solutions",
-  "company" : "ORYSYS Limited",
-  "level" : "Senior",
-  "source" : "TopJobs.lk",
-  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001583830&ec=DEFZZZ",
-  "datePosted" : [ 2026, 12, 30, 0, 0 ],
-  "scrapedDate" : [ 2026, 12, 30 ],
-  "description" : "Tech Lead - AI Solutions"
-}, {
-  "title" : "Tech Lead - AI",
-  "company" : "ORYSYS Limited",
-  "level" : "Senior",
-  "source" : "TopJobs.lk",
-  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001583831&ec=DEFZZZ",
-  "datePosted" : [ 2026, 12, 30, 0, 0 ],
-  "scrapedDate" : [ 2026, 12, 30 ],
-  "description" : "Tech Lead - AI"
-}, {
-  "title" : "Senior Quality Assurance Engineer - Automation",
-  "company" : "H2Compute (Pvt) Ltd",
-  "level" : "Senior",
-  "source" : "TopJobs.lk",
-  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001586258&ec=DEFZZZ",
-  "datePosted" : [ 2026, 12, 30, 0, 0 ],
-  "scrapedDate" : [ 2026, 12, 30 ],
-  "description" : "Senior Quality Assurance Engineer - Automation"
-}, {
-  "title" : "Data Processors",
-  "company" : "Traffic Data Centre (Pvt) Ltd",
-  "level" : "Junior/SE",
-  "source" : "TopJobs.lk",
-  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001586235&ec=DEFZZZ",
-  "datePosted" : [ 2026, 12, 30, 0, 0 ],
-  "scrapedDate" : [ 2026, 12, 30 ],
-  "description" : "Data Processors"
-}, {
-  "title" : "Senior Mobile App Developer (1)",
-  "company" : "Genesiis Software Pvt Ltd",
-  "level" : "Senior",
-  "source" : "TopJobs.lk",
-  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000001&jc=0001585474&ec=0000000001",
-  "datePosted" : [ 2026, 12, 30, 0, 0 ],
-  "scrapedDate" : [ 2026, 12, 30 ],
-  "description" : "Senior Mobile App Developer (1)"
-}, {
   "title" : "AI Systems Engineer",
   "company" : "Insync Information Technologies (Pvt) Ltd",
   "level" : "Junior/SE",
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001585927&ec=DEFZZZ",
   "datePosted" : [ 2026, 12, 29, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 30 ],
+  "scrapedDate" : [ 2026, 12, 31 ],
   "description" : "AI Systems Engineer"
 }, {
   "title" : "Mobile Developer - iOS (1)",
@@ -419,7 +437,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000492&jc=0001585854&ec=0000000661",
   "datePosted" : [ 2026, 12, 29, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 30 ],
+  "scrapedDate" : [ 2026, 12, 31 ],
   "description" : "Mobile Developer - iOS (1)"
 }, {
   "title" : "Senior Software Engineer HTML5 (1)",
@@ -428,7 +446,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000492&jc=0001585853&ec=0000000661",
   "datePosted" : [ 2026, 12, 29, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 30 ],
+  "scrapedDate" : [ 2026, 12, 31 ],
   "description" : "Senior Software Engineer HTML5 (1)"
 }, {
   "title" : "Director Engineering (1)",
@@ -437,7 +455,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000492&jc=0001585852&ec=0000000661",
   "datePosted" : [ 2026, 12, 29, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 30 ],
+  "scrapedDate" : [ 2026, 12, 31 ],
   "description" : "Director Engineering (1)"
 }, {
   "title" : "Associate Engineer/ Engineer DA & AI (1)",
@@ -446,7 +464,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000064&jc=0001585191&ec=0000000603",
   "datePosted" : [ 2026, 12, 28, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 30 ],
+  "scrapedDate" : [ 2026, 12, 31 ],
   "description" : "Associate Engineer/ Engineer DA & AI (1)"
 }, {
   "title" : "Software Engineer | Senior Software Engineer - Full Stack (Frontend Focused)",
@@ -482,7 +500,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000494&jc=0001584740&ec=0000000666",
   "datePosted" : [ 2026, 12, 22, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 30 ],
+  "scrapedDate" : [ 2026, 12, 31 ],
   "description" : "Engineer | Senior Engineer - Data Engineering"
 }, {
   "title" : "Associate Technical Lead | Technical Lead - Java & React",
@@ -491,7 +509,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000494&jc=0001584739&ec=0000000666",
   "datePosted" : [ 2026, 12, 22, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 30 ],
+  "scrapedDate" : [ 2026, 12, 31 ],
   "description" : "Associate Technical Lead | Technical Lead - Java & React"
 }, {
   "title" : "Full - Stack Engineer - Java & React",
@@ -500,7 +518,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000494&jc=0001584736&ec=0000000666",
   "datePosted" : [ 2026, 12, 22, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 30 ],
+  "scrapedDate" : [ 2026, 12, 31 ],
   "description" : "Full - Stack Engineer - Java & React"
 }, {
   "title" : "Junior Executive - Artificial intelligence (AI)",
@@ -509,7 +527,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001585040&ec=DEFZZZ",
   "datePosted" : [ 2026, 12, 22, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 30 ],
+  "scrapedDate" : [ 2026, 12, 31 ],
   "description" : "Junior Executive - Artificial intelligence (AI)"
 }, {
   "title" : "Senior Information Security Specialist (1)",
@@ -518,7 +536,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000343&jc=0001579724&ec=0000000458",
   "datePosted" : [ 2026, 12, 21, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 30 ],
+  "scrapedDate" : [ 2026, 12, 31 ],
   "description" : "Senior Information Security Specialist (1)"
 }, {
   "title" : "Full Stack Data Engineer (1)",
@@ -527,7 +545,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000492&jc=0001584566&ec=0000000661",
   "datePosted" : [ 2026, 12, 21, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 30 ],
+  "scrapedDate" : [ 2026, 12, 31 ],
   "description" : "Full Stack Data Engineer (1)"
 }, {
   "title" : "PHP - Software Engineer",
@@ -536,7 +554,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001584357&ec=DEFZZZ",
   "datePosted" : [ 2026, 12, 21, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 30 ],
+  "scrapedDate" : [ 2026, 12, 31 ],
   "description" : "PHP - Software Engineer"
 }, {
   "title" : "JAVA Full Stack Developer (1)",
@@ -545,7 +563,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000492&jc=0001584569&ec=0000000661",
   "datePosted" : [ 2026, 12, 21, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 30 ],
+  "scrapedDate" : [ 2026, 12, 31 ],
   "description" : "JAVA Full Stack Developer (1)"
 }, {
   "title" : "QA Automation Engineer",
@@ -626,7 +644,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=0000000037&jc=0001583814&ec=0000000597",
   "datePosted" : [ 2026, 12, 18, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 30 ],
+  "scrapedDate" : [ 2026, 12, 31 ],
   "description" : "Intern -  RPA Development [Robotic Process Automation (RPA)] (1)"
 }, {
   "title" : "Senior Platform Engineer",
@@ -635,7 +653,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001583774&ec=DEFZZZ",
   "datePosted" : [ 2026, 12, 18, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 30 ],
+  "scrapedDate" : [ 2026, 12, 31 ],
   "description" : "Senior Platform Engineer"
 }, {
   "title" : "Senior Backend Engineer",
@@ -644,7 +662,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001583771&ec=DEFZZZ",
   "datePosted" : [ 2026, 12, 18, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 30 ],
+  "scrapedDate" : [ 2026, 12, 31 ],
   "description" : "Senior Backend Engineer"
 }, {
   "title" : "Technical Lead (AI & Application Development - Night Shift",
@@ -653,7 +671,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001583700&ec=DEFZZZ",
   "datePosted" : [ 2026, 12, 18, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 30 ],
+  "scrapedDate" : [ 2026, 12, 31 ],
   "description" : "Technical Lead (AI & Application Development - Night Shift"
 }, {
   "title" : "Executive - Server Infrastructure & System Software",
@@ -662,7 +680,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001583678&ec=DEFZZZ",
   "datePosted" : [ 2026, 12, 18, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 30 ],
+  "scrapedDate" : [ 2026, 12, 31 ],
   "description" : "Executive - Server Infrastructure & System Software"
 }, {
   "title" : "Business Analyst - Software Products",
@@ -671,7 +689,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001583590&ec=DEFZZZ",
   "datePosted" : [ 2026, 12, 18, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 30 ],
+  "scrapedDate" : [ 2026, 12, 31 ],
   "description" : "Business Analyst - Software Products"
 }, {
   "title" : "Senior Data Engineer",
@@ -689,7 +707,7 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001583328&ec=DEFZZZ",
   "datePosted" : [ 2026, 12, 17, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 30 ],
+  "scrapedDate" : [ 2026, 12, 31 ],
   "description" : "Associate - Information Security Analyst"
 }, {
   "title" : "Android Tech Lead",
@@ -698,78 +716,6 @@
   "source" : "TopJobs.lk",
   "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001583170&ec=DEFZZZ",
   "datePosted" : [ 2026, 12, 17, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 30 ],
+  "scrapedDate" : [ 2026, 12, 31 ],
   "description" : "Android Tech Lead"
-}, {
-  "title" : "Lead Data Scientist",
-  "company" : "Dialog Axiata PLC",
-  "level" : "Senior",
-  "source" : "XpressJobs",
-  "link" : "https://xpress.jobs/jobs/view/360017",
-  "datePosted" : [ 2026, 12, 16, 21, 46, 35, 16800777 ],
-  "scrapedDate" : [ 2026, 12, 16 ],
-  "description" : "Lead Data Scientist Job Purpose Are you passionate about transforming data into impactful business solutions? We are seeking an experienced Lead Data Scientist to drive the design, development, and deployment of advanced AI/ML solutions that create measurable business value across the organization. This role offers the opportunity to lead innovative projects, mentor high-performing teams, and shape the future of data-driven decision-making. The Job Lead the end-to-end development and delivery of AI/ML solutions, from ideation and architecture to deployment and lifecycle management. Define solution roadmaps and drive the implementation of innovative analytics products and services. Develop and oversee machine learning models, ensuring technical excellence, scalability, and business impact. Conduct exploratory data analysis, hypothesis testing, and model validation to solve complex business challenges. Mentor and guide Data Scientists and Data Analysts, fostering continuous learning and team development. Collaborate with cross-functional teams to integrate AI solutions into business applications and operational systems. Drive initiatives that contribute to revenue growth, cost optimization, and operational efficiency. Ensure robust model monitoring, governance, and performance management practices are in place. The Person Bachelor's Degree in Engineering, Information Technology, Computer Science, or a related discipline from a recognized university. Master's Degree (MSc/MBA) from a recognized institution. Minimum 5 years of experience in Data Science, Machine Learning, Analytics, or a related field. Strong knowledge of machine learning, statistics, optimization techniques, experimental design, and data engineering. Proven experience in leading teams and delivering large-scale AI/ML initiatives. Strong business acumen with the ability to translate business challenges into analytical solutions. Agile mindset with excellent leadership and stakeholder management skills. PLEASE CLICK THE APPLY BUTTON TO SEND YOUR CV VIA XPRESSJOBS"
-}, {
-  "title" : "Senior Engineer - Solutions Engineering",
-  "company" : "Dialog Axiata PLC",
-  "level" : "Senior",
-  "source" : "XpressJobs",
-  "link" : "https://xpress.jobs/jobs/view/360022",
-  "datePosted" : [ 2026, 12, 16, 21, 46, 34, 483759068 ],
-  "scrapedDate" : [ 2026, 12, 16 ],
-  "description" : "Senior Engineer - Solutions Engineering Description Dialog Axiata PLC is seeking an accomplished and customer-focused Senior Engineer – Enterprise Solutions Engineering to join our team. In this role, you will provide technical leadership across the full solution lifecycle, from requirements discovery and architecture design to implementation, integration, and operational handover. Key Responsibilities Enterprise Solution Architecture and Design Lead the design of secure, scalable, resilient, and cost-effective enterprise network solutions aligned with customer business and technical requirements. Develop end-to-end architectures covering LAN, WAN, enterprise Wi-Fi, SD-WAN, cloud connectivity, VPN, MPLS, internet, and network security technologies. Translate complex business requirements into technical solution designs, architecture documents, bills of materials, implementation plans, and service specifications. Evaluate solution options and recommend appropriate technologies, platforms, vendors, and deployment models. Ensure proposed solutions comply with industry standards, security requirements, operational guidelines, and enterprise architecture principles. Conduct technical risk assessments, capacity planning, performance analysis, and high-availability design reviews. Solution Implementation and Integration Provide technical leadership during the implementation, migration, testing, and commissioning of enterprise networking and cloud solutions. Oversee the configuration and deployment of routers, switches, wireless infrastructure, SD-WAN platforms, security appliances, and cloud connectivity services. Integrate cloud platforms and services with customers’ existing infrastructure while ensuring security, reliability, and operational continuity. Develop implementation strategies, migration plans, test cases, rollback procedures, and acceptance criteria. Conduct design validation, configuration reviews, proof-of-concept activities, pilot deployments, and user acceptance testing. Ensure solutions are successfully transitioned to customer operations and internal support teams. Technical Leadership and Governance Act as a technical authority for complex enterprise networking, Wi-Fi, SD-WAN, cloud, and security solutions. Review and approve high-level designs, low-level designs, network diagrams, configurations, and implementation documentation. Establish and promote engineering standards, reusable design patterns, implementation methodologies, and technical best practices. Provide technical guidance and mentoring to engineers and junior team members. Facilitate technical reviews, knowledge-sharing sessions, and lessons-learned discussions. Support the continuous improvement of technical capabilities, solution quality, delivery efficiency, and customer experience. Customer Engagement and Technical Consultation Engage with enterprise customers to understand their business objectives, operational challenges, security considerations, and technology roadmaps. Conduct discovery workshops, site assessments, technical consultations, and architecture review sessions. Present solution proposals, architecture designs, proof-of-concept outcomes, and technology demonstrations to technical and senior business stakeholders. Build trusted-advisor relationships by providing strategic guidance and practical recommendations. Manage technical expectations, communicate risks clearly, and maintain stakeholder alignment throughout the solution lifecycle. Identify opportunities to enhance existing customer environments through modernization, optimization, automation, and cloud adoption. Presales and Commercial Support Collaborate with sales, presales, product, commercial, and delivery teams to develop competitive and technically viable enterprise solutions. Contribute to requests for proposals, requests for information, tenders, technical proposals, compliance responses, solution presentations, and bills of materials. Support solution costing, effort estimation, resource planning, vendor selection, and technical-commercial evaluations. Ensure proposed solutions are deliverable, supportable, commercially sustainable, and aligned with customer requirements. Participate in customer presentations, technical negotiations, clarification meetings, and solution defense sessions. Advanced Technical Support and Problem Resolution Serve as an escalation point for complex networking, wireless, SD-WAN, cloud connectivity, performance, and security-related incidents. Lead structured troubleshooting and root-cause analysis for critical or recurring technical issues. Coordinate with internal operations teams, customers, vendors, and technology partners to restore services and implement permanent resolutions. Recommend proactive improvements to increase availability, performance, resilience, security, and operational efficiency. Support post-incident reviews and ensure corrective and preventive actions are implemented. The Person Education: Bachelor of Science in Engineering (BSc Eng) from a university recognized by the IESL or Bachelor of Science in Engineering (BSc Eng) with 2 years’ experience or NDT/NDES with 6 years’ experience. Technical Competencies: The successful candidate should demonstrate strong knowledge and practical experience in several of the following areas: Enterprise routing, switching, and wireless networking Cisco, Huawei, Ruckus, or equivalent enterprise networking technologies TCP/IP, IPv4, IPv6, VLAN, STP, OSPF, BGP, QoS, NAT, DNS, DHCP, and related protocols MPLS, VPN, internet connectivity, and hybrid WAN architectures. SD-WAN design, deployment, migration, policy configuration, monitoring, and troubleshooting Enterprise Wi-Fi design, including coverage planning, capacity planning, roaming, authentication, performance optimization, and security Network security technologies, including firewalls, intrusion detection and prevention, segmentation, secure remote access, and zero-trust principles Public cloud platforms such as Microsoft Azure, Amazon Web Services, or Google Cloud Cloud networking concepts, including virtual networks, routing, security controls, VPN connectivity, private connectivity, and hybrid-cloud integration Network monitoring, performance management, logging, observability, and incident analysis High-availability, business continuity, disaster recovery, and resilient architecture design Network automation, scripting, infrastructure-as-code, or API-driven integration would be an added advantage Soft Skills: Excellent problem-solving and analytical skills. Strong communication and interpersonal skills. Ability to work independently and as part of a team. Project management skills and the ability to handle multiple projects simultaneously. Why Join Us? Be part of a leading technology team driving enterprise solutions. Work on innovative projects with cutting-edge technologies Collaborate with diverse teams and build strong professional networks. Ready to make an impact? Apply now and help us deliver world-class enterprise solutions! PLEASE CLICK THE APPLY BUTTON TO SEND YOUR CV VIA XPRESSJOBS"
-}, {
-  "title" : "AI & Automation Associate",
-  "company" : "Beyond Real Estate",
-  "level" : "Associate",
-  "source" : "XpressJobs",
-  "link" : "https://xpress.jobs/jobs/view/363337",
-  "datePosted" : [ 2026, 12, 16, 21, 46, 11, 48620616 ],
-  "scrapedDate" : [ 2026, 12, 16 ],
-  "description" : "WE ARE HIRING AI & Automation Associate You build an agent or an automation today, and the team uses it tomorrow. THE SEAT You make Al part of every task the team does. You build the agents and automations, run the tools the office depends on, and show each person how to work faster. WHY THIS SEAT You propose the tool stack and own its spend. Your users sit next to you. As your systems prove themselves, your work extends across the group. WHAT YOU WILL DO Build and run the systems the team works in: task management, meeting notes into actions, reminders, reports. Build Al agents for real work, mostly on Claude. Choose the tools and keep their cost under control. Sit with each person and find where Al can save them time. WHO CAN APPLY AGE - 21 to 28 EDUCATION - A degree in ICT, engineering or a related field, or proof of what you have built EXPERIENCE - Up to 5 years of full time work ENGLISH - Good, written and spoken You have already: built an agent, automation or Al workflow that someone used, and you can show it with a link or a short demo. A plus: Claude; n8n, Make, Zapier or Apps Script; APIs; basic Python or JavaScript. Coding is a plus. You do not need it. WHO WE ARE Beyond EQT Real Estate Development Ltd is a property developer in Cyprus. It is part of a growing group led by one founder, working in real estate, software and private investments, with companies and assets in six countries: Cyprus, Sri Lanka, Ukraine, the UAE, South Africa and the United States. We are setting up a Founder's Office in Sri Lanka: a small team that turns the founder's priorities into results, across every company and his own affairs. It works closely with the founder, who is based in Europe. HOURS AND PLACE Monday to Friday. Office in Kandy, Galle or Colombo, wherever the team is strongest, with relocation support. Paid in US dollars. WHY WORK WITH US Real responsibility From your first week. Few procedures exist yet, so you write them. You grow fast We give you knowledge and context early. In the founder's previous company, five of the first seven people became department heads. AI first No legacy systems. We try new things and learn fast from mistakes. Bright people, strong character We help each other and say what we think. There is hierarchy, yet everyone is approachable, the founder included. Real work, real tests We select by tests and real work, so the best talker does not win. No ceiling The more you grow, the more you own, decide and earn. People who outgrew their seat here have gone on to lead something new. Pay is reviewed individually and regularly, on your performance. YOU BRING You teach yourself and read documentation for fun. You explain technical things in plain words. WHO THRIVES HERE The pace and the standard are high, and the first year asks a lot. You are curious about how things really work, and you question what you were taught. You face new problems with confidence and teach yourself what you need. You start on your own and finish what you start. You want to be judged on results, with nobody looking over your shoulder. Your current job or studies use less of you than you could give, and that bothers you. NOT FOR YOU IF You prefer to be told what to do next. Good enough is good enough for you. You want a defined job with a stable routine. New, complex problems stress you more than they interest you. You want high pay from day one. Pay starts modest and grows with what you build. You want to build a product to a written spec. You get bored once something works. PLEASE CLICK THE APPLY BUTTON TO SEND YOUR CV VIA XPRESSJOBS"
-}, {
-  "title" : "React.JS Tech Lead | Senior Engineer | Senior QA Engineer | QA Lead",
-  "company" : "Capsicumlabs",
-  "level" : "Senior",
-  "source" : "TopJobs.lk",
-  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001578315&ec=DEFZZZ",
-  "datePosted" : [ 2026, 12, 16, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 17 ],
-  "description" : "React.JS Tech Lead | Senior Engineer | Senior QA Engineer | QA Lead"
-}, {
-  "title" : "Data & AI Engineer",
-  "company" : "Thevaki Industries (Pvt) Ltd",
-  "level" : "Junior/SE",
-  "source" : "TopJobs.lk",
-  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001582973&ec=DEFZZZ",
-  "datePosted" : [ 2026, 12, 16, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 30 ],
-  "description" : "Data & AI Engineer"
-}, {
-  "title" : "Lead Solutions Architect (Azure | Data & AI)",
-  "company" : "Thevaki Industries (Pvt) Ltd",
-  "level" : "Senior",
-  "source" : "TopJobs.lk",
-  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001582970&ec=DEFZZZ",
-  "datePosted" : [ 2026, 12, 16, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 30 ],
-  "description" : "Lead Solutions Architect (Azure | Data & AI)"
-}, {
-  "title" : "Senior Software Engineer",
-  "company" : "Durdans Hospital",
-  "level" : "Senior",
-  "source" : "TopJobs.lk",
-  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001582840&ec=DEFZZZ",
-  "datePosted" : [ 2026, 12, 16, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 30 ],
-  "description" : "Senior Software Engineer"
-}, {
-  "title" : "Senior DevOps Engineer (Contract)",
-  "company" : "Serendip LLC",
-  "level" : "Senior",
-  "source" : "TopJobs.lk",
-  "link" : "https://www.topjobs.lk/employer/JobAdvertismentServlet?ac=DEFZZZ&jc=0001582817&ec=DEFZZZ",
-  "datePosted" : [ 2026, 12, 16, 12, 0 ],
-  "scrapedDate" : [ 2026, 12, 30 ],
-  "description" : "Senior DevOps Engineer (Contract)"
 } ]
